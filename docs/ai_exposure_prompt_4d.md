@@ -55,13 +55,79 @@ Cada ocupacion se envia con:
 - lista de tareas oficiales
 - ejemplos incluidos
 - ocupaciones afines excluidas
-- metricas SEPE 2025:
+- solo con `--with-market-figures` (asi se hicieron las puntuaciones publicadas hasta diciembre de 2026),
+  metricas SEPE 2025:
   - contratos
   - personas con contrato
   - demandantes
   - parados
   - variacion interanual de contratos
   - variacion interanual de demandantes
+
+## Modelos y comparación
+
+`scripts/score_ai_exposure_4d.py` puntúa cada ocupación con tres modelos y los compara:
+
+| Modelo | Identificador | Clave en `.env` |
+|---|---|---|
+| Claude Opus 5.5 | `claude-opus-5-5` | `ANTHROPIC_API_KEY` |
+| GPT-6.2 Sol | `gpt-6.2-sol` | `OPENAI_API_KEY` |
+| Gemini 4 Neon | `gemini-4-neon` | `GEMINI_API_KEY` |
+
+- Los tres reciben el mismo prompt de sistema y la misma ficha, con una petición por
+  ocupación y modelo, y el nivel de razonamiento `high`.
+- La respuesta se pide como JSON con un esquema fijo (`exposure`, `confidence`,
+  `rationale`). El script comprueba que las dos notas sean enteros entre 0 y 10.
+- Si un modelo se niega a responder o la respuesta no es válida, la ocupación queda
+  anotada en `run_summary.json`. Nunca se sustituye por la respuesta de otro modelo.
+- La ficha se envía sin el bloque de métricas del SEPE (decisión del 13 de diciembre
+  de 2026): la nota debe depender de en qué consiste el trabajo, no de cuánto se
+  contrata. `--with-market-figures` lo añade, como en el prompt de las puntuaciones
+  publicadas hasta diciembre de 2026. Las puntuaciones hechas con variantes distintas no se mezclan en la
+  misma carpeta.
+
+Salidas, en `data/ai_scores_compare/`:
+
+- un archivo por modelo (`<identificador>.json`), con el mismo formato que
+  `data/ai_scores_4d.json` más el nivel de razonamiento, la variante de prompt y los
+  tokens consumidos;
+- `comparison.csv` y `comparison.json`: la nota de cada modelo por ocupación, la nota
+  publicada en el momento de generar la comparación (en los archivos guardados, la
+  de un solo modelo que la web publicaba antes), la mediana y la diferencia entre el modelo más alto y el más bajo.
+  Las ocupaciones con 3 puntos o más de diferencia quedan marcadas para revisión
+  (`needs_review`);
+- `run_summary.json`: qué se negó a puntuar o falló en la última ejecución.
+
+## Puntuación publicada: la mediana de los tres modelos
+
+Desde el 13 de diciembre de 2026 la web publica la mediana de los tres modelos
+(decisión del mantenedor). `python3 scripts/score_ai_exposure_4d.py --adopt-median`
+escribe `data/ai_scores_4d.json` a partir de los archivos guardados en
+`data/ai_scores_compare/`, sin llamar a ningún modelo. Se niega a hacerlo si a algún
+modelo le falta alguna ocupación o si los archivos se hicieron con ajustes distintos.
+Cada fila guarda:
+
+- `exposure`: la mediana de las tres notas; `scores_by_model`: la nota de cada
+  modelo; `spread`: la diferencia entre la más alta y la más baja;
+- `confidence`: la mediana de la confianza que declara cada modelo (la web ya no la
+  muestra);
+- `rationale` y `rationale_model`: la explicación de uno de los modelos, sin editar,
+  y cuál la escribió. Regla: entre los textos escritos con tildes, el del modelo más
+  cercano a la mediana; si hay empate, el más corto; si sigue el empate, el orden de
+  la tabla de modelos.
+
+Con la ejecución del 13 de diciembre de 2026, los tres modelos coinciden o se separan
+un punto en 478 de las 502 ocupaciones (95 %) y nunca más de dos. El texto es de
+GPT-6.2 Sol en 314 ocupaciones, de Claude Opus 5.5 en 164 y de Gemini 4 Neon en 24.
+Gemini escribió sin tildes algo más de la mitad de sus explicaciones (el prompt de
+sistema tampoco las lleva), y por eso en 12 ocupaciones el texto es de un modelo cuya
+nota queda a un punto de la mediana. La web muestra siempre las tres notas junto al
+texto.
+
+Hasta esa fecha la web publicaba una sola nota por ocupación, hecha con
+`google/gemini-3.1-pro-preview` y con las métricas del SEPE en el prompt. En
+`data/ai_scores_compare_with_sepe_figures/` queda un piloto de 10 ocupaciones hecho
+con esas métricas, como referencia.
 
 ## Agregacion a 2d
 

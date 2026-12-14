@@ -2,55 +2,55 @@
   "occupations": [
     {
       "cno_2d": "11",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
       "distribution": [
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 18315,
-          "share": 0.408307
+          "value": 17446,
+          "share": 0.407455
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 7549,
-          "share": 0.168294
-        },
-        {
-          "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 4276,
-          "share": 0.095327
+          "value": 7288,
+          "share": 0.170213
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 3914,
-          "share": 0.087257
+          "value": 3932,
+          "share": 0.091833
+        },
+        {
+          "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
+          "value": 3849,
+          "share": 0.089894
         },
         {
           "label": "Doctorado universitario",
-          "value": 2958,
-          "share": 0.065944
+          "value": 2862,
+          "share": 0.066843
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 2888,
-          "share": 0.064384
+          "value": 2785,
+          "share": 0.065044
         },
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 2888,
-          "share": 0.064384
+          "value": 2755,
+          "share": 0.064344
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 1523,
-          "share": 0.033953
+          "value": 1398,
+          "share": 0.032651
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 545,
-          "share": 0.01215
+          "value": 502,
+          "share": 0.011724
         },
         {
           "label": "Sin estudios",
@@ -61,55 +61,55 @@
     },
     {
       "cno_2d": "12",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
       "distribution": [
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 94026,
-          "share": 0.361612
+          "value": 92079,
+          "share": 0.359924
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 53921,
-          "share": 0.207373
+          "value": 52944,
+          "share": 0.206951
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 34718,
-          "share": 0.133521
-        },
-        {
-          "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 22526,
-          "share": 0.086632
+          "value": 36894,
+          "share": 0.144214
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 21734,
-          "share": 0.083586
+          "value": 21224,
+          "share": 0.082962
+        },
+        {
+          "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
+          "value": 20550,
+          "share": 0.080327
         },
         {
           "label": "Doctorado universitario",
-          "value": 17442,
-          "share": 0.06708
+          "value": 17817,
+          "share": 0.069644
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 8857,
-          "share": 0.034063
+          "value": 8114,
+          "share": 0.031716
         },
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 5925,
-          "share": 0.022787
+          "value": 5307,
+          "share": 0.020744
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 870,
-          "share": 0.003346
+          "value": 900,
+          "share": 0.003518
         },
         {
           "label": "Sin estudios",
@@ -120,232 +120,232 @@
     },
     {
       "cno_2d": "13",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
       "distribution": [
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 43627,
-          "share": 0.234556
+          "value": 42137,
+          "share": 0.234212
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 32519,
-          "share": 0.174835
+          "value": 32473,
+          "share": 0.180496
         },
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 30871,
-          "share": 0.165975
+          "value": 28571,
+          "share": 0.158807
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 25276,
-          "share": 0.135894
+          "value": 25211,
+          "share": 0.140131
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 19532,
-          "share": 0.105012
-        },
-        {
-          "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 12008,
-          "share": 0.06456
+          "value": 18321,
+          "share": 0.101834
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 11409,
-          "share": 0.061339
+          "value": 11847,
+          "share": 0.06585
+        },
+        {
+          "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
+          "value": 11434,
+          "share": 0.063554
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 7047,
-          "share": 0.037888
+          "value": 6273,
+          "share": 0.034867
         },
         {
           "label": "Doctorado universitario",
-          "value": 3708,
-          "share": 0.019936
+          "value": 3643,
+          "share": 0.020249
         },
         {
           "label": "Sin estudios",
-          "value": 1,
-          "share": 5e-06
+          "value": 0,
+          "share": 0.0
         }
       ]
     },
     {
       "cno_2d": "14",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 29323,
-          "share": 0.212258
+          "value": 28348,
+          "share": 0.208708
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 23765,
-          "share": 0.172026
+          "value": 22495,
+          "share": 0.165616
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 21263,
-          "share": 0.153915
+          "value": 20885,
+          "share": 0.153763
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 20108,
-          "share": 0.145554
+          "value": 20648,
+          "share": 0.152018
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 17488,
-          "share": 0.126589
+          "value": 17750,
+          "share": 0.130682
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 11868,
-          "share": 0.085908
+          "value": 11415,
+          "share": 0.084041
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 8431,
-          "share": 0.061029
+          "value": 7671,
+          "share": 0.056477
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 4109,
-          "share": 0.029743
+          "value": 4765,
+          "share": 0.035082
         },
         {
           "label": "Doctorado universitario",
-          "value": 1792,
-          "share": 0.012972
+          "value": 1849,
+          "share": 0.013613
         },
         {
           "label": "Sin estudios",
-          "value": 1,
-          "share": 7e-06
+          "value": 0,
+          "share": 0.0
         }
       ]
     },
     {
       "cno_2d": "15",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
-      "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
+      "dominant_level": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
       "distribution": [
         {
-          "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 20435,
-          "share": 0.193268
-        },
-        {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 19595,
-          "share": 0.185324
-        },
-        {
-          "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 17102,
-          "share": 0.161746
+          "value": 20948,
+          "share": 0.191397
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 16307,
-          "share": 0.154227
+          "value": 18890,
+          "share": 0.172593
+        },
+        {
+          "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
+          "value": 18733,
+          "share": 0.171159
+        },
+        {
+          "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
+          "value": 16324,
+          "share": 0.149148
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 11592,
-          "share": 0.109634
+          "value": 12831,
+          "share": 0.117234
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 8855,
-          "share": 0.083748
-        },
-        {
-          "label": "Educaci\u00f3n primaria",
-          "value": 5673,
-          "share": 0.053654
+          "value": 8713,
+          "share": 0.079609
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 4097,
-          "share": 0.038748
+          "value": 5606,
+          "share": 0.051221
+        },
+        {
+          "label": "Educaci\u00f3n primaria",
+          "value": 5113,
+          "share": 0.046716
         },
         {
           "label": "Doctorado universitario",
-          "value": 2077,
-          "share": 0.019644
+          "value": 2290,
+          "share": 0.020923
         },
         {
           "label": "Sin estudios",
-          "value": 1,
-          "share": 9e-06
+          "value": 0,
+          "share": 0.0
         }
       ]
     },
     {
       "cno_2d": "21",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
       "distribution": [
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 277328,
-          "share": 0.351579
-        },
-        {
-          "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 209063,
-          "share": 0.265037
+          "value": 275478,
+          "share": 0.344468
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 201059,
-          "share": 0.25489
+          "value": 231039,
+          "share": 0.2889
+        },
+        {
+          "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
+          "value": 192745,
+          "share": 0.241016
         },
         {
           "label": "Doctorado universitario",
-          "value": 49227,
-          "share": 0.062407
+          "value": 49301,
+          "share": 0.061648
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 25195,
-          "share": 0.031941
+          "value": 24918,
+          "share": 0.031158
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 22487,
-          "share": 0.028508
+          "value": 21735,
+          "share": 0.027178
         },
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 2397,
-          "share": 0.003039
+          "value": 2416,
+          "share": 0.003021
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 2044,
+          "value": 2072,
           "share": 0.002591
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 8,
-          "share": 1e-05
+          "value": 16,
+          "share": 2e-05
         },
         {
           "label": "Sin estudios",
@@ -356,55 +356,55 @@
     },
     {
       "cno_2d": "22",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
       "distribution": [
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 309900,
-          "share": 0.314985
+          "value": 304880,
+          "share": 0.312334
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 306418,
-          "share": 0.311446
+          "value": 289560,
+          "share": 0.296639
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 177373,
-          "share": 0.180283
+          "value": 188577,
+          "share": 0.193187
         },
         {
           "label": "Doctorado universitario",
-          "value": 122355,
-          "share": 0.124363
+          "value": 121614,
+          "share": 0.124587
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 35347,
-          "share": 0.035927
+          "value": 35897,
+          "share": 0.036775
         },
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 12546,
-          "share": 0.012752
+          "value": 14901,
+          "share": 0.015265
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 11463,
-          "share": 0.011651
+          "value": 12561,
+          "share": 0.012868
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 8216,
-          "share": 0.008351
+          "value": 7914,
+          "share": 0.008107
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 239,
-          "share": 0.000243
+          "value": 231,
+          "share": 0.000237
         },
         {
           "label": "Sin estudios",
@@ -415,55 +415,55 @@
     },
     {
       "cno_2d": "23",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
-      "dominant_level": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
+      "dominant_level": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
       "distribution": [
         {
-          "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 70844,
-          "share": 0.272351
+          "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
+          "value": 75390,
+          "share": 0.262984
         },
         {
-          "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 67194,
-          "share": 0.258319
+          "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
+          "value": 71957,
+          "share": 0.251009
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 43411,
-          "share": 0.166888
+          "value": 58774,
+          "share": 0.205022
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 26437,
-          "share": 0.101634
+          "value": 28106,
+          "share": 0.098043
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 18292,
-          "share": 0.070321
+          "value": 18169,
+          "share": 0.063379
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 12137,
-          "share": 0.046659
+          "value": 12112,
+          "share": 0.042251
         },
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 10056,
-          "share": 0.038659
+          "value": 9893,
+          "share": 0.03451
         },
         {
           "label": "Doctorado universitario",
-          "value": 9007,
-          "share": 0.034626
+          "value": 9624,
+          "share": 0.033572
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 2742,
-          "share": 0.010541
+          "value": 2646,
+          "share": 0.00923
         },
         {
           "label": "Sin estudios",
@@ -474,55 +474,55 @@
     },
     {
       "cno_2d": "24",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
       "distribution": [
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 178684,
-          "share": 0.385298
+          "value": 177607,
+          "share": 0.368185
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 145040,
-          "share": 0.312751
+          "value": 152053,
+          "share": 0.315211
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 80980,
-          "share": 0.174618
+          "value": 91619,
+          "share": 0.189929
         },
         {
           "label": "Doctorado universitario",
-          "value": 25500,
-          "share": 0.054986
+          "value": 26108,
+          "share": 0.054123
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 20579,
-          "share": 0.044375
+          "value": 21640,
+          "share": 0.04486
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 7496,
-          "share": 0.016164
+          "value": 7931,
+          "share": 0.016441
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 4135,
-          "share": 0.008916
+          "value": 4045,
+          "share": 0.008385
         },
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 1118,
-          "share": 0.002411
+          "value": 1148,
+          "share": 0.00238
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 223,
-          "share": 0.000481
+          "value": 234,
+          "share": 0.000485
         },
         {
           "label": "Sin estudios",
@@ -533,173 +533,173 @@
     },
     {
       "cno_2d": "25",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
       "distribution": [
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 118596,
-          "share": 0.628703
+          "value": 115997,
+          "share": 0.611176
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 31030,
-          "share": 0.164497
+          "value": 34056,
+          "share": 0.179438
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 25017,
-          "share": 0.13262
+          "value": 25994,
+          "share": 0.13696
         },
         {
           "label": "Doctorado universitario",
-          "value": 9786,
-          "share": 0.051878
-        },
-        {
-          "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 1923,
-          "share": 0.010194
+          "value": 9528,
+          "share": 0.050202
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 1841,
-          "share": 0.00976
+          "value": 1914,
+          "share": 0.010085
+        },
+        {
+          "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
+          "value": 1799,
+          "share": 0.009479
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 284,
-          "share": 0.001506
+          "value": 290,
+          "share": 0.001528
         },
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 89,
-          "share": 0.000472
+          "value": 131,
+          "share": 0.00069
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 66,
-          "share": 0.00035
+          "value": 81,
+          "share": 0.000427
         },
         {
           "label": "Sin estudios",
-          "value": 4,
-          "share": 2.1e-05
+          "value": 3,
+          "share": 1.6e-05
         }
       ]
     },
     {
       "cno_2d": "26",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
       "distribution": [
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 186488,
-          "share": 0.405182
+          "value": 182930,
+          "share": 0.392754
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 109788,
-          "share": 0.238536
+          "value": 116088,
+          "share": 0.249243
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 64114,
-          "share": 0.1393
+          "value": 66854,
+          "share": 0.143537
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 35405,
-          "share": 0.076924
+          "value": 37139,
+          "share": 0.079738
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 30447,
-          "share": 0.066152
+          "value": 28712,
+          "share": 0.061645
         },
         {
           "label": "Doctorado universitario",
-          "value": 16268,
-          "share": 0.035345
+          "value": 16092,
+          "share": 0.03455
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 10289,
-          "share": 0.022355
+          "value": 10284,
+          "share": 0.02208
         },
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 6967,
-          "share": 0.015137
+          "value": 7141,
+          "share": 0.015332
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 487,
-          "share": 0.001058
+          "value": 520,
+          "share": 0.001116
         },
         {
           "label": "Sin estudios",
-          "value": 4,
-          "share": 9e-06
+          "value": 2,
+          "share": 4e-06
         }
       ]
     },
     {
       "cno_2d": "27",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
-      "dominant_level": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
+      "dominant_level": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
       "distribution": [
         {
-          "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 67064,
-          "share": 0.306435
+          "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
+          "value": 68172,
+          "share": 0.297666
         },
         {
-          "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 65399,
-          "share": 0.298828
+          "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
+          "value": 66759,
+          "share": 0.291496
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 38238,
-          "share": 0.174721
+          "value": 42260,
+          "share": 0.184524
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 24291,
-          "share": 0.110993
+          "value": 27161,
+          "share": 0.118596
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 10463,
-          "share": 0.047809
+          "value": 10729,
+          "share": 0.046847
         },
         {
           "label": "Doctorado universitario",
-          "value": 7080,
-          "share": 0.032351
+          "value": 7270,
+          "share": 0.031744
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 5144,
-          "share": 0.023504
+          "value": 5471,
+          "share": 0.023889
         },
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 1172,
-          "share": 0.005355
+          "value": 1196,
+          "share": 0.005222
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 1,
-          "share": 5e-06
+          "value": 4,
+          "share": 1.7e-05
         },
         {
           "label": "Sin estudios",
@@ -710,55 +710,55 @@
     },
     {
       "cno_2d": "28",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
       "distribution": [
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 81624,
-          "share": 0.381963
+          "value": 80066,
+          "share": 0.37601
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 70768,
-          "share": 0.331162
+          "value": 68731,
+          "share": 0.322778
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 41446,
-          "share": 0.193948
+          "value": 43874,
+          "share": 0.206043
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 9054,
-          "share": 0.042369
+          "value": 9327,
+          "share": 0.043802
         },
         {
           "label": "Doctorado universitario",
-          "value": 6875,
-          "share": 0.032172
+          "value": 6769,
+          "share": 0.031789
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 3364,
-          "share": 0.015742
+          "value": 3443,
+          "share": 0.016169
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 330,
-          "share": 0.001544
+          "value": 409,
+          "share": 0.001921
         },
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 161,
-          "share": 0.000753
+          "value": 201,
+          "share": 0.000944
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 74,
-          "share": 0.000346
+          "value": 116,
+          "share": 0.000545
         },
         {
           "label": "Sin estudios",
@@ -769,55 +769,55 @@
     },
     {
       "cno_2d": "29",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
       "distribution": [
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 57295,
-          "share": 0.318341
+          "value": 56782,
+          "share": 0.301903
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 35352,
-          "share": 0.196422
-        },
-        {
-          "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 19195,
-          "share": 0.106651
+          "value": 38005,
+          "share": 0.202068
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 19033,
-          "share": 0.105751
+          "value": 20659,
+          "share": 0.109842
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 18362,
-          "share": 0.102022
+          "value": 20349,
+          "share": 0.108193
+        },
+        {
+          "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
+          "value": 20014,
+          "share": 0.106412
         },
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 12738,
-          "share": 0.070775
+          "value": 13448,
+          "share": 0.071501
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 10102,
-          "share": 0.056128
+          "value": 10968,
+          "share": 0.058316
         },
         {
           "label": "Doctorado universitario",
-          "value": 6099,
-          "share": 0.033887
+          "value": 5996,
+          "share": 0.03188
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 1804,
-          "share": 0.010023
+          "value": 1859,
+          "share": 0.009884
         },
         {
           "label": "Sin estudios",
@@ -828,2774 +828,2774 @@
     },
     {
       "cno_2d": "31",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
       "distribution": [
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 111140,
-          "share": 0.343638
+          "value": 115851,
+          "share": 0.345694
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 47935,
-          "share": 0.148212
+          "value": 49826,
+          "share": 0.148678
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 43352,
-          "share": 0.134042
+          "value": 42627,
+          "share": 0.127197
         },
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 37707,
-          "share": 0.116588
+          "value": 38708,
+          "share": 0.115503
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 33007,
-          "share": 0.102056
+          "value": 34989,
+          "share": 0.104406
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 23763,
-          "share": 0.073474
+          "value": 24339,
+          "share": 0.072626
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 18606,
-          "share": 0.057529
+          "value": 20596,
+          "share": 0.061457
         },
         {
           "label": "Doctorado universitario",
-          "value": 4940,
-          "share": 0.015274
+          "value": 5021,
+          "share": 0.014982
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 2594,
-          "share": 0.00802
+          "value": 2822,
+          "share": 0.008421
         },
         {
           "label": "Sin estudios",
-          "value": 378,
-          "share": 0.001169
+          "value": 347,
+          "share": 0.001035
         }
       ]
     },
     {
       "cno_2d": "32",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 30630,
-          "share": 0.362764
+          "value": 29824,
+          "share": 0.347664
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 14220,
-          "share": 0.168414
+          "value": 14954,
+          "share": 0.174322
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 10858,
-          "share": 0.128596
+          "value": 10965,
+          "share": 0.127821
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 9602,
-          "share": 0.113721
-        },
-        {
-          "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 7111,
-          "share": 0.084219
+          "value": 9951,
+          "share": 0.116001
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 6979,
-          "share": 0.082655
+          "value": 7328,
+          "share": 0.085424
+        },
+        {
+          "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
+          "value": 7276,
+          "share": 0.084818
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 2296,
-          "share": 0.027193
+          "value": 2761,
+          "share": 0.032185
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 1636,
-          "share": 0.019376
-        },
-        {
-          "label": "Sin estudios",
-          "value": 649,
-          "share": 0.007686
+          "value": 1561,
+          "share": 0.018197
         },
         {
           "label": "Doctorado universitario",
-          "value": 454,
-          "share": 0.005377
+          "value": 614,
+          "share": 0.007158
+        },
+        {
+          "label": "Sin estudios",
+          "value": 550,
+          "share": 0.006411
         }
       ]
     },
     {
       "cno_2d": "33",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
       "distribution": [
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 69075,
-          "share": 0.470897
+          "value": 73252,
+          "share": 0.479348
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 22908,
-          "share": 0.156168
+          "value": 23477,
+          "share": 0.153629
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 16150,
-          "share": 0.110098
+          "value": 16183,
+          "share": 0.105899
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 11013,
-          "share": 0.075078
+          "value": 11215,
+          "share": 0.073389
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 9439,
-          "share": 0.064347
+          "value": 10433,
+          "share": 0.068272
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 8210,
-          "share": 0.055969
+          "value": 8223,
+          "share": 0.05381
         },
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 7592,
-          "share": 0.051756
+          "value": 7732,
+          "share": 0.050597
         },
         {
           "label": "Doctorado universitario",
-          "value": 1748,
-          "share": 0.011916
+          "value": 1762,
+          "share": 0.01153
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 457,
-          "share": 0.003115
+          "value": 466,
+          "share": 0.003049
         },
         {
           "label": "Sin estudios",
-          "value": 96,
-          "share": 0.000654
+          "value": 73,
+          "share": 0.000478
         }
       ]
     },
     {
       "cno_2d": "34",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
       "distribution": [
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 6567,
-          "share": 0.310761
+          "value": 6302,
+          "share": 0.305167
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 4468,
-          "share": 0.211433
+          "value": 4519,
+          "share": 0.218827
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 3047,
-          "share": 0.144189
+          "value": 2874,
+          "share": 0.13917
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 2996,
-          "share": 0.141776
+          "value": 2850,
+          "share": 0.138008
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 1454,
-          "share": 0.068806
+          "value": 1685,
+          "share": 0.081594
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 1291,
-          "share": 0.061092
+          "value": 1226,
+          "share": 0.059368
         },
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 834,
-          "share": 0.039466
+          "value": 752,
+          "share": 0.036415
         },
         {
           "label": "Doctorado universitario",
-          "value": 454,
-          "share": 0.021484
+          "value": 418,
+          "share": 0.020241
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 21,
-          "share": 0.000994
+          "value": 23,
+          "share": 0.001114
         },
         {
           "label": "Sin estudios",
-          "value": 0,
-          "share": 0.0
+          "value": 2,
+          "share": 9.7e-05
         }
       ]
     },
     {
       "cno_2d": "35",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
       "distribution": [
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 109108,
-          "share": 0.196718
-        },
-        {
-          "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 101486,
-          "share": 0.182975
+          "value": 104574,
+          "share": 0.191297
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 100409,
-          "share": 0.181034
+          "value": 98925,
+          "share": 0.180963
         },
         {
-          "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 83399,
-          "share": 0.150365
+          "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
+          "value": 94253,
+          "share": 0.172416
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 81712,
-          "share": 0.147324
+          "value": 85263,
+          "share": 0.155971
+        },
+        {
+          "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
+          "value": 82481,
+          "share": 0.150882
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 46645,
-          "share": 0.084099
+          "value": 47082,
+          "share": 0.086127
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 16745,
-          "share": 0.030191
-        },
-        {
-          "label": "Doctorado universitario",
-          "value": 6725,
-          "share": 0.012125
+          "value": 18962,
+          "share": 0.034687
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 6703,
-          "share": 0.012085
+          "value": 6931,
+          "share": 0.012679
+        },
+        {
+          "label": "Doctorado universitario",
+          "value": 6633,
+          "share": 0.012134
         },
         {
           "label": "Sin estudios",
-          "value": 1711,
-          "share": 0.003085
+          "value": 1555,
+          "share": 0.002845
         }
       ]
     },
     {
       "cno_2d": "36",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
       "distribution": [
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 80393,
-          "share": 0.237681
+          "value": 87256,
+          "share": 0.244816
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 59681,
-          "share": 0.176446
-        },
-        {
-          "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 58301,
-          "share": 0.172366
+          "value": 63577,
+          "share": 0.17838
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 58227,
-          "share": 0.172148
+          "value": 59263,
+          "share": 0.166276
+        },
+        {
+          "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
+          "value": 57235,
+          "share": 0.160586
         },
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 43821,
-          "share": 0.129556
+          "value": 50024,
+          "share": 0.140354
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 20219,
-          "share": 0.059777
+          "value": 20022,
+          "share": 0.056176
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 12656,
-          "share": 0.037417
+          "value": 14023,
+          "share": 0.039345
         },
         {
           "label": "Doctorado universitario",
-          "value": 3472,
-          "share": 0.010265
+          "value": 3485,
+          "share": 0.009778
         },
         {
           "label": "Sin estudios",
-          "value": 842,
-          "share": 0.002489
+          "value": 941,
+          "share": 0.00264
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 627,
-          "share": 0.001854
+          "value": 588,
+          "share": 0.00165
         }
       ]
     },
     {
       "cno_2d": "37",
-      "reference_year": 2023,
-      "source_id": "ine_employment_69953",
-      "quality": "official",
-      "dominant_level": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-      "distribution": [
-        {
-          "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 79213,
-          "share": 0.211624
-        },
-        {
-          "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 76849,
-          "share": 0.205308
-        },
-        {
-          "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 58518,
-          "share": 0.156336
-        },
-        {
-          "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 47551,
-          "share": 0.127036
-        },
-        {
-          "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 40501,
-          "share": 0.108202
-        },
-        {
-          "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 35424,
-          "share": 0.094638
-        },
-        {
-          "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 29217,
-          "share": 0.078056
-        },
-        {
-          "label": "Doctorado universitario",
-          "value": 3376,
-          "share": 0.009019
-        },
-        {
-          "label": "Educaci\u00f3n primaria",
-          "value": 3370,
-          "share": 0.009003
-        },
-        {
-          "label": "Sin estudios",
-          "value": 291,
-          "share": 0.000777
-        }
-      ]
-    },
-    {
-      "cno_2d": "38",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
       "distribution": [
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 83303,
-          "share": 0.345875
+          "value": 80680,
+          "share": 0.213148
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 51485,
-          "share": 0.213766
-        },
-        {
-          "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 42619,
-          "share": 0.176955
+          "value": 79660,
+          "share": 0.210453
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 22337,
-          "share": 0.092744
+          "value": 59596,
+          "share": 0.157446
         },
         {
-          "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 14991,
-          "share": 0.062243
-        },
-        {
-          "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 14530,
-          "share": 0.060329
+          "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
+          "value": 44960,
+          "share": 0.11878
         },
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 7656,
-          "share": 0.031788
+          "value": 40329,
+          "share": 0.106545
+        },
+        {
+          "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
+          "value": 36433,
+          "share": 0.096252
+        },
+        {
+          "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
+          "value": 29724,
+          "share": 0.078528
         },
         {
           "label": "Doctorado universitario",
-          "value": 3484,
-          "share": 0.014466
+          "value": 3473,
+          "share": 0.009175
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 415,
-          "share": 0.001723
+          "value": 3374,
+          "share": 0.008914
         },
         {
           "label": "Sin estudios",
-          "value": 27,
-          "share": 0.000112
+          "value": 287,
+          "share": 0.000758
+        }
+      ]
+    },
+    {
+      "cno_2d": "38",
+      "reference_year": 2024,
+      "source_id": "ine_employment_69953",
+      "quality": "official",
+      "dominant_level": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
+      "distribution": [
+        {
+          "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
+          "value": 89843,
+          "share": 0.343684
+        },
+        {
+          "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
+          "value": 58969,
+          "share": 0.225579
+        },
+        {
+          "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
+          "value": 43625,
+          "share": 0.166882
+        },
+        {
+          "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
+          "value": 23536,
+          "share": 0.090034
+        },
+        {
+          "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
+          "value": 17828,
+          "share": 0.068199
+        },
+        {
+          "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
+          "value": 15696,
+          "share": 0.060043
+        },
+        {
+          "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
+          "value": 7746,
+          "share": 0.029631
+        },
+        {
+          "label": "Doctorado universitario",
+          "value": 3666,
+          "share": 0.014024
+        },
+        {
+          "label": "Educaci\u00f3n primaria",
+          "value": 470,
+          "share": 0.001798
+        },
+        {
+          "label": "Sin estudios",
+          "value": 33,
+          "share": 0.000126
         }
       ]
     },
     {
       "cno_2d": "41",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
       "distribution": [
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 81206,
-          "share": 0.200676
+          "value": 81881,
+          "share": 0.189168
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 70788,
-          "share": 0.174931
+          "value": 76202,
+          "share": 0.176048
         },
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 67022,
-          "share": 0.165625
+          "value": 74336,
+          "share": 0.171737
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 63867,
-          "share": 0.157828
+          "value": 67462,
+          "share": 0.155856
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 49384,
-          "share": 0.122038
+          "value": 52721,
+          "share": 0.1218
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 41235,
-          "share": 0.1019
+          "value": 44787,
+          "share": 0.103471
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 22526,
-          "share": 0.055666
+          "value": 26540,
+          "share": 0.061315
         },
         {
           "label": "Doctorado universitario",
-          "value": 4911,
-          "share": 0.012136
+          "value": 5086,
+          "share": 0.01175
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 3461,
-          "share": 0.008553
+          "value": 3559,
+          "share": 0.008222
         },
         {
           "label": "Sin estudios",
-          "value": 262,
-          "share": 0.000647
+          "value": 274,
+          "share": 0.000633
         }
       ]
     },
     {
       "cno_2d": "42",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
       "distribution": [
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 14482,
-          "share": 0.191159
+          "value": 15196,
+          "share": 0.199795
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 14040,
-          "share": 0.185325
+          "value": 13468,
+          "share": 0.177075
         },
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 13503,
-          "share": 0.178236
+          "value": 12663,
+          "share": 0.166491
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 11023,
-          "share": 0.145501
+          "value": 11617,
+          "share": 0.152739
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 10064,
-          "share": 0.132842
+          "value": 10093,
+          "share": 0.132701
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 9314,
-          "share": 0.122942
+          "value": 9340,
+          "share": 0.122801
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 2452,
-          "share": 0.032366
+          "value": 2809,
+          "share": 0.036932
         },
         {
           "label": "Doctorado universitario",
-          "value": 460,
-          "share": 0.006072
+          "value": 474,
+          "share": 0.006232
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 393,
-          "share": 0.005188
+          "value": 376,
+          "share": 0.004944
         },
         {
           "label": "Sin estudios",
-          "value": 28,
-          "share": 0.00037
+          "value": 22,
+          "share": 0.000289
         }
       ]
     },
     {
       "cno_2d": "43",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
       "distribution": [
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 140832,
-          "share": 0.229871
-        },
-        {
-          "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 129441,
-          "share": 0.211278
+          "value": 139144,
+          "share": 0.23261
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 124674,
-          "share": 0.203497
+          "value": 123355,
+          "share": 0.206215
+        },
+        {
+          "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
+          "value": 123106,
+          "share": 0.205799
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 80013,
-          "share": 0.1306
+          "value": 75765,
+          "share": 0.126658
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 59560,
-          "share": 0.097216
+          "value": 58095,
+          "share": 0.097119
         },
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 42152,
-          "share": 0.068802
+          "value": 41443,
+          "share": 0.069281
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 26840,
-          "share": 0.043809
+          "value": 28431,
+          "share": 0.047529
         },
         {
           "label": "Doctorado universitario",
-          "value": 6471,
-          "share": 0.010562
+          "value": 6269,
+          "share": 0.01048
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 2504,
-          "share": 0.004087
+          "value": 2429,
+          "share": 0.004061
         },
         {
           "label": "Sin estudios",
-          "value": 170,
-          "share": 0.000277
+          "value": 148,
+          "share": 0.000247
         }
       ]
     },
     {
       "cno_2d": "44",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
       "distribution": [
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 59994,
-          "share": 0.208478
+          "value": 62323,
+          "share": 0.218266
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 47281,
-          "share": 0.164301
+          "value": 46650,
+          "share": 0.163376
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 44634,
-          "share": 0.155102
-        },
-        {
-          "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 39503,
-          "share": 0.137272
+          "value": 43249,
+          "share": 0.151465
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 39407,
-          "share": 0.136939
+          "value": 38662,
+          "share": 0.135401
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 38872,
-          "share": 0.13508
+          "value": 38155,
+          "share": 0.133625
+        },
+        {
+          "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
+          "value": 37264,
+          "share": 0.130505
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 11401,
-          "share": 0.039618
+          "value": 12416,
+          "share": 0.043483
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 3772,
-          "share": 0.013108
+          "value": 3921,
+          "share": 0.013732
         },
         {
           "label": "Doctorado universitario",
-          "value": 2670,
-          "share": 0.009278
+          "value": 2668,
+          "share": 0.009344
         },
         {
           "label": "Sin estudios",
-          "value": 237,
-          "share": 0.000824
+          "value": 229,
+          "share": 0.000802
         }
       ]
     },
     {
       "cno_2d": "45",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
       "distribution": [
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 132863,
-          "share": 0.241473
+          "value": 141186,
+          "share": 0.249477
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 107994,
-          "share": 0.196274
+          "value": 113224,
+          "share": 0.200067
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 81470,
-          "share": 0.148068
+          "value": 81398,
+          "share": 0.143831
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 76762,
-          "share": 0.139511
+          "value": 76091,
+          "share": 0.134453
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 65044,
-          "share": 0.118215
+          "value": 66730,
+          "share": 0.117912
         },
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 48520,
-          "share": 0.088183
+          "value": 46238,
+          "share": 0.081703
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 28417,
-          "share": 0.051647
+          "value": 31449,
+          "share": 0.055571
         },
         {
           "label": "Doctorado universitario",
-          "value": 5368,
-          "share": 0.009756
+          "value": 5470,
+          "share": 0.009666
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 3555,
-          "share": 0.006461
+          "value": 3937,
+          "share": 0.006957
         },
         {
           "label": "Sin estudios",
-          "value": 227,
-          "share": 0.000413
+          "value": 206,
+          "share": 0.000364
         }
       ]
     },
     {
       "cno_2d": "50",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 108556,
-          "share": 0.376702
+          "value": 107259,
+          "share": 0.37034
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 50892,
-          "share": 0.176601
-        },
-        {
-          "label": "Educaci\u00f3n primaria",
-          "value": 32352,
-          "share": 0.112265
+          "value": 52048,
+          "share": 0.179709
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 30942,
-          "share": 0.107372
+          "value": 31697,
+          "share": 0.109442
+        },
+        {
+          "label": "Educaci\u00f3n primaria",
+          "value": 31272,
+          "share": 0.107975
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 24564,
-          "share": 0.08524
+          "value": 25391,
+          "share": 0.087669
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 18752,
-          "share": 0.065072
+          "value": 19850,
+          "share": 0.068537
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 14030,
-          "share": 0.048686
+          "value": 14232,
+          "share": 0.04914
         },
         {
           "label": "Sin estudios",
-          "value": 5439,
-          "share": 0.018874
+          "value": 5071,
+          "share": 0.017509
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 1948,
-          "share": 0.00676
+          "value": 2123,
+          "share": 0.00733
         },
         {
           "label": "Doctorado universitario",
-          "value": 700,
-          "share": 0.002429
+          "value": 680,
+          "share": 0.002348
         }
       ]
     },
     {
       "cno_2d": "51",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 319141,
-          "share": 0.366839
+          "value": 329377,
+          "share": 0.353894
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 173644,
-          "share": 0.199597
+          "value": 191480,
+          "share": 0.205733
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 124730,
-          "share": 0.143372
+          "value": 131833,
+          "share": 0.141646
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 91474,
-          "share": 0.105146
+          "value": 99122,
+          "share": 0.1065
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 59366,
-          "share": 0.068239
+          "value": 68301,
+          "share": 0.073385
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 52725,
-          "share": 0.060605
+          "value": 57836,
+          "share": 0.062141
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 31405,
-          "share": 0.036099
+          "value": 32948,
+          "share": 0.035401
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 9301,
-          "share": 0.010691
+          "value": 11234,
+          "share": 0.01207
         },
         {
           "label": "Sin estudios",
-          "value": 6177,
-          "share": 0.0071
+          "value": 6495,
+          "share": 0.006978
         },
         {
           "label": "Doctorado universitario",
-          "value": 2012,
-          "share": 0.002313
+          "value": 2095,
+          "share": 0.002251
         }
       ]
     },
     {
       "cno_2d": "52",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 307370,
-          "share": 0.314652
+          "value": 303675,
+          "share": 0.304354
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 180815,
-          "share": 0.185099
+          "value": 188709,
+          "share": 0.189131
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 152433,
-          "share": 0.156044
+          "value": 155777,
+          "share": 0.156125
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 144231,
-          "share": 0.147648
+          "value": 150457,
+          "share": 0.150793
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 92065,
-          "share": 0.094246
+          "value": 97474,
+          "share": 0.097692
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 47629,
-          "share": 0.048757
+          "value": 47249,
+          "share": 0.047355
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 29909,
-          "share": 0.030618
+          "value": 30541,
+          "share": 0.030609
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 16334,
-          "share": 0.016721
+          "value": 18048,
+          "share": 0.018088
         },
         {
           "label": "Sin estudios",
-          "value": 3484,
-          "share": 0.003567
+          "value": 3295,
+          "share": 0.003302
         },
         {
           "label": "Doctorado universitario",
-          "value": 2588,
-          "share": 0.002649
+          "value": 2544,
+          "share": 0.00255
         }
       ]
     },
     {
       "cno_2d": "53",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 109621,
-          "share": 0.319216
+          "value": 105952,
+          "share": 0.316141
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 59676,
-          "share": 0.173776
+          "value": 57458,
+          "share": 0.171444
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 38153,
-          "share": 0.111101
+          "value": 38079,
+          "share": 0.11362
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 35707,
-          "share": 0.103979
+          "value": 35291,
+          "share": 0.105302
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 33869,
-          "share": 0.098626
+          "value": 32139,
+          "share": 0.095897
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 31740,
-          "share": 0.092427
+          "value": 32010,
+          "share": 0.095512
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 23248,
-          "share": 0.067698
+          "value": 22875,
+          "share": 0.068255
         },
         {
           "label": "Sin estudios",
-          "value": 6643,
-          "share": 0.019344
+          "value": 6243,
+          "share": 0.018628
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 3413,
-          "share": 0.009939
+          "value": 3775,
+          "share": 0.011264
         },
         {
           "label": "Doctorado universitario",
-          "value": 1337,
-          "share": 0.003893
+          "value": 1320,
+          "share": 0.003939
         }
       ]
     },
     {
       "cno_2d": "54",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 48778,
-          "share": 0.296835
+          "value": 49247,
+          "share": 0.286385
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 27148,
-          "share": 0.165207
+          "value": 29453,
+          "share": 0.171277
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 21337,
-          "share": 0.129845
+          "value": 22464,
+          "share": 0.130634
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 20093,
-          "share": 0.122274
+          "value": 21660,
+          "share": 0.125959
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 17697,
-          "share": 0.107694
+          "value": 19409,
+          "share": 0.112869
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 12650,
-          "share": 0.076981
+          "value": 12813,
+          "share": 0.074511
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 9467,
-          "share": 0.057611
+          "value": 9226,
+          "share": 0.053652
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 3993,
-          "share": 0.024299
+          "value": 4698,
+          "share": 0.02732
         },
         {
           "label": "Sin estudios",
-          "value": 2236,
-          "share": 0.013607
+          "value": 2046,
+          "share": 0.011898
         },
         {
           "label": "Doctorado universitario",
-          "value": 928,
-          "share": 0.005647
+          "value": 945,
+          "share": 0.005495
         }
       ]
     },
     {
       "cno_2d": "55",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 35392,
-          "share": 0.302856
+          "value": 35691,
+          "share": 0.294165
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 21349,
-          "share": 0.182687
+          "value": 22770,
+          "share": 0.18767
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 20230,
-          "share": 0.173112
+          "value": 20915,
+          "share": 0.172381
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 19489,
-          "share": 0.166771
+          "value": 20499,
+          "share": 0.168952
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 10739,
-          "share": 0.091895
+          "value": 11453,
+          "share": 0.094395
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 5118,
-          "share": 0.043796
+          "value": 5148,
+          "share": 0.04243
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 2431,
-          "share": 0.020802
+          "value": 2419,
+          "share": 0.019937
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 1742,
-          "share": 0.014907
+          "value": 2052,
+          "share": 0.016913
         },
         {
           "label": "Doctorado universitario",
-          "value": 209,
-          "share": 0.001788
+          "value": 228,
+          "share": 0.001879
         },
         {
           "label": "Sin estudios",
-          "value": 162,
-          "share": 0.001386
+          "value": 155,
+          "share": 0.001278
         }
       ]
     },
     {
       "cno_2d": "56",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
       "distribution": [
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 199472,
-          "share": 0.389003
+          "value": 206450,
+          "share": 0.38808
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 114794,
-          "share": 0.223867
+          "value": 121918,
+          "share": 0.229179
         },
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 69258,
-          "share": 0.135065
+          "value": 68163,
+          "share": 0.128131
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 54354,
-          "share": 0.105999
+          "value": 57975,
+          "share": 0.10898
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 34841,
-          "share": 0.067946
+          "value": 35250,
+          "share": 0.066262
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 24780,
-          "share": 0.048325
+          "value": 25799,
+          "share": 0.048496
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 7546,
-          "share": 0.014716
+          "value": 8959,
+          "share": 0.016841
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 6196,
-          "share": 0.012083
+          "value": 5874,
+          "share": 0.011042
         },
         {
           "label": "Doctorado universitario",
-          "value": 1273,
-          "share": 0.002483
+          "value": 1363,
+          "share": 0.002562
         },
         {
           "label": "Sin estudios",
-          "value": 263,
-          "share": 0.000513
+          "value": 227,
+          "share": 0.000427
         }
       ]
     },
     {
       "cno_2d": "57",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 61174,
-          "share": 0.318942
+          "value": 62918,
+          "share": 0.309213
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 40643,
-          "share": 0.2119
+          "value": 44072,
+          "share": 0.216593
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 29428,
-          "share": 0.153428
+          "value": 32597,
+          "share": 0.160199
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 22204,
-          "share": 0.115765
+          "value": 24076,
+          "share": 0.118322
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 19690,
-          "share": 0.102657
+          "value": 20592,
+          "share": 0.1012
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 8087,
-          "share": 0.042163
+          "value": 8423,
+          "share": 0.041395
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 5581,
-          "share": 0.029098
+          "value": 6004,
+          "share": 0.029507
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 3855,
-          "share": 0.020099
+          "value": 3662,
+          "share": 0.017997
         },
         {
           "label": "Sin estudios",
-          "value": 712,
-          "share": 0.003712
+          "value": 717,
+          "share": 0.003524
         },
         {
           "label": "Doctorado universitario",
-          "value": 429,
-          "share": 0.002237
+          "value": 417,
+          "share": 0.002049
         }
       ]
     },
     {
       "cno_2d": "58",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 122958,
-          "share": 0.291203
+          "value": 123175,
+          "share": 0.282034
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 86129,
-          "share": 0.20398
+          "value": 88084,
+          "share": 0.201686
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 62276,
-          "share": 0.147489
+          "value": 66028,
+          "share": 0.151184
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 61121,
-          "share": 0.144753
+          "value": 64603,
+          "share": 0.147922
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 34207,
-          "share": 0.081013
+          "value": 37257,
+          "share": 0.085307
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 23524,
-          "share": 0.055712
+          "value": 24216,
+          "share": 0.055447
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 21295,
-          "share": 0.050433
+          "value": 21837,
+          "share": 0.05
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 6143,
-          "share": 0.014549
+          "value": 6903,
+          "share": 0.015806
         },
         {
           "label": "Sin estudios",
-          "value": 2795,
-          "share": 0.006619
+          "value": 2809,
+          "share": 0.006432
         },
         {
           "label": "Doctorado universitario",
-          "value": 1794,
-          "share": 0.004249
+          "value": 1826,
+          "share": 0.004181
         }
       ]
     },
     {
       "cno_2d": "59",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
       "distribution": [
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 126089,
-          "share": 0.27188
+          "value": 121613,
+          "share": 0.265916
         },
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 96072,
-          "share": 0.207156
+          "value": 93104,
+          "share": 0.203579
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 74687,
-          "share": 0.161044
+          "value": 75602,
+          "share": 0.16531
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 69233,
-          "share": 0.149284
+          "value": 68657,
+          "share": 0.150124
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 49804,
-          "share": 0.10739
+          "value": 50845,
+          "share": 0.111176
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 31216,
-          "share": 0.06731
+          "value": 30513,
+          "share": 0.066719
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 9512,
-          "share": 0.02051
+          "value": 10238,
+          "share": 0.022386
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 5086,
-          "share": 0.010967
+          "value": 4741,
+          "share": 0.010367
         },
         {
           "label": "Doctorado universitario",
-          "value": 1633,
-          "share": 0.003521
+          "value": 1595,
+          "share": 0.003488
         },
         {
           "label": "Sin estudios",
-          "value": 435,
-          "share": 0.000938
+          "value": 428,
+          "share": 0.000936
         }
       ]
     },
     {
       "cno_2d": "61",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 125640,
-          "share": 0.481512
+          "value": 128906,
+          "share": 0.478511
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 30385,
-          "share": 0.11645
+          "value": 30226,
+          "share": 0.112202
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 27642,
-          "share": 0.105937
+          "value": 29010,
+          "share": 0.107688
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 27146,
-          "share": 0.104036
+          "value": 28584,
+          "share": 0.106106
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 20364,
-          "share": 0.078045
+          "value": 21869,
+          "share": 0.08118
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 12014,
-          "share": 0.046043
-        },
-        {
-          "label": "Sin estudios",
-          "value": 8311,
-          "share": 0.031852
+          "value": 12780,
+          "share": 0.047441
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 8141,
-          "share": 0.0312
-        },
-        {
-          "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 1018,
-          "share": 0.003901
-        },
-        {
-          "label": "Doctorado universitario",
-          "value": 267,
-          "share": 0.001023
-        }
-      ]
-    },
-    {
-      "cno_2d": "62",
-      "reference_year": 2023,
-      "source_id": "ine_employment_69953",
-      "quality": "official",
-      "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-      "distribution": [
-        {
-          "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 37483,
-          "share": 0.464295
-        },
-        {
-          "label": "Educaci\u00f3n primaria",
-          "value": 11637,
-          "share": 0.144145
-        },
-        {
-          "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 8301,
-          "share": 0.102823
-        },
-        {
-          "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 8162,
-          "share": 0.101101
-        },
-        {
-          "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 6836,
-          "share": 0.084676
-        },
-        {
-          "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 3057,
-          "share": 0.037866
-        },
-        {
-          "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 2413,
-          "share": 0.029889
+          "value": 8349,
+          "share": 0.030992
         },
         {
           "label": "Sin estudios",
-          "value": 2354,
-          "share": 0.029159
+          "value": 8242,
+          "share": 0.030595
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 388,
-          "share": 0.004806
+          "value": 1144,
+          "share": 0.004247
         },
         {
           "label": "Doctorado universitario",
-          "value": 100,
-          "share": 0.001239
-        }
-      ]
-    },
-    {
-      "cno_2d": "63",
-      "reference_year": 2023,
-      "source_id": "ine_employment_69953",
-      "quality": "official",
-      "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-      "distribution": [
-        {
-          "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 9914,
-          "share": 0.435799
-        },
-        {
-          "label": "Educaci\u00f3n primaria",
-          "value": 3257,
-          "share": 0.143171
-        },
-        {
-          "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 2348,
-          "share": 0.103213
-        },
-        {
-          "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 2313,
-          "share": 0.101675
-        },
-        {
-          "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 2002,
-          "share": 0.088004
-        },
-        {
-          "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 1136,
-          "share": 0.049936
-        },
-        {
-          "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 996,
-          "share": 0.043782
-        },
-        {
-          "label": "Sin estudios",
-          "value": 587,
-          "share": 0.025803
-        },
-        {
-          "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 134,
-          "share": 0.00589
-        },
-        {
-          "label": "Doctorado universitario",
-          "value": 62,
-          "share": 0.002725
-        }
-      ]
-    },
-    {
-      "cno_2d": "64",
-      "reference_year": 2023,
-      "source_id": "ine_employment_69953",
-      "quality": "official",
-      "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-      "distribution": [
-        {
-          "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 18198,
-          "share": 0.486552
-        },
-        {
-          "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 4368,
-          "share": 0.116785
-        },
-        {
-          "label": "Educaci\u00f3n primaria",
-          "value": 4272,
-          "share": 0.114218
-        },
-        {
-          "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 4116,
-          "share": 0.110048
-        },
-        {
-          "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 2903,
-          "share": 0.077616
-        },
-        {
-          "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 1149,
-          "share": 0.03072
-        },
-        {
-          "label": "Sin estudios",
-          "value": 1013,
-          "share": 0.027084
-        },
-        {
-          "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 999,
-          "share": 0.02671
-        },
-        {
-          "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 296,
-          "share": 0.007914
-        },
-        {
-          "label": "Doctorado universitario",
-          "value": 88,
-          "share": 0.002353
-        }
-      ]
-    },
-    {
-      "cno_2d": "71",
-      "reference_year": 2023,
-      "source_id": "ine_employment_69953",
-      "quality": "official",
-      "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-      "distribution": [
-        {
-          "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 335347,
-          "share": 0.555452
-        },
-        {
-          "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 68651,
-          "share": 0.11371
-        },
-        {
-          "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 67506,
-          "share": 0.111814
-        },
-        {
-          "label": "Educaci\u00f3n primaria",
-          "value": 58920,
-          "share": 0.097592
-        },
-        {
-          "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 36257,
-          "share": 0.060054
-        },
-        {
-          "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 14728,
-          "share": 0.024395
-        },
-        {
-          "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 10628,
-          "share": 0.017604
-        },
-        {
-          "label": "Sin estudios",
-          "value": 9479,
-          "share": 0.015701
-        },
-        {
-          "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 1594,
-          "share": 0.00264
-        },
-        {
-          "label": "Doctorado universitario",
-          "value": 627,
+          "value": 280,
           "share": 0.001039
         }
       ]
     },
     {
-      "cno_2d": "72",
-      "reference_year": 2023,
+      "cno_2d": "62",
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 113479,
-          "share": 0.490773
-        },
-        {
-          "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 36136,
-          "share": 0.156281
-        },
-        {
-          "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 27092,
-          "share": 0.117167
-        },
-        {
-          "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 24452,
-          "share": 0.10575
+          "value": 35673,
+          "share": 0.461846
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 17078,
-          "share": 0.073859
+          "value": 10557,
+          "share": 0.136678
+        },
+        {
+          "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
+          "value": 8229,
+          "share": 0.106538
+        },
+        {
+          "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
+          "value": 7938,
+          "share": 0.102771
+        },
+        {
+          "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
+          "value": 6874,
+          "share": 0.088995
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 6154,
-          "share": 0.026615
+          "value": 3068,
+          "share": 0.03972
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 4208,
-          "share": 0.018199
+          "value": 2403,
+          "share": 0.031111
         },
         {
           "label": "Sin estudios",
-          "value": 1887,
-          "share": 0.008161
+          "value": 1963,
+          "share": 0.025414
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 505,
-          "share": 0.002184
+          "value": 433,
+          "share": 0.005606
         },
         {
           "label": "Doctorado universitario",
-          "value": 234,
-          "share": 0.001012
+          "value": 102,
+          "share": 0.001321
+        }
+      ]
+    },
+    {
+      "cno_2d": "63",
+      "reference_year": 2024,
+      "source_id": "ine_employment_69953",
+      "quality": "official",
+      "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
+      "distribution": [
+        {
+          "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
+          "value": 9618,
+          "share": 0.432581
+        },
+        {
+          "label": "Educaci\u00f3n primaria",
+          "value": 3025,
+          "share": 0.136053
+        },
+        {
+          "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
+          "value": 2385,
+          "share": 0.107268
+        },
+        {
+          "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
+          "value": 2285,
+          "share": 0.102771
+        },
+        {
+          "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
+          "value": 2044,
+          "share": 0.091931
+        },
+        {
+          "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
+          "value": 1133,
+          "share": 0.050958
+        },
+        {
+          "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
+          "value": 988,
+          "share": 0.044436
+        },
+        {
+          "label": "Sin estudios",
+          "value": 545,
+          "share": 0.024512
+        },
+        {
+          "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
+          "value": 157,
+          "share": 0.007061
+        },
+        {
+          "label": "Doctorado universitario",
+          "value": 54,
+          "share": 0.002429
+        }
+      ]
+    },
+    {
+      "cno_2d": "64",
+      "reference_year": 2024,
+      "source_id": "ine_employment_69953",
+      "quality": "official",
+      "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
+      "distribution": [
+        {
+          "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
+          "value": 16920,
+          "share": 0.479415
+        },
+        {
+          "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
+          "value": 4357,
+          "share": 0.123452
+        },
+        {
+          "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
+          "value": 3909,
+          "share": 0.110759
+        },
+        {
+          "label": "Educaci\u00f3n primaria",
+          "value": 3872,
+          "share": 0.10971
+        },
+        {
+          "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
+          "value": 2769,
+          "share": 0.078457
+        },
+        {
+          "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
+          "value": 1178,
+          "share": 0.033378
+        },
+        {
+          "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
+          "value": 939,
+          "share": 0.026606
+        },
+        {
+          "label": "Sin estudios",
+          "value": 924,
+          "share": 0.026181
+        },
+        {
+          "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
+          "value": 337,
+          "share": 0.009549
+        },
+        {
+          "label": "Doctorado universitario",
+          "value": 88,
+          "share": 0.002493
+        }
+      ]
+    },
+    {
+      "cno_2d": "71",
+      "reference_year": 2024,
+      "source_id": "ine_employment_69953",
+      "quality": "official",
+      "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
+      "distribution": [
+        {
+          "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
+          "value": 339002,
+          "share": 0.548107
+        },
+        {
+          "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
+          "value": 71655,
+          "share": 0.115854
+        },
+        {
+          "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
+          "value": 70568,
+          "share": 0.114096
+        },
+        {
+          "label": "Educaci\u00f3n primaria",
+          "value": 60504,
+          "share": 0.097824
+        },
+        {
+          "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
+          "value": 37733,
+          "share": 0.061008
+        },
+        {
+          "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
+          "value": 15992,
+          "share": 0.025856
+        },
+        {
+          "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
+          "value": 11071,
+          "share": 0.0179
+        },
+        {
+          "label": "Sin estudios",
+          "value": 9617,
+          "share": 0.015549
+        },
+        {
+          "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
+          "value": 1685,
+          "share": 0.002724
+        },
+        {
+          "label": "Doctorado universitario",
+          "value": 669,
+          "share": 0.001082
+        }
+      ]
+    },
+    {
+      "cno_2d": "72",
+      "reference_year": 2024,
+      "source_id": "ine_employment_69953",
+      "quality": "official",
+      "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
+      "distribution": [
+        {
+          "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
+          "value": 118639,
+          "share": 0.483172
+        },
+        {
+          "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
+          "value": 38511,
+          "share": 0.156841
+        },
+        {
+          "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
+          "value": 30395,
+          "share": 0.123787
+        },
+        {
+          "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
+          "value": 26080,
+          "share": 0.106214
+        },
+        {
+          "label": "Educaci\u00f3n primaria",
+          "value": 18289,
+          "share": 0.074484
+        },
+        {
+          "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
+          "value": 6468,
+          "share": 0.026342
+        },
+        {
+          "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
+          "value": 4335,
+          "share": 0.017655
+        },
+        {
+          "label": "Sin estudios",
+          "value": 2020,
+          "share": 0.008227
+        },
+        {
+          "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
+          "value": 542,
+          "share": 0.002207
+        },
+        {
+          "label": "Doctorado universitario",
+          "value": 263,
+          "share": 0.001071
         }
       ]
     },
     {
       "cno_2d": "73",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 90212,
-          "share": 0.400908
+          "value": 89435,
+          "share": 0.396049
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 46990,
-          "share": 0.208827
+          "value": 47597,
+          "share": 0.210776
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 44521,
-          "share": 0.197854
+          "value": 44810,
+          "share": 0.198434
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 21812,
-          "share": 0.096934
+          "value": 21993,
+          "share": 0.097393
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 9765,
-          "share": 0.043396
+          "value": 9628,
+          "share": 0.042636
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 6027,
-          "share": 0.026784
+          "value": 6374,
+          "share": 0.028226
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 3715,
-          "share": 0.01651
+          "value": 3836,
+          "share": 0.016987
         },
         {
           "label": "Sin estudios",
-          "value": 1262,
-          "share": 0.005608
+          "value": 1324,
+          "share": 0.005863
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 513,
-          "share": 0.00228
+          "value": 615,
+          "share": 0.002723
         },
         {
           "label": "Doctorado universitario",
-          "value": 202,
-          "share": 0.000898
+          "value": 206,
+          "share": 0.000912
         }
       ]
     },
     {
       "cno_2d": "74",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 92388,
-          "share": 0.315796
+          "value": 95460,
+          "share": 0.309891
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 75096,
-          "share": 0.256689
+          "value": 79415,
+          "share": 0.257804
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 64944,
-          "share": 0.221988
+          "value": 69142,
+          "share": 0.224455
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 26291,
-          "share": 0.089867
+          "value": 28929,
+          "share": 0.093912
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 15088,
-          "share": 0.051573
+          "value": 15548,
+          "share": 0.050473
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 9743,
-          "share": 0.033303
+          "value": 10203,
+          "share": 0.033122
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 5807,
-          "share": 0.019849
+          "value": 5949,
+          "share": 0.019312
         },
         {
           "label": "Sin estudios",
-          "value": 2088,
-          "share": 0.007137
+          "value": 2209,
+          "share": 0.007171
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 827,
-          "share": 0.002827
+          "value": 906,
+          "share": 0.002941
         },
         {
           "label": "Doctorado universitario",
-          "value": 284,
-          "share": 0.000971
+          "value": 283,
+          "share": 0.000919
         }
       ]
     },
     {
       "cno_2d": "75",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
-      "dominant_level": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
+      "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
-          "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 76851,
-          "share": 0.277277
+          "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
+          "value": 80619,
+          "share": 0.27473
         },
         {
-          "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 73839,
-          "share": 0.26641
+          "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
+          "value": 78659,
+          "share": 0.268051
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 60402,
-          "share": 0.21793
+          "value": 62637,
+          "share": 0.213452
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 27714,
-          "share": 0.099992
+          "value": 31212,
+          "share": 0.106363
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 14056,
-          "share": 0.050714
+          "value": 14299,
+          "share": 0.048728
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 12020,
-          "share": 0.043368
+          "value": 13626,
+          "share": 0.046434
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 9132,
-          "share": 0.032948
+          "value": 8939,
+          "share": 0.030462
         },
         {
           "label": "Sin estudios",
-          "value": 1379,
-          "share": 0.004975
+          "value": 1661,
+          "share": 0.00566
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 1340,
-          "share": 0.004835
+          "value": 1347,
+          "share": 0.00459
         },
         {
           "label": "Doctorado universitario",
-          "value": 430,
-          "share": 0.001551
+          "value": 449,
+          "share": 0.00153
         }
       ]
     },
     {
       "cno_2d": "76",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 26812,
-          "share": 0.404136
+          "value": 27508,
+          "share": 0.397888
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 10405,
-          "share": 0.156834
+          "value": 11174,
+          "share": 0.161626
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 10248,
-          "share": 0.154468
+          "value": 11120,
+          "share": 0.160845
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 9505,
-          "share": 0.143268
+          "value": 9842,
+          "share": 0.142359
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 3130,
-          "share": 0.047178
+          "value": 3322,
+          "share": 0.048051
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 3062,
-          "share": 0.046153
+          "value": 2949,
+          "share": 0.042656
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 2320,
-          "share": 0.034969
+          "value": 2307,
+          "share": 0.033369
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 450,
-          "share": 0.006783
+          "value": 488,
+          "share": 0.007059
         },
         {
           "label": "Sin estudios",
-          "value": 238,
-          "share": 0.003587
+          "value": 259,
+          "share": 0.003746
         },
         {
           "label": "Doctorado universitario",
-          "value": 174,
-          "share": 0.002623
+          "value": 166,
+          "share": 0.002401
         }
       ]
     },
     {
       "cno_2d": "77",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 90915,
-          "share": 0.467038
+          "value": 90727,
+          "share": 0.45594
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 26531,
-          "share": 0.136292
+          "value": 27371,
+          "share": 0.13755
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 23979,
-          "share": 0.123182
+          "value": 25220,
+          "share": 0.126741
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 18902,
-          "share": 0.097101
+          "value": 19980,
+          "share": 0.100408
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 15814,
-          "share": 0.081238
+          "value": 15845,
+          "share": 0.079628
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 7757,
-          "share": 0.039848
+          "value": 8621,
+          "share": 0.043324
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 5328,
-          "share": 0.02737
+          "value": 5580,
+          "share": 0.028042
         },
         {
           "label": "Sin estudios",
-          "value": 3777,
-          "share": 0.019403
+          "value": 3848,
+          "share": 0.019338
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 1337,
-          "share": 0.006868
+          "value": 1449,
+          "share": 0.007282
         },
         {
           "label": "Doctorado universitario",
-          "value": 323,
-          "share": 0.001659
+          "value": 348,
+          "share": 0.001749
         }
       ]
     },
     {
       "cno_2d": "78",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 67560,
-          "share": 0.482502
+          "value": 64260,
+          "share": 0.470666
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 21472,
-          "share": 0.15335
+          "value": 21341,
+          "share": 0.15631
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 15903,
-          "share": 0.113577
+          "value": 15921,
+          "share": 0.116612
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 15073,
-          "share": 0.107649
+          "value": 14745,
+          "share": 0.107998
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 8621,
-          "share": 0.06157
+          "value": 8301,
+          "share": 0.0608
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 5506,
-          "share": 0.039323
+          "value": 5960,
+          "share": 0.043653
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 3808,
-          "share": 0.027196
+          "value": 3921,
+          "share": 0.028719
         },
         {
           "label": "Sin estudios",
-          "value": 1054,
-          "share": 0.007527
+          "value": 966,
+          "share": 0.007075
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 796,
-          "share": 0.005685
+          "value": 873,
+          "share": 0.006394
         },
         {
           "label": "Doctorado universitario",
-          "value": 227,
-          "share": 0.001621
+          "value": 242,
+          "share": 0.001773
         }
       ]
     },
     {
       "cno_2d": "81",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 113489,
-          "share": 0.395847
+          "value": 113556,
+          "share": 0.388763
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 55161,
-          "share": 0.1924
+          "value": 56574,
+          "share": 0.193683
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 48031,
-          "share": 0.167531
+          "value": 49304,
+          "share": 0.168794
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 31066,
-          "share": 0.108358
-        },
-        {
-          "label": "Educaci\u00f3n primaria",
-          "value": 13536,
-          "share": 0.047213
+          "value": 32355,
+          "share": 0.110768
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 13143,
-          "share": 0.045843
+          "value": 13870,
+          "share": 0.047484
+        },
+        {
+          "label": "Educaci\u00f3n primaria",
+          "value": 13511,
+          "share": 0.046255
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 7763,
-          "share": 0.027077
+          "value": 8074,
+          "share": 0.027642
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 2327,
-          "share": 0.008117
+          "value": 2551,
+          "share": 0.008733
         },
         {
           "label": "Sin estudios",
-          "value": 1743,
-          "share": 0.00608
+          "value": 1860,
+          "share": 0.006368
         },
         {
           "label": "Doctorado universitario",
-          "value": 440,
-          "share": 0.001535
+          "value": 441,
+          "share": 0.00151
         }
       ]
     },
     {
       "cno_2d": "82",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 23075,
-          "share": 0.366241
+          "value": 25161,
+          "share": 0.357472
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 13660,
-          "share": 0.216808
+          "value": 14923,
+          "share": 0.212017
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 11591,
-          "share": 0.18397
+          "value": 13267,
+          "share": 0.188489
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 6631,
-          "share": 0.105246
+          "value": 8034,
+          "share": 0.114142
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 3219,
-          "share": 0.051091
+          "value": 3561,
+          "share": 0.050592
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 2447,
-          "share": 0.038838
+          "value": 2789,
+          "share": 0.039624
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 1744,
-          "share": 0.02768
+          "value": 1910,
+          "share": 0.027136
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 318,
-          "share": 0.005047
+          "value": 377,
+          "share": 0.005356
         },
         {
           "label": "Sin estudios",
-          "value": 251,
-          "share": 0.003984
+          "value": 285,
+          "share": 0.004049
         },
         {
           "label": "Doctorado universitario",
-          "value": 69,
-          "share": 0.001095
+          "value": 79,
+          "share": 0.001122
         }
       ]
     },
     {
       "cno_2d": "83",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 66074,
-          "share": 0.513475
+          "value": 67584,
+          "share": 0.510249
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 17098,
-          "share": 0.132872
+          "value": 17918,
+          "share": 0.135278
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 12890,
-          "share": 0.100171
+          "value": 13182,
+          "share": 0.099522
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 12670,
-          "share": 0.098461
+          "value": 13128,
+          "share": 0.099114
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 9942,
-          "share": 0.077261
+          "value": 10030,
+          "share": 0.075725
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 4581,
-          "share": 0.0356
+          "value": 4892,
+          "share": 0.036934
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 2982,
-          "share": 0.023174
+          "value": 3065,
+          "share": 0.02314
         },
         {
           "label": "Sin estudios",
-          "value": 1638,
-          "share": 0.012729
+          "value": 1752,
+          "share": 0.013227
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 658,
-          "share": 0.005113
+          "value": 750,
+          "share": 0.005662
         },
         {
           "label": "Doctorado universitario",
-          "value": 147,
-          "share": 0.001142
+          "value": 152,
+          "share": 0.001148
         }
       ]
     },
     {
       "cno_2d": "84",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 334661,
-          "share": 0.468378
+          "value": 329160,
+          "share": 0.458731
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 109658,
-          "share": 0.153473
+          "value": 111230,
+          "share": 0.155015
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 103356,
-          "share": 0.144653
+          "value": 105486,
+          "share": 0.14701
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 66992,
-          "share": 0.093759
+          "value": 68558,
+          "share": 0.095545
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 47468,
-          "share": 0.066434
+          "value": 47268,
+          "share": 0.065875
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 24918,
-          "share": 0.034874
+          "value": 27443,
+          "share": 0.038246
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 17926,
-          "share": 0.025088
+          "value": 18936,
+          "share": 0.02639
         },
         {
           "label": "Sin estudios",
-          "value": 6209,
-          "share": 0.00869
+          "value": 5784,
+          "share": 0.008061
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 2173,
-          "share": 0.003041
+          "value": 2453,
+          "share": 0.003419
         },
         {
           "label": "Doctorado universitario",
-          "value": 1150,
-          "share": 0.001609
+          "value": 1226,
+          "share": 0.001709
         }
       ]
     },
     {
       "cno_2d": "91",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 109083,
-          "share": 0.329503
+          "value": 102211,
+          "share": 0.322399
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 69029,
-          "share": 0.208513
+          "value": 65405,
+          "share": 0.206303
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 62583,
-          "share": 0.189042
+          "value": 61402,
+          "share": 0.193677
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 27929,
-          "share": 0.084364
+          "value": 27263,
+          "share": 0.085994
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 19754,
-          "share": 0.05967
+          "value": 19948,
+          "share": 0.062921
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 16006,
-          "share": 0.048349
+          "value": 15444,
+          "share": 0.048714
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 13533,
-          "share": 0.040879
+          "value": 12974,
+          "share": 0.040923
         },
         {
           "label": "Sin estudios",
-          "value": 11310,
-          "share": 0.034164
-        },
-        {
-          "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 915,
-          "share": 0.002764
+          "value": 10674,
+          "share": 0.033668
         },
         {
           "label": "Doctorado universitario",
-          "value": 911,
-          "share": 0.002752
+          "value": 862,
+          "share": 0.002719
+        },
+        {
+          "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
+          "value": 850,
+          "share": 0.002681
         }
       ]
     },
     {
       "cno_2d": "92",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 352894,
-          "share": 0.503674
+          "value": 344154,
+          "share": 0.491708
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 95516,
-          "share": 0.136327
+          "value": 98094,
+          "share": 0.140151
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 87645,
-          "share": 0.125093
+          "value": 87600,
+          "share": 0.125158
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 57532,
-          "share": 0.082113
+          "value": 57573,
+          "share": 0.082257
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 49586,
-          "share": 0.070772
+          "value": 50857,
+          "share": 0.072662
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 27897,
-          "share": 0.039816
+          "value": 30543,
+          "share": 0.043638
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 18108,
-          "share": 0.025845
+          "value": 19528,
+          "share": 0.027901
         },
         {
           "label": "Sin estudios",
-          "value": 7941,
-          "share": 0.011334
+          "value": 7738,
+          "share": 0.011056
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 2477,
-          "share": 0.003535
+          "value": 2683,
+          "share": 0.003833
         },
         {
           "label": "Doctorado universitario",
-          "value": 1044,
-          "share": 0.00149
+          "value": 1145,
+          "share": 0.001636
         }
       ]
     },
     {
       "cno_2d": "93",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 43498,
-          "share": 0.368552
+          "value": 45778,
+          "share": 0.356463
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 22962,
-          "share": 0.194554
+          "value": 25776,
+          "share": 0.200712
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 17108,
-          "share": 0.144954
+          "value": 18278,
+          "share": 0.142327
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 11144,
-          "share": 0.094421
+          "value": 12456,
+          "share": 0.096992
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 10201,
-          "share": 0.086432
+          "value": 11189,
+          "share": 0.087126
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 6399,
-          "share": 0.054218
+          "value": 7645,
+          "share": 0.05953
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 4004,
-          "share": 0.033925
+          "value": 4286,
+          "share": 0.033374
         },
         {
           "label": "Sin estudios",
-          "value": 1636,
-          "share": 0.013862
+          "value": 1747,
+          "share": 0.013603
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 803,
-          "share": 0.006804
+          "value": 957,
+          "share": 0.007452
         },
         {
           "label": "Doctorado universitario",
-          "value": 269,
-          "share": 0.002279
+          "value": 311,
+          "share": 0.002422
         }
       ]
     },
     {
       "cno_2d": "94",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 70627,
-          "share": 0.394045
+          "value": 69986,
+          "share": 0.385165
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 26799,
-          "share": 0.149518
+          "value": 27268,
+          "share": 0.150068
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 24858,
-          "share": 0.138689
+          "value": 25419,
+          "share": 0.139892
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 20066,
-          "share": 0.111953
+          "value": 20633,
+          "share": 0.113553
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 13483,
-          "share": 0.075225
+          "value": 14457,
+          "share": 0.079563
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 9746,
-          "share": 0.054375
+          "value": 9857,
+          "share": 0.054248
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 8852,
-          "share": 0.049387
+          "value": 9032,
+          "share": 0.049707
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 2572,
-          "share": 0.01435
+          "value": 2886,
+          "share": 0.015883
         },
         {
           "label": "Sin estudios",
-          "value": 1681,
-          "share": 0.009379
+          "value": 1608,
+          "share": 0.00885
         },
         {
           "label": "Doctorado universitario",
-          "value": 552,
-          "share": 0.00308
+          "value": 558,
+          "share": 0.003071
         }
       ]
     },
     {
       "cno_2d": "95",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 207707,
-          "share": 0.501951
+          "value": 203779,
+          "share": 0.497207
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 68071,
-          "share": 0.164503
+          "value": 68585,
+          "share": 0.167343
         },
         {
           "label": "Sin estudios",
-          "value": 45888,
-          "share": 0.110894
+          "value": 44884,
+          "share": 0.109514
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 31220,
-          "share": 0.075447
+          "value": 31117,
+          "share": 0.075923
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 28629,
-          "share": 0.069186
+          "value": 28795,
+          "share": 0.070258
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 17092,
-          "share": 0.041305
+          "value": 17124,
+          "share": 0.041781
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 8308,
-          "share": 0.020077
+          "value": 8553,
+          "share": 0.020869
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 5077,
-          "share": 0.012269
+          "value": 5046,
+          "share": 0.012312
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 1426,
-          "share": 0.003446
+          "value": 1572,
+          "share": 0.003836
         },
         {
           "label": "Doctorado universitario",
-          "value": 381,
-          "share": 0.000921
+          "value": 392,
+          "share": 0.000956
         }
       ]
     },
     {
       "cno_2d": "96",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 56604,
-          "share": 0.523297
+          "value": 55199,
+          "share": 0.511803
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 12492,
-          "share": 0.115487
+          "value": 13208,
+          "share": 0.122464
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 12351,
-          "share": 0.114183
+          "value": 12788,
+          "share": 0.11857
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 11503,
-          "share": 0.106344
+          "value": 11391,
+          "share": 0.105617
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 6070,
-          "share": 0.056116
+          "value": 6118,
+          "share": 0.056726
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 3405,
-          "share": 0.031479
+          "value": 3510,
+          "share": 0.032545
         },
         {
           "label": "Sin estudios",
-          "value": 2634,
-          "share": 0.024351
+          "value": 2603,
+          "share": 0.024135
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 2578,
-          "share": 0.023833
+          "value": 2522,
+          "share": 0.023384
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 373,
-          "share": 0.003448
+          "value": 369,
+          "share": 0.003421
         },
         {
           "label": "Doctorado universitario",
-          "value": 158,
-          "share": 0.001461
+          "value": 144,
+          "share": 0.001335
         }
       ]
     },
     {
       "cno_2d": "97",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 168504,
-          "share": 0.429927
+          "value": 167012,
+          "share": 0.423083
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 60858,
-          "share": 0.155275
+          "value": 61759,
+          "share": 0.156451
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 51106,
-          "share": 0.130394
+          "value": 51751,
+          "share": 0.131098
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 44411,
-          "share": 0.113312
+          "value": 45885,
+          "share": 0.116238
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 22509,
-          "share": 0.05743
+          "value": 22859,
+          "share": 0.057908
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 20334,
-          "share": 0.051881
+          "value": 21174,
+          "share": 0.053639
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 14849,
-          "share": 0.037886
+          "value": 14654,
+          "share": 0.037122
         },
         {
           "label": "Sin estudios",
-          "value": 5609,
-          "share": 0.014311
+          "value": 5876,
+          "share": 0.014885
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 3019,
-          "share": 0.007703
+          "value": 3073,
+          "share": 0.007785
         },
         {
           "label": "Doctorado universitario",
-          "value": 737,
-          "share": 0.00188
+          "value": 707,
+          "share": 0.001791
         }
       ]
     },
     {
       "cno_2d": "98",
-      "reference_year": 2023,
+      "reference_year": 2024,
       "source_id": "ine_employment_69953",
       "quality": "official",
       "dominant_level": "Primera etapa de Educaci\u00f3n Secundaria y similar",
       "distribution": [
         {
           "label": "Primera etapa de Educaci\u00f3n Secundaria y similar",
-          "value": 102635,
-          "share": 0.402768
+          "value": 103003,
+          "share": 0.393494
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria con orientaci\u00f3n profesional; Educaci\u00f3n postsecundaria no superior",
-          "value": 42364,
-          "share": 0.166248
+          "value": 43460,
+          "share": 0.166027
         },
         {
           "label": "Segunda etapa de educaci\u00f3n secundaria, con orientaci\u00f3n general",
-          "value": 39432,
-          "share": 0.154742
+          "value": 41542,
+          "share": 0.1587
         },
         {
           "label": "Ense\u00f1anzas de formaci\u00f3n profesional, artes pl\u00e1sticas y dise\u00f1o y deportivas de grado superior y equivalentes",
-          "value": 30394,
-          "share": 0.119274
+          "value": 31551,
+          "share": 0.120532
         },
         {
           "label": "Grados universitarios de hasta 240 cr\u00e9ditos ECTS, diplomados universitarios y equivalentes",
-          "value": 15237,
-          "share": 0.059794
+          "value": 16490,
+          "share": 0.062995
         },
         {
           "label": "Educaci\u00f3n primaria",
-          "value": 11422,
-          "share": 0.044823
+          "value": 11976,
+          "share": 0.045751
         },
         {
           "label": "Grados universitarios de m\u00e1s de 240 cr\u00e9ditos ECTS, licenciados y equivalentes",
-          "value": 9176,
-          "share": 0.036009
+          "value": 9327,
+          "share": 0.035631
         },
         {
           "label": "M\u00e1steres, especialidades en Ciencias de la Salud por el sistema de residencia y similares",
-          "value": 2071,
-          "share": 0.008127
+          "value": 2318,
+          "share": 0.008855
         },
         {
           "label": "Sin estudios",
-          "value": 1596,
-          "share": 0.006263
+          "value": 1610,
+          "share": 0.006151
         },
         {
           "label": "Doctorado universitario",
-          "value": 497,
-          "share": 0.00195
+          "value": 488,
+          "share": 0.001864
         }
       ]
     }

@@ -33,10 +33,51 @@ RAW_SEPE_REPORT_DIR = RAW_DIR / "sepe" / "reports"
 SITE_DIR = ROOT / "site"
 AI_SCORES_4D_PATH = DATA_DIR / "ai_scores_4d.json"
 
-EMPLOYMENT_REFERENCE_YEAR = 2023
-SALARY_REFERENCE_YEAR = 2018
-MAJOR_GROUP_PAY_REFERENCE_YEAR = 2024
+# INE tables. A table id changes only when INE moves a series to a new table.
+EMPLOYMENT_TABLE_ID = 69953  # Annual population census: employed people by 2-digit occupation and education
+SALARY_TABLE_ID = 36830  # Encuesta de Estructura Salarial 2022 (the 2018 edition was table 70672)
+MAJOR_GROUP_PAY_TABLE_ID = 82372  # Mean pay by major group; table 66244 has no figures after 2024
+
+EMPLOYMENT_REFERENCE_YEAR = 2024
+SALARY_REFERENCE_YEAR = 2022
+MAJOR_GROUP_PAY_REFERENCE_YEAR = 2025
 SEPE_REFERENCE_YEAR = 2025
+
+# Columns of the public download, site/ocupaciones.csv, in order.
+PUBLIC_CSV_COLUMNS = [
+    "code",
+    "title",
+    "slug",
+    "category",
+    "jobs",
+    "jobs_year",
+    "pay",
+    "pay_year",
+    "outlook",
+    "outlook_desc",
+    "education",
+    "education_year",
+    "exposure",
+    "exposure_confidence",
+    "url",
+]
+# The second public download: one row per 4-digit occupation. After "exposicion" the file has one
+# column per model ("exposicion_<model id>"), taken from the scores themselves.
+# The column guide on the homepage (site/index.html, #datos) is written by hand: keep it in step.
+PUBLIC_DETAIL_CSV_NAME = "ocupaciones-detalle.csv"
+PUBLIC_DETAIL_CSV_COLUMNS_BEFORE_MODELS = ["codigo", "ocupacion", "codigo_grupo", "grupo", "exposicion"]
+PUBLIC_DETAIL_CSV_COLUMNS_AFTER_MODELS = [
+    "confianza",
+    "exposicion_calidad",
+    "contratos",
+    "contratos_variacion_pct",
+    "demandantes",
+    "demandantes_variacion_pct",
+    "parados",
+    "sepe_anio",
+    "sepe_calidad",
+    "sepe_url",
+]
 MAX_SEPE_WORKERS = 6
 EILU_04049_CSV_URL = "https://www.ine.es/jaxi/files/_px/es/csv_bd/t13/p100/2019/p01/l0/04049.csv_bd"
 EILU_04049_HTML_URL = "https://www.ine.es/jaxi/Tabla.htm?L=0&file=04049.px&path=%2Ft13%2Fp100%2F2019%2Fp01%2F"
@@ -240,29 +281,26 @@ def round_or_none(value: float | int | None, digits: int = 2) -> float | int | N
 
 
 def ensure_ine_exports() -> dict[str, Path]:
-    downloads = {
-        "69953_csv": RAW_INE_DIR / "69953.csv",
-        "69953_px": RAW_INE_DIR / "69953.px",
-        "70672_csv": RAW_INE_DIR / "70672.csv",
-        "70672_px": RAW_INE_DIR / "70672.px",
-        "66244_csv": RAW_INE_DIR / "66244.csv",
-        "66244_px": RAW_INE_DIR / "66244.px",
-    }
+    """Return the cached exports of the three INE tables, downloading any that is missing.
 
-    for key, path in downloads.items():
-        if "69953" in key:
-            table_id = 69953
-        elif "70672" in key:
-            table_id = 70672
-        else:
-            table_id = 66244
-
-        if key.endswith("_csv"):
-            url = ine_export_url(table_id, "csv_bd", "csv", is_px=False)
-        else:
-            url = ine_export_url(table_id, "px", "px", is_px=False)
-        download_to_path(url, path)
+    A cached file is never refreshed on its own. To pick up a new year of a table
+    that keeps its id, delete its files in raw/ine/ and run the build again.
+    """
+    downloads: dict[str, Path] = {}
+    for table_id in (EMPLOYMENT_TABLE_ID, SALARY_TABLE_ID, MAJOR_GROUP_PAY_TABLE_ID):
+        for export_key, extension in (("csv_bd", "csv"), ("px", "px")):
+            path = RAW_INE_DIR / f"{table_id}.{extension}"
+            download_to_path(ine_export_url(table_id, export_key, extension, is_px=False), path)
+            downloads[f"{table_id}_{extension}"] = path
     return downloads
+
+
+def require_rows(parsed: dict[str, Any], table_id: int, year: int) -> None:
+    if not parsed:
+        raise ValueError(
+            f"INE table {table_id} has no usable rows for {year}. "
+            f"Delete raw/ine/{table_id}.csv and .px to download the current export."
+        )
 
 
 def ensure_specific_salary_exports() -> dict[str, Path]:
@@ -349,7 +387,7 @@ def build_jobs_and_education(rows: list[dict[str, str]]) -> tuple[dict[str, Any]
                 "label_full": normalize_text(row["Ocupación"]),
                 "jobs_stock": int(value),
                 "reference_year": EMPLOYMENT_REFERENCE_YEAR,
-                "source_id": "ine_employment_69953",
+                "source_id": f"ine_employment_{EMPLOYMENT_TABLE_ID}",
                 "quality": "official",
             }
         else:
@@ -371,7 +409,7 @@ def build_jobs_and_education(rows: list[dict[str, str]]) -> tuple[dict[str, Any]
         education[code] = {
             "cno_2d": code,
             "reference_year": EMPLOYMENT_REFERENCE_YEAR,
-            "source_id": "ine_employment_69953",
+            "source_id": f"ine_employment_{EMPLOYMENT_TABLE_ID}",
             "quality": "official",
             "dominant_level": distribution[0]["label"] if distribution else None,
             "distribution": distribution,
@@ -380,7 +418,12 @@ def build_jobs_and_education(rows: list[dict[str, str]]) -> tuple[dict[str, Any]
     return jobs, education
 
 
-def build_pay_70672(rows: list[dict[str, str]]) -> dict[str, Any]:
+def build_pay_by_occupation(rows: list[dict[str, str]]) -> dict[str, Any]:
+    """Mean and percentiles of annual gross pay by 2-digit occupation.
+
+    The survey runs every four years, so the figures stay labelled
+    ``official_but_old`` even when they come from the latest edition.
+    """
     pay: dict[str, Any] = {}
 
     for row in rows:
@@ -402,7 +445,7 @@ def build_pay_70672(rows: list[dict[str, str]]) -> dict[str, Any]:
                 "label": label,
                 "label_full": normalize_text(row["Grupos y subgrupos principales de la CNO-11"]),
                 "reference_year": SALARY_REFERENCE_YEAR,
-                "source_id": "ine_salary_70672",
+                "source_id": f"ine_salary_{SALARY_TABLE_ID}",
                 "quality": "official_but_old",
                 "mean_annual_gross": None,
                 "mean_low_reliability": False,
@@ -423,33 +466,105 @@ def build_pay_70672(rows: list[dict[str, str]]) -> dict[str, Any]:
     return pay
 
 
-def build_major_group_pay_66244(rows: list[dict[str, str]]) -> dict[str, Any]:
+def build_major_group_pay(rows: list[dict[str, str]]) -> dict[str, Any]:
+    """Mean monthly gross pay of the ten major occupation groups, all working hours."""
     pay: dict[str, Any] = {}
 
     for row in rows:
         if normalize_text(row["Tipo de jornada"]) != "Total":
             continue
-        if normalize_text(row["Decil"]) != "Total":
+        if normalize_text(row["Sexo"]) != "Ambos sexos":
             continue
         if int(row["Periodo"]) != MAJOR_GROUP_PAY_REFERENCE_YEAR:
             continue
 
-        code, label = split_cno_label(row["Ocupación"])
+        code, label = split_cno_label(row["Ocupación CNO 2011"])
         if not code or len(code) != 1:
             continue
 
         parsed = parse_spanish_number(row["Total"])
+        if parsed["value"] is None:
+            continue
         pay[code] = {
             "major_group_code": code,
             "label": label,
-            "label_full": normalize_text(row["Ocupación"]),
+            "label_full": normalize_text(row["Ocupación CNO 2011"]),
             "reference_year": MAJOR_GROUP_PAY_REFERENCE_YEAR,
-            "source_id": "ine_salary_66244",
+            "source_id": f"ine_salary_{MAJOR_GROUP_PAY_TABLE_ID}",
             "quality": "official_proxy",
             "mean_monthly_gross": parsed["value"],
         }
 
     return pay
+
+
+def public_csv_cell(value: Any) -> Any:
+    if value is None:
+        return ""
+    if isinstance(value, float) and value.is_integer():
+        return int(value)
+    return value
+
+
+def public_csv_text(rows: list[dict[str, Any]]) -> str:
+    """The public download: one row per 2-digit group, same figures as site/data.json."""
+    buffer = io.StringIO()
+    writer = csv.writer(buffer, lineterminator="\n")
+    writer.writerow(PUBLIC_CSV_COLUMNS)
+    for row in sorted(rows, key=lambda item: item["code"]):
+        writer.writerow([public_csv_cell(row.get(column)) for column in PUBLIC_CSV_COLUMNS])
+    return buffer.getvalue()
+
+
+def model_csv_column(model_id: str) -> str:
+    """claude-opus-5-5 -> exposicion_claude_opus_5_5"""
+    return "exposicion_" + re.sub(r"[^a-z0-9]+", "_", model_id.lower()).strip("_")
+
+
+def public_detail_csv_text(
+    details: list[dict[str, Any]],
+    group_titles: dict[str, str],
+    ai_scores_4d: dict[str, dict[str, Any]],
+) -> str:
+    """The second public download: one row per 4-digit occupation, with the published score,
+    the score of each model and the SEPE figures. The quality labels travel with the figures."""
+    rows = sorted(details, key=lambda item: item["cno_4d"])
+    models: list[str] = []
+    for detail in rows:
+        for model in detail.get("ai_scores_by_model") or {}:
+            if model not in models:
+                models.append(model)
+    columns = (
+        PUBLIC_DETAIL_CSV_COLUMNS_BEFORE_MODELS
+        + [model_csv_column(model) for model in models]
+        + PUBLIC_DETAIL_CSV_COLUMNS_AFTER_MODELS
+    )
+    buffer = io.StringIO()
+    writer = csv.writer(buffer, lineterminator="\n")
+    writer.writerow(columns)
+    for detail in rows:
+        ai = ai_scores_4d.get(detail["cno_4d"]) or {}
+        by_model = detail.get("ai_scores_by_model") or {}
+        row = {
+            "codigo": detail["cno_4d"],
+            "ocupacion": detail["label"],
+            "codigo_grupo": detail["cno_2d"],
+            "grupo": group_titles.get(detail["cno_2d"]),
+            "exposicion": detail.get("ai_exposure"),
+            **{model_csv_column(model): by_model.get(model) for model in models},
+            "confianza": detail.get("ai_confidence"),
+            "exposicion_calidad": ai.get("quality"),
+            "contratos": detail.get("contracts"),
+            "contratos_variacion_pct": detail.get("contracts_yoy_pct"),
+            "demandantes": detail.get("demandants"),
+            "demandantes_variacion_pct": detail.get("demandants_yoy_pct"),
+            "parados": detail.get("unemployed"),
+            "sepe_anio": detail.get("reference_year"),
+            "sepe_calidad": detail.get("quality"),
+            "sepe_url": detail.get("url"),
+        }
+        writer.writerow([public_csv_cell(row.get(column)) for column in columns])
+    return buffer.getvalue()
 
 
 def salary_band_order(label: str) -> int:
@@ -933,6 +1048,9 @@ def merge_ai_scores_into_4d_details(
                 "ai_confidence": ai["confidence"] if ai else None,
                 "ai_rationale": ai["rationale"] if ai else None,
                 "ai_model": ai["model"] if ai else None,
+                # Present when the published score is the median of several models.
+                "ai_scores_by_model": ai.get("scores_by_model") if ai else None,
+                "ai_rationale_model": ai.get("rationale_model") if ai else None,
             }
         )
     return merged
@@ -956,6 +1074,8 @@ def aggregate_ai_scores_to_2d(
                 "exposure": float(ai["exposure"]),
                 "confidence": float(ai["confidence"]),
                 "model": ai["model"],
+                "models": ai.get("models") or [ai["model"]],
+                "source_id": ai.get("source_id", "openrouter_llm"),
             }
         )
 
@@ -967,13 +1087,15 @@ def aggregate_ai_scores_to_2d(
         top_children = sorted(rows, key=lambda row: (-row["weight"], row["cno_4d"]))[:5]
         aggregated[code_2d] = {
             "cno_2d": code_2d,
-            "source_id": "openrouter_llm",
+            # The provider that scored the heaviest child, like "model" below.
+            "source_id": top_children[0]["source_id"] if top_children else None,
             "quality": "llm_derived_from_4d",
             "weight_metric": "contracts_2025_fallback_demandants_2025",
             "children_scored": len(rows),
             "value": round(exposure, 2),
             "confidence": round(confidence, 2),
             "model": top_children[0]["model"] if top_children else None,
+            "models": top_children[0]["models"] if top_children else [],
             "top_weighted_children": [
                 {
                     "cno_4d": row["cno_4d"],
@@ -1095,6 +1217,7 @@ def build_site_payloads(
                     "weight_metric": ai_info["weight_metric"],
                     "children_scored": ai_info["children_scored"],
                     "model": ai_info["model"],
+                    "models": ai_info["models"],
                     "top_weighted_children": ai_info["top_weighted_children"],
                 }
                 if ai_info
@@ -1162,14 +1285,21 @@ def main() -> None:
     sepe_catalog = load_or_create_sepe_catalog()
     bridge_map, bridge_groups = build_bridge(sepe_catalog)
 
-    step("Parsing INE employment and education table 69953...")
-    jobs_2d, education_2d = build_jobs_and_education(read_tsv_rows(ine_paths["69953_csv"]))
+    step(f"Parsing INE employment and education table {EMPLOYMENT_TABLE_ID}...")
+    jobs_2d, education_2d = build_jobs_and_education(
+        read_tsv_rows(ine_paths[f"{EMPLOYMENT_TABLE_ID}_csv"])
+    )
+    require_rows(jobs_2d, EMPLOYMENT_TABLE_ID, EMPLOYMENT_REFERENCE_YEAR)
 
-    step("Parsing INE salary table 70672...")
-    pay_2d = build_pay_70672(read_tsv_rows(ine_paths["70672_csv"]))
+    step(f"Parsing INE salary table {SALARY_TABLE_ID}...")
+    pay_2d = build_pay_by_occupation(read_tsv_rows(ine_paths[f"{SALARY_TABLE_ID}_csv"]))
+    require_rows(pay_2d, SALARY_TABLE_ID, SALARY_REFERENCE_YEAR)
 
-    step("Parsing INE major-group salary table 66244...")
-    pay_major_group = build_major_group_pay_66244(read_tsv_rows(ine_paths["66244_csv"]))
+    step(f"Parsing INE major-group salary table {MAJOR_GROUP_PAY_TABLE_ID}...")
+    pay_major_group = build_major_group_pay(
+        read_tsv_rows(ine_paths[f"{MAJOR_GROUP_PAY_TABLE_ID}_csv"])
+    )
+    require_rows(pay_major_group, MAJOR_GROUP_PAY_TABLE_ID, MAJOR_GROUP_PAY_REFERENCE_YEAR)
 
     step("Parsing INE EILU salary-by-degree table 04049...")
     specific_salary_signals = build_specific_salary_signals_from_eilu(
@@ -1217,8 +1347,8 @@ def main() -> None:
     write_json(
         DATA_DIR / "occupation_2d_pay.json",
         {
-            "source_primary": "ine_salary_70672",
-            "source_proxy": "ine_salary_66244",
+            "source_primary": f"ine_salary_{SALARY_TABLE_ID}",
+            "source_proxy": f"ine_salary_{MAJOR_GROUP_PAY_TABLE_ID}",
             "occupations": [pay_2d[code] for code in sorted(pay_2d)],
             "major_group_proxy": [pay_major_group[code] for code in sorted(pay_major_group)],
         },
@@ -1259,6 +1389,15 @@ def main() -> None:
     )
     (SITE_DIR / "specific-salary-signals.json").write_text(
         json.dumps(specific_salary_signals, ensure_ascii=True, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    (SITE_DIR / "ocupaciones.csv").write_text(public_csv_text(compact_site_data), encoding="utf-8")
+    (SITE_DIR / PUBLIC_DETAIL_CSV_NAME).write_text(
+        public_detail_csv_text(
+            sepe_4d_details_enriched,
+            {row["code"]: row["title"] for row in compact_site_data},
+            ai_scores_4d,
+        ),
         encoding="utf-8",
     )
 

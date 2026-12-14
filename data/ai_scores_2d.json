@@ -2,55 +2,65 @@
   "occupations": [
     {
       "cno_2d": "00",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 3,
-      "value": 3.55,
-      "confidence": 8.16,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 4.55,
+      "confidence": 6.98,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "0011",
           "label": "Oficiales de las fuerzas armadas",
           "weight": 201,
-          "exposure": 4.0
+          "exposure": 5.0
         },
         {
           "cno_4d": "0020",
           "label": "Tropa y mariner\u00eda de las fuerzas armadas",
           "weight": 32,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "0012",
           "label": "Suboficiales de las fuerzas armadas",
           "weight": 5,
-          "exposure": 2.0
+          "exposure": 3.0
         }
       ]
     },
     {
       "cno_2d": "11",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 4,
-      "value": 4.76,
-      "confidence": 8.76,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 5.84,
+      "confidence": 8.0,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "1120",
           "label": "Directores generales y presidentes ejecutivos",
           "weight": 2321,
-          "exposure": 5.0
+          "exposure": 6.0
         },
         {
           "cno_4d": "1113",
           "label": "Directores de organizaciones de inter\u00e9s social",
           "weight": 430,
-          "exposure": 3.0
+          "exposure": 5.0
         },
         {
           "cno_4d": "1112",
@@ -62,31 +72,36 @@
           "cno_4d": "1111",
           "label": "Miembros del poder ejecutivo (nacional, auton\u00f3mico y local) y del poder legislativo",
           "weight": 76,
-          "exposure": 2.0
+          "exposure": 5.0
         }
       ]
     },
     {
       "cno_2d": "12",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 6,
-      "value": 6.22,
-      "confidence": 8.15,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 7.0,
+      "confidence": 8.0,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "1221",
           "label": "Directores comerciales y de ventas",
           "weight": 10026,
-          "exposure": 6.0
+          "exposure": 7.0
         },
         {
           "cno_4d": "1219",
           "label": "Directores de pol\u00edticas y planificaci\u00f3n y de otros departamentos administrativos no clasificados bajo otros ep\u00edgrafes",
           "weight": 4985,
-          "exposure": 6.0
+          "exposure": 7.0
         },
         {
           "cno_4d": "1211",
@@ -98,25 +113,30 @@
           "cno_4d": "1223",
           "label": "Directores de investigaci\u00f3n y desarrollo",
           "weight": 2592,
-          "exposure": 6.0
+          "exposure": 7.0
         },
         {
           "cno_4d": "1212",
           "label": "Directores de recursos humanos",
           "weight": 1994,
-          "exposure": 6.0
+          "exposure": 7.0
         }
       ]
     },
     {
       "cno_2d": "13",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 14,
-      "value": 5.71,
-      "confidence": 8.0,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 6.01,
+      "confidence": 7.81,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "1321",
@@ -128,19 +148,19 @@
           "cno_4d": "1329",
           "label": "Directores de otras empresas de servicios profesionales no clasificados bajo otros ep\u00edgrafes",
           "weight": 2205,
-          "exposure": 5.0
+          "exposure": 6.0
         },
         {
           "cno_4d": "1315",
           "label": "Directores de empresas de abastecimiento, transporte, distribuci\u00f3n y afines",
           "weight": 1883,
-          "exposure": 7.0
+          "exposure": 6.0
         },
         {
           "cno_4d": "1313",
           "label": "Directores de industrias manufactureras",
           "weight": 1129,
-          "exposure": 5.0
+          "exposure": 6.0
         },
         {
           "cno_4d": "1326",
@@ -152,13 +172,18 @@
     },
     {
       "cno_2d": "14",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 7,
-      "value": 4.12,
+      "value": 4.61,
       "confidence": 8.0,
-      "model": "google/gemini-3.1-pro-preview",
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "1421",
@@ -170,13 +195,13 @@
           "cno_4d": "1411",
           "label": "Directores y gerentes de hoteles",
           "weight": 1523,
-          "exposure": 4.0
+          "exposure": 5.0
         },
         {
           "cno_4d": "1422",
           "label": "Directores y gerentes de bares, cafeter\u00edas y similares",
           "weight": 914,
-          "exposure": 3.0
+          "exposure": 4.0
         },
         {
           "cno_4d": "1432",
@@ -194,19 +219,24 @@
     },
     {
       "cno_2d": "15",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 2,
-      "value": 4.93,
-      "confidence": 8.0,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 5.47,
+      "confidence": 7.07,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "1501",
           "label": "Directores y gerentes de empresas de actividades recreativas, culturales y deportivas",
           "weight": 1581,
-          "exposure": 4.0
+          "exposure": 5.0
         },
         {
           "cno_4d": "1509",
@@ -218,19 +248,24 @@
     },
     {
       "cno_2d": "21",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 16,
-      "value": 2.88,
-      "confidence": 8.75,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 3.84,
+      "confidence": 7.93,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "2121",
           "label": "Enfermeros no especializados",
           "weight": 101672,
-          "exposure": 2.0
+          "exposure": 3.0
         },
         {
           "cno_4d": "2112",
@@ -242,31 +277,36 @@
           "cno_4d": "2122",
           "label": "Enfermeros especializados (excepto matronos)",
           "weight": 26867,
-          "exposure": 2.0
+          "exposure": 4.0
         },
         {
           "cno_4d": "2152",
           "label": "Fisioterapeutas",
           "weight": 25021,
-          "exposure": 2.0
+          "exposure": 3.0
         },
         {
           "cno_4d": "2111",
           "label": "M\u00e9dicos de familia",
           "weight": 18355,
-          "exposure": 4.0
+          "exposure": 5.0
         }
       ]
     },
     {
       "cno_2d": "22",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 6,
-      "value": 3.84,
-      "confidence": 8.82,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 4.34,
+      "confidence": 8.33,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "2252",
@@ -278,13 +318,13 @@
           "cno_4d": "2210",
           "label": "Profesores de universidades y otra ense\u00f1anza superior (excepto formaci\u00f3n profesional)",
           "weight": 41289,
-          "exposure": 6.0
+          "exposure": 7.0
         },
         {
           "cno_4d": "2240",
           "label": "Profesores de ense\u00f1anza primaria",
           "weight": 36308,
-          "exposure": 3.0
+          "exposure": 4.0
         },
         {
           "cno_4d": "2230",
@@ -302,13 +342,18 @@
     },
     {
       "cno_2d": "23",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 9,
-      "value": 5.42,
-      "confidence": 8.15,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 5.46,
+      "confidence": 8.0,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "2329",
@@ -344,19 +389,24 @@
     },
     {
       "cno_2d": "24",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 42,
-      "value": 6.39,
-      "confidence": 8.07,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 6.57,
+      "confidence": 7.74,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "2439",
           "label": "Ingenieros no clasificados bajo otros ep\u00edgrafes",
           "weight": 20350,
-          "exposure": 6.0
+          "exposure": 7.0
         },
         {
           "cno_4d": "2431",
@@ -386,19 +436,24 @@
     },
     {
       "cno_2d": "25",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 6,
-      "value": 7.26,
-      "confidence": 9.0,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 7.99,
+      "confidence": 8.0,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "2511",
           "label": "Abogados",
           "weight": 8968,
-          "exposure": 7.0
+          "exposure": 8.0
         },
         {
           "cno_4d": "2599",
@@ -428,13 +483,18 @@
     },
     {
       "cno_2d": "26",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 13,
-      "value": 7.43,
-      "confidence": 8.65,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 7.41,
+      "confidence": 8.35,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "2651",
@@ -470,13 +530,18 @@
     },
     {
       "cno_2d": "27",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 8,
       "value": 8.53,
-      "confidence": 9.0,
-      "model": "google/gemini-3.1-pro-preview",
+      "confidence": 8.96,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "2713",
@@ -512,19 +577,24 @@
     },
     {
       "cno_2d": "28",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 7,
-      "value": 3.59,
-      "confidence": 8.2,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 4.38,
+      "confidence": 8.0,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "2824",
           "label": "Profesionales del trabajo y la educaci\u00f3n social",
           "weight": 67857,
-          "exposure": 3.0
+          "exposure": 4.0
         },
         {
           "cno_4d": "2823",
@@ -536,7 +606,7 @@
           "cno_4d": "2821",
           "label": "Soci\u00f3logos, ge\u00f3grafos, antrop\u00f3logos, arque\u00f3logos y afines",
           "weight": 2086,
-          "exposure": 6.0
+          "exposure": 7.0
         },
         {
           "cno_4d": "2810",
@@ -548,25 +618,30 @@
           "cno_4d": "2822",
           "label": "Fil\u00f3sofos, historiadores y profesionales en ciencias pol\u00edticas",
           "weight": 763,
-          "exposure": 7.0
+          "exposure": 8.0
         }
       ]
     },
     {
       "cno_2d": "29",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 13,
-      "value": 4.63,
-      "confidence": 8.3,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 4.44,
+      "confidence": 7.25,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "2935",
           "label": "Actores",
           "weight": 171865,
-          "exposure": 6.0
+          "exposure": 5.0
         },
         {
           "cno_4d": "2932",
@@ -578,37 +653,42 @@
           "cno_4d": "2939",
           "label": "Artistas creativos e interpretativos no clasificados bajo otros ep\u00edgrafes",
           "weight": 122504,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "2933",
           "label": "Core\u00f3grafos y bailarines",
           "weight": 31352,
-          "exposure": 5.0
+          "exposure": 3.0
         },
         {
           "cno_4d": "2922",
           "label": "Periodistas",
           "weight": 19577,
-          "exposure": 7.0
+          "exposure": 8.0
         }
       ]
     },
     {
       "cno_2d": "31",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 25,
-      "value": 4.83,
-      "confidence": 8.15,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 4.82,
+      "confidence": 7.52,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "3123",
           "label": "T\u00e9cnicos en electricidad",
           "weight": 22633,
-          "exposure": 5.0
+          "exposure": 4.0
         },
         {
           "cno_4d": "3139",
@@ -626,7 +706,7 @@
           "cno_4d": "3160",
           "label": "T\u00e9cnicos de control de calidad de las ciencias f\u00edsicas, qu\u00edmicas y de las ingenier\u00edas",
           "weight": 12404,
-          "exposure": 4.0
+          "exposure": 5.0
         },
         {
           "cno_4d": "3127",
@@ -638,13 +718,18 @@
     },
     {
       "cno_2d": "32",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 8,
-      "value": 3.29,
-      "confidence": 8.6,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 3.36,
+      "confidence": 7.98,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "3202",
@@ -668,7 +753,7 @@
           "cno_4d": "3204",
           "label": "Supervisores de industrias qu\u00edmica y farmac\u00e9utica",
           "weight": 1384,
-          "exposure": 3.0
+          "exposure": 4.0
         },
         {
           "cno_4d": "3207",
@@ -680,19 +765,24 @@
     },
     {
       "cno_2d": "33",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 17,
-      "value": 3.49,
-      "confidence": 8.29,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 3.85,
+      "confidence": 7.99,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "3326",
           "label": "T\u00e9cnicos en prevenci\u00f3n de riesgos laborales y salud ambiental",
           "weight": 14460,
-          "exposure": 4.0
+          "exposure": 5.0
         },
         {
           "cno_4d": "3329",
@@ -704,37 +794,42 @@
           "cno_4d": "3321",
           "label": "T\u00e9cnicos superiores en higiene bucodental",
           "weight": 12499,
-          "exposure": 2.0
+          "exposure": 3.0
         },
         {
           "cno_4d": "3314",
           "label": "T\u00e9cnicos en laboratorio de diagn\u00f3stico cl\u00ednico",
           "weight": 11706,
-          "exposure": 4.0
+          "exposure": 5.0
         },
         {
           "cno_4d": "3312",
           "label": "T\u00e9cnicos en imagen para el diagn\u00f3stico",
           "weight": 11233,
-          "exposure": 5.0
+          "exposure": 4.0
         }
       ]
     },
     {
       "cno_2d": "34",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 5,
-      "value": 8.4,
-      "confidence": 8.91,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 7.9,
+      "confidence": 8.07,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "3404",
           "label": "Profesionales de apoyo en servicios estad\u00edsticos, matem\u00e1ticos y afines",
           "weight": 1633,
-          "exposure": 9.0
+          "exposure": 8.0
         },
         {
           "cno_4d": "3402",
@@ -752,7 +847,7 @@
           "cno_4d": "3405",
           "label": "Tasadores",
           "weight": 333,
-          "exposure": 7.0
+          "exposure": 6.0
         },
         {
           "cno_4d": "3403",
@@ -764,13 +859,18 @@
     },
     {
       "cno_2d": "35",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 10,
-      "value": 5.95,
-      "confidence": 8.03,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 6.02,
+      "confidence": 7.99,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "3510",
@@ -782,7 +882,7 @@
           "cno_4d": "3532",
           "label": "Organizadores de conferencias y eventos",
           "weight": 8093,
-          "exposure": 5.0
+          "exposure": 6.0
         },
         {
           "cno_4d": "3534",
@@ -806,13 +906,18 @@
     },
     {
       "cno_2d": "36",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 10,
       "value": 7.84,
-      "confidence": 8.91,
-      "model": "google/gemini-3.1-pro-preview",
+      "confidence": 7.04,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "3613",
@@ -848,19 +953,24 @@
     },
     {
       "cno_2d": "37",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 15,
-      "value": 2.39,
-      "confidence": 8.65,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 3.11,
+      "confidence": 7.54,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "3724",
           "label": "Monitores de actividades recreativas y de entretenimiento",
           "weight": 306970,
-          "exposure": 2.0
+          "exposure": 3.0
         },
         {
           "cno_4d": "3739",
@@ -872,31 +982,36 @@
           "cno_4d": "3723",
           "label": "Instructores de actividades deportivas",
           "weight": 56799,
-          "exposure": 2.0
+          "exposure": 3.0
         },
         {
           "cno_4d": "3713",
           "label": "Profesionales de apoyo al trabajo y a la educaci\u00f3n social",
           "weight": 46056,
-          "exposure": 3.0
+          "exposure": 4.0
         },
         {
           "cno_4d": "3715",
           "label": "Animadores comunitarios",
           "weight": 28626,
-          "exposure": 2.0
+          "exposure": 3.0
         }
       ]
     },
     {
       "cno_2d": "38",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 8,
-      "value": 6.75,
-      "confidence": 8.49,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 6.78,
+      "confidence": 8.16,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "3831",
@@ -920,7 +1035,7 @@
           "cno_4d": "3812",
           "label": "T\u00e9cnicos en asistencia al usuario de tecnolog\u00edas de la informaci\u00f3n",
           "weight": 7644,
-          "exposure": 7.0
+          "exposure": 8.0
         },
         {
           "cno_4d": "3813",
@@ -932,13 +1047,18 @@
     },
     {
       "cno_2d": "41",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 6,
-      "value": 7.59,
+      "value": 7.45,
       "confidence": 8.46,
-      "model": "google/gemini-3.1-pro-preview",
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "4123",
@@ -962,7 +1082,7 @@
           "cno_4d": "4122",
           "label": "Empleados de oficina de servicios de apoyo a la producci\u00f3n",
           "weight": 21587,
-          "exposure": 9.0
+          "exposure": 8.0
         },
         {
           "cno_4d": "4111",
@@ -974,13 +1094,18 @@
     },
     {
       "cno_2d": "42",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 4,
       "value": 3.52,
-      "confidence": 8.12,
-      "model": "google/gemini-3.1-pro-preview",
+      "confidence": 8.07,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "4221",
@@ -1004,19 +1129,24 @@
           "cno_4d": "4222",
           "label": "Codificadores y correctores de imprenta",
           "weight": 229,
-          "exposure": 10.0
+          "exposure": 9.0
         }
       ]
     },
     {
       "cno_2d": "43",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 2,
       "value": 9.1,
-      "confidence": 9.1,
-      "model": "google/gemini-3.1-pro-preview",
+      "confidence": 8.1,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "4309",
@@ -1034,13 +1164,18 @@
     },
     {
       "cno_2d": "44",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 13,
-      "value": 7.35,
-      "confidence": 8.48,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 6.7,
+      "confidence": 8.35,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "4424",
@@ -1052,13 +1187,13 @@
           "cno_4d": "4412",
           "label": "Recepcionistas (excepto de hoteles)",
           "weight": 55286,
-          "exposure": 6.0
+          "exposure": 5.0
         },
         {
           "cno_4d": "4422",
           "label": "Recepcionistas de hoteles",
           "weight": 38287,
-          "exposure": 7.0
+          "exposure": 5.0
         },
         {
           "cno_4d": "4411",
@@ -1076,55 +1211,70 @@
     },
     {
       "cno_2d": "45",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 1,
-      "value": 8.0,
-      "confidence": 9.0,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 7.0,
+      "confidence": 8.0,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "4500",
           "label": "Empleados administrativos con tareas de atenci\u00f3n al p\u00fablico no clasificados bajo otros ep\u00edgrafes",
           "weight": 298111,
-          "exposure": 8.0
+          "exposure": 7.0
         }
       ]
     },
     {
       "cno_2d": "50",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 1,
-      "value": 1.0,
+      "value": 2.0,
       "confidence": 9.0,
-      "model": "google/gemini-3.1-pro-preview",
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "5000",
           "label": "Camareros y cocineros propietarios",
           "weight": 2829,
-          "exposure": 1.0
+          "exposure": 2.0
         }
       ]
     },
     {
       "cno_2d": "51",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 2,
-      "value": 1.16,
+      "value": 2.0,
       "confidence": 9.0,
-      "model": "google/gemini-3.1-pro-preview",
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "5120",
           "label": "Camareros asalariados",
           "weight": 1558033,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "5110",
@@ -1136,13 +1286,18 @@
     },
     {
       "cno_2d": "52",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 2,
       "value": 3.02,
-      "confidence": 8.98,
-      "model": "google/gemini-3.1-pro-preview",
+      "confidence": 8.0,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "5220",
@@ -1160,13 +1315,18 @@
     },
     {
       "cno_2d": "53",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 1,
       "value": 4.0,
       "confidence": 8.0,
-      "model": "google/gemini-3.1-pro-preview",
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "5300",
@@ -1178,25 +1338,30 @@
     },
     {
       "cno_2d": "54",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 8,
-      "value": 3.01,
-      "confidence": 8.66,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 3.96,
+      "confidence": 7.88,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "5492",
           "label": "Promotores de venta",
           "weight": 69867,
-          "exposure": 1.0
+          "exposure": 3.0
         },
         {
           "cno_4d": "5430",
           "label": "Expendedores de gasolineras",
           "weight": 31575,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "5499",
@@ -1214,55 +1379,65 @@
           "cno_4d": "5412",
           "label": "Vendedores en mercados ocasionales y mercadillos",
           "weight": 9604,
-          "exposure": 1.0
+          "exposure": 2.0
         }
       ]
     },
     {
       "cno_2d": "55",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 1,
-      "value": 5.0,
+      "value": 4.0,
       "confidence": 8.0,
-      "model": "google/gemini-3.1-pro-preview",
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "5500",
           "label": "Cajeros y taquilleros (excepto bancos)",
           "weight": 114471,
-          "exposure": 5.0
+          "exposure": 4.0
         }
       ]
     },
     {
       "cno_2d": "56",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 5,
-      "value": 1.22,
-      "confidence": 9.41,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 2.12,
+      "confidence": 8.51,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "5611",
           "label": "Auxiliares de enfermer\u00eda hospitalaria",
           "weight": 212031,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "5629",
           "label": "Trabajadores de los cuidados a las personas en servicios de salud no clasificados bajo otros ep\u00edgrafes",
           "weight": 149923,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "5612",
           "label": "Auxiliares de enfermer\u00eda de atenci\u00f3n primaria",
           "weight": 40853,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "5621",
@@ -1280,49 +1455,59 @@
     },
     {
       "cno_2d": "57",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 3,
-      "value": 1.0,
+      "value": 2.0,
       "confidence": 9.0,
-      "model": "google/gemini-3.1-pro-preview",
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "5710",
           "label": "Trabajadores de los cuidados personales a domicilio",
           "weight": 179071,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "5721",
           "label": "Cuidadores de ni\u00f1os en guarder\u00edas y centros educativos",
           "weight": 160116,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "5722",
           "label": "Cuidadores de ni\u00f1os en domicilios",
           "weight": 1005,
-          "exposure": 0.0
+          "exposure": 1.0
         }
       ]
     },
     {
       "cno_2d": "58",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 17,
-      "value": 1.88,
-      "confidence": 8.9,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 2.39,
+      "confidence": 8.32,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "5833",
           "label": "Conserjes de edificios",
           "weight": 61775,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "5824",
@@ -1340,7 +1525,7 @@
           "cno_4d": "5899",
           "label": "Trabajadores de servicios personales no clasificados bajo otros ep\u00edgrafes",
           "weight": 35693,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "5811",
@@ -1352,13 +1537,18 @@
     },
     {
       "cno_2d": "59",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 12,
-      "value": 2.13,
-      "confidence": 8.92,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 2.37,
+      "confidence": 8.53,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "5941",
@@ -1376,7 +1566,7 @@
           "cno_4d": "5992",
           "label": "Ba\u00f1istas-socorristas",
           "weight": 52292,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "5999",
@@ -1388,19 +1578,24 @@
           "cno_4d": "5932",
           "label": "Bomberos forestales",
           "weight": 4341,
-          "exposure": 1.0
+          "exposure": 2.0
         }
       ]
     },
     {
       "cno_2d": "61",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 2,
       "value": 2.0,
-      "confidence": 9.0,
-      "model": "google/gemini-3.1-pro-preview",
+      "confidence": 8.0,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "6110",
@@ -1418,13 +1613,18 @@
     },
     {
       "cno_2d": "62",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 6,
-      "value": 2.0,
-      "confidence": 9.0,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 2.22,
+      "confidence": 8.18,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "6205",
@@ -1436,7 +1636,7 @@
           "cno_4d": "6203",
           "label": "Trabajadores cualificados en actividades ganaderas de porcino",
           "weight": 1906,
-          "exposure": 2.0
+          "exposure": 3.0
         },
         {
           "cno_4d": "6202",
@@ -1460,13 +1660,18 @@
     },
     {
       "cno_2d": "63",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 1,
       "value": 2.0,
-      "confidence": 9.0,
-      "model": "google/gemini-3.1-pro-preview",
+      "confidence": 8.0,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "6300",
@@ -1478,25 +1683,30 @@
     },
     {
       "cno_2d": "64",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 5,
-      "value": 1.2,
-      "confidence": 9.06,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 1.98,
+      "confidence": 8.8,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "6410",
           "label": "Trabajadores cualificados en actividades forestales y del medio natural",
           "weight": 14661,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "6422",
           "label": "Pescadores de aguas costeras y aguas dulces",
           "weight": 4976,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "6423",
@@ -1514,19 +1724,24 @@
           "cno_4d": "6421",
           "label": "Trabajadores cualificados en la acuicultura",
           "weight": 965,
-          "exposure": 2.0
+          "exposure": 3.0
         }
       ]
     },
     {
       "cno_2d": "71",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 10,
       "value": 1.04,
-      "confidence": 9.04,
-      "model": "google/gemini-3.1-pro-preview",
+      "confidence": 9.0,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "7121",
@@ -1562,13 +1777,18 @@
     },
     {
       "cno_2d": "72",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 14,
-      "value": 1.0,
-      "confidence": 9.62,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 1.31,
+      "confidence": 8.92,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "7231",
@@ -1586,31 +1806,36 @@
           "cno_4d": "7250",
           "label": "Mec\u00e1nicos-instaladores de refrigeraci\u00f3n y climatizaci\u00f3n",
           "weight": 11479,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "7294",
           "label": "Montadores-instaladores de placas de energ\u00eda solar",
           "weight": 8617,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "7232",
           "label": "Pintores en las industrias manufactureras",
           "weight": 7509,
-          "exposure": 1.0
+          "exposure": 2.0
         }
       ]
     },
     {
       "cno_2d": "73",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 9,
-      "value": 1.24,
-      "confidence": 9.0,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 1.58,
+      "confidence": 8.76,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "7314",
@@ -1628,31 +1853,36 @@
           "cno_4d": "7323",
           "label": "Ajustadores y operadores de m\u00e1quinas-herramienta",
           "weight": 24434,
-          "exposure": 2.0
+          "exposure": 3.0
         },
         {
           "cno_4d": "7313",
           "label": "Chapistas y caldereros",
           "weight": 12770,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "7322",
           "label": "Trabajadores de la fabricaci\u00f3n de herramientas, mec\u00e1nico-ajustadores, modelistas, matriceros y afines",
           "weight": 5477,
-          "exposure": 2.0
+          "exposure": 3.0
         }
       ]
     },
     {
       "cno_2d": "74",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 5,
-      "value": 1.93,
-      "confidence": 9.02,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 1.99,
+      "confidence": 8.35,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "7401",
@@ -1670,7 +1900,7 @@
           "cno_4d": "7404",
           "label": "Mec\u00e1nicos y ajustadores de maquinaria naval y ferroviaria",
           "weight": 3573,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "7405",
@@ -1682,19 +1912,24 @@
           "cno_4d": "7402",
           "label": "Mec\u00e1nicos y ajustadores de motores de avi\u00f3n",
           "weight": 1110,
-          "exposure": 2.0
+          "exposure": 3.0
         }
       ]
     },
     {
       "cno_2d": "75",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 6,
-      "value": 1.89,
-      "confidence": 9.11,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 2.22,
+      "confidence": 8.78,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "7510",
@@ -1712,37 +1947,42 @@
           "cno_4d": "7533",
           "label": "Instaladores y reparadores en tecnolog\u00edas de la informaci\u00f3n y las comunicaciones",
           "weight": 10697,
-          "exposure": 2.0
+          "exposure": 3.0
         },
         {
           "cno_4d": "7522",
           "label": "Instaladores y reparadores de l\u00edneas el\u00e9ctricas",
           "weight": 8762,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "7531",
           "label": "Mec\u00e1nicos y reparadores de equipos electr\u00f3nicos",
           "weight": 7103,
-          "exposure": 2.0
+          "exposure": 3.0
         }
       ]
     },
     {
       "cno_2d": "76",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 12,
-      "value": 1.9,
-      "confidence": 8.86,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 2.52,
+      "confidence": 8.27,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "7622",
           "label": "Trabajadores de procesos de impresi\u00f3n",
           "weight": 5741,
-          "exposure": 2.0
+          "exposure": 3.0
         },
         {
           "cno_4d": "7618",
@@ -1754,13 +1994,13 @@
           "cno_4d": "7619",
           "label": "Artesanos no clasificados bajo otros ep\u00edgrafes",
           "weight": 2489,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "7614",
           "label": "Trabajadores de la cer\u00e1mica, alfareros y afines",
           "weight": 1436,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "7621",
@@ -1772,13 +2012,18 @@
     },
     {
       "cno_2d": "77",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 9,
-      "value": 1.07,
-      "confidence": 9.32,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 1.37,
+      "confidence": 8.93,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "7701",
@@ -1796,7 +2041,7 @@
           "cno_4d": "7703",
           "label": "Panaderos, pasteleros y confiteros",
           "weight": 32424,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "7702",
@@ -1808,43 +2053,48 @@
           "cno_4d": "7704",
           "label": "Trabajadores del tratamiento de la leche y elaboraci\u00f3n de productos l\u00e1cteos (incluidos helados)",
           "weight": 8295,
-          "exposure": 1.0
+          "exposure": 2.0
         }
       ]
     },
     {
       "cno_2d": "78",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 15,
-      "value": 1.05,
-      "confidence": 9.04,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 2.0,
+      "confidence": 7.3,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "7899",
           "label": "Oficiales, operarios y artesanos de otros oficios no clasificados bajo otros ep\u00edgrafes",
           "weight": 154738,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "7837",
           "label": "Zapateros y afines",
           "weight": 5680,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "7811",
           "label": "Trabajadores del tratamiento de la madera",
           "weight": 4598,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "7831",
           "label": "Sastres, modistos, peleteros y sombrereros",
           "weight": 3448,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "7834",
@@ -1856,19 +2106,24 @@
     },
     {
       "cno_2d": "81",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 27,
-      "value": 1.78,
-      "confidence": 8.86,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 2.38,
+      "confidence": 8.02,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "8121",
           "label": "Operadores en instalaciones para la obtenci\u00f3n y transformaci\u00f3n de metales",
           "weight": 68474,
-          "exposure": 2.0
+          "exposure": 3.0
         },
         {
           "cno_4d": "8160",
@@ -1880,31 +2135,36 @@
           "cno_4d": "8143",
           "label": "Operadores de m\u00e1quinas para fabricar productos de papel y cart\u00f3n",
           "weight": 27220,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "8193",
           "label": "Operadores de m\u00e1quinas de embalaje, embotellamiento y etiquetado",
           "weight": 24307,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "8199",
           "label": "Operadores de instalaciones y maquinaria fijas no clasificados bajo otros ep\u00edgrafes",
           "weight": 19340,
-          "exposure": 2.0
+          "exposure": 3.0
         }
       ]
     },
     {
       "cno_2d": "82",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 3,
       "value": 2.0,
-      "confidence": 9.0,
-      "model": "google/gemini-3.1-pro-preview",
+      "confidence": 8.89,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "8209",
@@ -1928,13 +2188,18 @@
     },
     {
       "cno_2d": "83",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 8,
-      "value": 1.95,
-      "confidence": 8.77,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 2.23,
+      "confidence": 8.53,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "8333",
@@ -1946,7 +2211,7 @@
           "cno_4d": "8321",
           "label": "Operadores de maquinaria agr\u00edcola m\u00f3vil",
           "weight": 36490,
-          "exposure": 2.0
+          "exposure": 3.0
         },
         {
           "cno_4d": "8332",
@@ -1964,31 +2229,36 @@
           "cno_4d": "8340",
           "label": "Marineros de puente, marineros de m\u00e1quinas y afines",
           "weight": 9582,
-          "exposure": 1.0
+          "exposure": 2.0
         }
       ]
     },
     {
       "cno_2d": "84",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 6,
-      "value": 2.05,
-      "confidence": 8.58,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 2.92,
+      "confidence": 7.69,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "8412",
           "label": "Conductores asalariados de autom\u00f3viles, taxis y furgonetas",
           "weight": 195324,
-          "exposure": 2.0
+          "exposure": 3.0
         },
         {
           "cno_4d": "8432",
           "label": "Conductores asalariados de camiones",
           "weight": 189890,
-          "exposure": 2.0
+          "exposure": 3.0
         },
         {
           "cno_4d": "8420",
@@ -2000,43 +2270,53 @@
           "cno_4d": "8440",
           "label": "Conductores de motocicletas y ciclomotores",
           "weight": 38406,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "8431",
           "label": "Conductores propietarios de camiones",
           "weight": 11246,
-          "exposure": 2.0
+          "exposure": 3.0
         }
       ]
     },
     {
       "cno_2d": "91",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 1,
-      "value": 0.0,
-      "confidence": 10.0,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 1.0,
+      "confidence": 9.0,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "9100",
           "label": "Empleados dom\u00e9sticos",
           "weight": 188252,
-          "exposure": 0.0
+          "exposure": 1.0
         }
       ]
     },
     {
       "cno_2d": "92",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 5,
       "value": 1.0,
-      "confidence": 10.0,
-      "model": "google/gemini-3.1-pro-preview",
+      "confidence": 9.0,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "9210",
@@ -2066,19 +2346,24 @@
           "cno_4d": "9223",
           "label": "Limpiadores de ventanas",
           "weight": 761,
-          "exposure": 0.0
+          "exposure": 1.0
         }
       ]
     },
     {
       "cno_2d": "93",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 2,
       "value": 1.07,
-      "confidence": 9.93,
-      "model": "google/gemini-3.1-pro-preview",
+      "confidence": 9.0,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "9310",
@@ -2096,19 +2381,24 @@
     },
     {
       "cno_2d": "94",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 10,
-      "value": 0.99,
-      "confidence": 9.24,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 1.54,
+      "confidence": 8.6,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "9490",
           "label": "Otras ocupaciones elementales",
           "weight": 111484,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "9432",
@@ -2126,31 +2416,36 @@
           "cno_4d": "9433",
           "label": "Repartidores, recadistas y mensajeros a pie",
           "weight": 53567,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "9431",
           "label": "Ordenanzas",
           "weight": 30999,
-          "exposure": 1.0
+          "exposure": 2.0
         }
       ]
     },
     {
       "cno_2d": "95",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 7,
-      "value": 0.23,
-      "confidence": 9.99,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 1.0,
+      "confidence": 9.0,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "9511",
           "label": "Peones agr\u00edcolas (excepto en huertas, invernaderos, viveros y jardines)",
           "weight": 979642,
-          "exposure": 0.0
+          "exposure": 1.0
         },
         {
           "cno_4d": "9512",
@@ -2162,7 +2457,7 @@
           "cno_4d": "9530",
           "label": "Peones agropecuarios",
           "weight": 137226,
-          "exposure": 0.0
+          "exposure": 1.0
         },
         {
           "cno_4d": "9543",
@@ -2180,19 +2475,24 @@
     },
     {
       "cno_2d": "96",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 3,
-      "value": 0.38,
-      "confidence": 10.0,
-      "model": "google/gemini-3.1-pro-preview",
+      "value": 1.0,
+      "confidence": 9.0,
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "9602",
           "label": "Peones de la construcci\u00f3n de edificios",
           "weight": 176757,
-          "exposure": 0.0
+          "exposure": 1.0
         },
         {
           "cno_4d": "9601",
@@ -2204,19 +2504,24 @@
           "cno_4d": "9603",
           "label": "Peones de la miner\u00eda, canteras y otras industrias extractivas",
           "weight": 2402,
-          "exposure": 0.0
+          "exposure": 1.0
         }
       ]
     },
     {
       "cno_2d": "97",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 1,
       "value": 1.0,
       "confidence": 9.0,
-      "model": "google/gemini-3.1-pro-preview",
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "9700",
@@ -2228,13 +2533,18 @@
     },
     {
       "cno_2d": "98",
-      "source_id": "openrouter_llm",
+      "source_id": "llm_median",
       "quality": "llm_derived_from_4d",
       "weight_metric": "contracts_2025_fallback_demandants_2025",
       "children_scored": 3,
-      "value": 1.0,
+      "value": 1.16,
       "confidence": 9.0,
-      "model": "google/gemini-3.1-pro-preview",
+      "model": "median-of-3",
+      "models": [
+        "claude-opus-5-5",
+        "gpt-6.2-sol",
+        "gemini-4-neon"
+      ],
       "top_weighted_children": [
         {
           "cno_4d": "9811",
@@ -2246,13 +2556,13 @@
           "cno_4d": "9820",
           "label": "Reponedores",
           "weight": 76013,
-          "exposure": 1.0
+          "exposure": 2.0
         },
         {
           "cno_4d": "9812",
           "label": "Conductores de veh\u00edculos de tracci\u00f3n animal para el transporte de personas y similares",
           "weight": 466,
-          "exposure": 0.0
+          "exposure": 1.0
         }
       ]
     }

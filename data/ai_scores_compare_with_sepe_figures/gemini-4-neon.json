@@ -1,0 +1,192 @@
+[
+  {
+    "cno_4d": "0011",
+    "cno_2d": "00",
+    "label": "Oficiales de las fuerzas armadas",
+    "model": "gemini-4-neon",
+    "served_model": "gemini-4-neon",
+    "source_id": "google_api",
+    "quality": "llm",
+    "effort": "high",
+    "prompt_variant": "official_description_with_sepe_figures",
+    "exposure": 5,
+    "confidence": 7,
+    "rationale": "Los oficiales de las fuerzas armadas combinan tareas intensivas en informacion, como planificacion estrategica, logistica, analisis de inteligencia y gestion administrativa, que la IA reconfigurara profundamente mediante sistemas de apoyo a la decision y automatizacion. Sin embargo, el nucleo de la ocupacion exige liderazgo presencial, supervision en entornos fisicos complejos y responsabilidad humana directa en la cadena de mando, lo que limita la sustitucion total.",
+    "usage": {
+      "input_tokens": 1024,
+      "output_tokens": 114,
+      "thinking_tokens": 489
+    }
+  },
+  {
+    "cno_4d": "0012",
+    "cno_2d": "00",
+    "label": "Suboficiales de las fuerzas armadas",
+    "model": "gemini-4-neon",
+    "served_model": "gemini-4-neon",
+    "source_id": "google_api",
+    "quality": "llm",
+    "effort": "high",
+    "prompt_variant": "official_description_with_sepe_figures",
+    "exposure": 3,
+    "confidence": 7,
+    "rationale": "El nucleo del trabajo de los suboficiales exige presencia fisica, liderazgo directo, instruccion y supervision de personal en entornos operativos y de disciplina militar, lo que limita la sustitucion por IA. No obstante, la categoria abarca funciones tecnicas, logisticas, administrativas y de manejo de sistemas avanzados donde la IA si aportara mejoras relevantes en planificacion, gestion de datos y apoyo tactico. En conjunto, la IA reconfigurara tareas perifericas y herramientas tecnicas, pero el eje presencial e interpersonal de la ocupacion seguira siendo predominante.",
+    "usage": {
+      "input_tokens": 951,
+      "output_tokens": 145,
+      "thinking_tokens": 562
+    }
+  },
+  {
+    "cno_4d": "0020",
+    "cno_2d": "00",
+    "label": "Tropa y mariner\u00eda de las fuerzas armadas",
+    "model": "gemini-4-neon",
+    "served_model": "gemini-4-neon",
+    "source_id": "google_api",
+    "quality": "llm",
+    "effort": "high",
+    "prompt_variant": "official_description_with_sepe_figures",
+    "exposure": 3,
+    "confidence": 7,
+    "rationale": "La mayor parte de las funciones de tropa y mariner\u00eda exigen presencia f\u00edsica, destreza operativa, vigilancia sobre el terreno y manejo directo de veh\u00edculos o equipamiento en entornos complejos. No obstante, la IA est\u00e1 reconfigurando de forma progresiva tareas de apoyo y ciertas especialidades militares mediante sistemas de vigilancia inteligente, log\u00edstica automatizada, comunicaciones y operaci\u00f3n de drones. Al ser una categor\u00eda heterog\u00e9nea pero predominantemente f\u00edsica y presencial, la exposici\u00f3n global se mantiene baja.",
+    "usage": {
+      "input_tokens": 971,
+      "output_tokens": 127,
+      "thinking_tokens": 592
+    }
+  },
+  {
+    "cno_4d": "1111",
+    "cno_2d": "11",
+    "label": "Miembros del poder ejecutivo (nacional, auton\u00f3mico y local) y del poder legislativo",
+    "model": "gemini-4-neon",
+    "served_model": "gemini-4-neon",
+    "source_id": "google_api",
+    "quality": "llm",
+    "effort": "high",
+    "prompt_variant": "official_description_with_sepe_figures",
+    "exposure": 5,
+    "confidence": 8,
+    "rationale": "Esta ocupacion combina una carga relevante de trabajo informacional y documental, como el analisis de cuestiones de interes publico, la formulacion de politicas y la elaboracion de borradores normativos, areas en las que la IA puede aportar fuertes ganancias de productividad. No obstante, el nucleo de las tareas descritas en la ficha oficial exige representacion del electorado, negociacion para conciliar intereses opuestos, asistencia a actos y liderazgo institucional con legitimidad democratica. Estas barreras humanas, interpersonales y constitucionales impiden la automatizacion directa del rol y situan su exposicion en un nivel medio.",
+    "usage": {
+      "input_tokens": 1402,
+      "output_tokens": 156,
+      "thinking_tokens": 1002
+    }
+  },
+  {
+    "cno_4d": "1112",
+    "cno_2d": "11",
+    "label": "Personal directivo de la administraci\u00f3n p\u00fablica",
+    "model": "gemini-4-neon",
+    "served_model": "gemini-4-neon",
+    "source_id": "google_api",
+    "quality": "llm",
+    "effort": "high",
+    "prompt_variant": "official_description_with_sepe_figures",
+    "exposure": 6,
+    "confidence": 8,
+    "rationale": "La ocupacion se basa principalmente en trabajo de conocimiento, como el analisis de normativas, la evaluacion de presupuestos, la revision de informes y el diseno de programas publicos, tareas altamente reconfigurables mediante herramientas de IA generativa y analitica. No obstante, presenta barreras humanas e institucionales muy solidas, ya que la representacion diplomatica, la negociacion politica de alto nivel, la comparecencia ante organos legislativos y la responsabilidad legal y decisoria final requieren necesariamente intervencion y legitimidad humanas.",
+    "usage": {
+      "input_tokens": 1206,
+      "output_tokens": 139,
+      "thinking_tokens": 608
+    }
+  },
+  {
+    "cno_4d": "1113",
+    "cno_2d": "11",
+    "label": "Directores de organizaciones de inter\u00e9s social",
+    "model": "gemini-4-neon",
+    "served_model": "gemini-4-neon",
+    "source_id": "google_api",
+    "quality": "llm",
+    "effort": "high",
+    "prompt_variant": "official_description_with_sepe_figures",
+    "exposure": 5,
+    "confidence": 8,
+    "rationale": "Esta ocupacion combina un componente importante de trabajo informacional y estrategico con una exigencia central de interaccion humana presencial. La IA reconfigurara notablemente tareas como el analisis de operaciones, la redaccion de estatutos, informes y posicionamientos, la comunicacion institucional y el control presupuestario. Sin embargo, el nucleo del puesto reside en la representacion publica, la legitimidad institucional, la negociacion de alto nivel y la defensa de intereses en foros y audiencias, actividades que presentan fuertes barreras humanas y sociales frente a la automatizacion.",
+    "usage": {
+      "input_tokens": 1179,
+      "output_tokens": 140,
+      "thinking_tokens": 1005
+    }
+  },
+  {
+    "cno_4d": "1120",
+    "cno_2d": "11",
+    "label": "Directores generales y presidentes ejecutivos",
+    "model": "gemini-4-neon",
+    "served_model": "gemini-4-neon",
+    "source_id": "google_api",
+    "quality": "llm",
+    "effort": "high",
+    "prompt_variant": "official_description_with_sepe_figures",
+    "exposure": 6,
+    "confidence": 8,
+    "rationale": "La ocupacion tiene un fuerte componente de trabajo de conocimiento basado en el analisis de informes, planificacion estrategica, control presupuestario y evaluacion de resultados, areas que la IA reconfigurara profundamente mediante sintesis automatizada y simulacion de escenarios. Sin embargo, el nucleo del puesto mantiene barreras humanas muy relevantes ligadas al liderazgo organizacional, la negociacion de alto nivel, la representacion institucional presencial y la responsabilidad legal y fiduciaria ante el consejo.",
+    "usage": {
+      "input_tokens": 1197,
+      "output_tokens": 127,
+      "thinking_tokens": 437
+    }
+  },
+  {
+    "cno_4d": "1211",
+    "cno_2d": "12",
+    "label": "Directores financieros",
+    "model": "gemini-4-neon",
+    "served_model": "gemini-4-neon",
+    "source_id": "google_api",
+    "quality": "llm",
+    "effort": "high",
+    "prompt_variant": "official_description_with_sepe_figures",
+    "exposure": 7,
+    "confidence": 8,
+    "rationale": "Gran parte del trabajo se basa en informaci\u00f3n y an\u00e1lisis financiero, como evaluar la situaci\u00f3n econ\u00f3mica, elaborar presupuestos, controlar gastos y definir procedimientos, \u00e1reas donde la IA acelera dr\u00e1sticamente el modelado, la detecci\u00f3n de anomal\u00edas y la generaci\u00f3n de informes. Adem\u00e1s, la automatizaci\u00f3n de tareas en los equipos de contabilidad y finanzas reconfigurar\u00e1 la supervisi\u00f3n y la planificaci\u00f3n operativa diaria. Sin embargo, persisten barreras humanas importantes ligadas al liderazgo de personal, el juicio estrat\u00e9gico ante la incertidumbre, la responsabilidad legal y la representaci\u00f3n o negociaci\u00f3n con consejos de direcci\u00f3n y entidades externas.",
+    "usage": {
+      "input_tokens": 1075,
+      "output_tokens": 148,
+      "thinking_tokens": 1133
+    }
+  },
+  {
+    "cno_4d": "1212",
+    "cno_2d": "12",
+    "label": "Directores de recursos humanos",
+    "model": "gemini-4-neon",
+    "served_model": "gemini-4-neon",
+    "source_id": "google_api",
+    "quality": "llm",
+    "effort": "high",
+    "prompt_variant": "official_description_with_sepe_figures",
+    "exposure": 7,
+    "confidence": 8,
+    "rationale": "La direccion de recursos humanos es un trabajo eminentemente de conocimiento e informacion, donde la IA ya reconfigura tareas clave como el diseno de politicas, la analitica de personal, la supervision del reclutamiento y la formacion, la gestion presupuestaria y el seguimiento normativo. No obstante, existen barreras humanas relevantes ligadas a la negociacion colectiva, la gestion de conflictos sensibles, el liderazgo organizacional, la interlocucion con la alta direccion y la responsabilidad legal en decisiones que afectan a personas.",
+    "usage": {
+      "input_tokens": 1182,
+      "output_tokens": 134,
+      "thinking_tokens": 494
+    }
+  },
+  {
+    "cno_4d": "1219",
+    "cno_2d": "12",
+    "label": "Directores de pol\u00edticas y planificaci\u00f3n y de otros departamentos administrativos no clasificados bajo otros ep\u00edgrafes",
+    "model": "gemini-4-neon",
+    "served_model": "gemini-4-neon",
+    "source_id": "google_api",
+    "quality": "llm",
+    "effort": "high",
+    "prompt_variant": "official_description_with_sepe_figures",
+    "exposure": 7,
+    "confidence": 7,
+    "rationale": "La mayor parte de las funciones centrales consisten en trabajo de conocimiento y gestion documental, como el analisis de politicas, la planificacion estrategica, la elaboracion de presupuestos, informes y directrices administrativas, tareas altamente reconfigurables por la IA generativa y analitica. No obstante, existen barreras humanas relevantes vinculadas al liderazgo de equipos, la responsabilidad institucional, la negociacion y la representacion en foros publicos, ademas de cierta heterogeneidad en el grupo por la inclusion de directores de instalaciones o servicios operativos.",
+    "usage": {
+      "input_tokens": 1456,
+      "output_tokens": 142,
+      "thinking_tokens": 876
+    }
+  }
+]

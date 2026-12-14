@@ -1,0 +1,7613 @@
+{
+  "generated": "2026-12-13",
+  "models": [
+    "claude-opus-5-5",
+    "gpt-6.2-sol",
+    "gemini-4-neon"
+  ],
+  "published_model": [
+    "google/gemini-3.1-pro-preview"
+  ],
+  "review_spread": 3,
+  "summary": {
+    "per_model": {
+      "claude-opus-5-5": {
+        "scored": 502,
+        "mean_exposure": 3.98
+      },
+      "gpt-6.2-sol": {
+        "scored": 502,
+        "mean_exposure": 4.48
+      },
+      "gemini-4-neon": {
+        "scored": 502,
+        "mean_exposure": 4.07
+      }
+    },
+    "between_models": {
+      "claude-opus-5-5 vs gpt-6.2-sol": {
+        "n": 502,
+        "mean_abs_diff": 0.61,
+        "same_score_share": 0.44,
+        "within_one_point_share": 0.954,
+        "pearson": 0.963
+      },
+      "claude-opus-5-5 vs gemini-4-neon": {
+        "n": 502,
+        "mean_abs_diff": 0.26,
+        "same_score_share": 0.741,
+        "within_one_point_share": 0.996,
+        "pearson": 0.978
+      },
+      "gpt-6.2-sol vs gemini-4-neon": {
+        "n": 502,
+        "mean_abs_diff": 0.46,
+        "same_score_share": 0.55,
+        "within_one_point_share": 0.992,
+        "pearson": 0.973
+      }
+    },
+    "against_published": {
+      "claude-opus-5-5": {
+        "n": 502,
+        "mean_abs_diff": 0.43,
+        "same_score_share": 0.598,
+        "within_one_point_share": 0.972,
+        "pearson": 0.965
+      },
+      "gpt-6.2-sol": {
+        "n": 502,
+        "mean_abs_diff": 0.8,
+        "same_score_share": 0.339,
+        "within_one_point_share": 0.871,
+        "pearson": 0.957
+      },
+      "gemini-4-neon": {
+        "n": 502,
+        "mean_abs_diff": 0.49,
+        "same_score_share": 0.548,
+        "within_one_point_share": 0.97,
+        "pearson": 0.965
+      }
+    },
+    "scored_by_every_model": 502,
+    "spread_counts": {
+      "0": 193,
+      "1": 285,
+      "2": 24
+    },
+    "needs_review": 0
+  },
+  "occupations": [
+    {
+      "cno_4d": "0011",
+      "cno_2d": "00",
+      "label": "Oficiales de las fuerzas armadas",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 4,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "0012",
+      "cno_2d": "00",
+      "label": "Suboficiales de las fuerzas armadas",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "0020",
+      "cno_2d": "00",
+      "label": "Tropa y marinería de las fuerzas armadas",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1111",
+      "cno_2d": "11",
+      "label": "Miembros del poder ejecutivo (nacional, autonómico y local) y del poder legislativo",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 5
+      },
+      "published": 2,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1112",
+      "cno_2d": "11",
+      "label": "Personal directivo de la administración pública",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 6
+      },
+      "published": 6,
+      "median": 6,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1113",
+      "cno_2d": "11",
+      "label": "Directores de organizaciones de interés social",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 5
+      },
+      "published": 3,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1120",
+      "cno_2d": "11",
+      "label": "Directores generales y presidentes ejecutivos",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 6
+      },
+      "published": 5,
+      "median": 6,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1211",
+      "cno_2d": "12",
+      "label": "Directores financieros",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1212",
+      "cno_2d": "12",
+      "label": "Directores de recursos humanos",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 6,
+      "median": 7,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1219",
+      "cno_2d": "12",
+      "label": "Directores de políticas y planificación y de otros departamentos administrativos no clasificados bajo otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 6,
+      "median": 7,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1221",
+      "cno_2d": "12",
+      "label": "Directores comerciales y de ventas",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 6,
+      "median": 7,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1222",
+      "cno_2d": "12",
+      "label": "Directores de publicidad y relaciones públicas",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1223",
+      "cno_2d": "12",
+      "label": "Directores de investigación y desarrollo",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 6,
+      "median": 7,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1311",
+      "cno_2d": "13",
+      "label": "Directores de producción de explotaciones agropecuarias y forestales",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1312",
+      "cno_2d": "13",
+      "label": "Directores de producción de explotaciones pesqueras y acuícolas",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 4,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1313",
+      "cno_2d": "13",
+      "label": "Directores de industrias manufactureras",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 6
+      },
+      "published": 5,
+      "median": 6,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1314",
+      "cno_2d": "13",
+      "label": "Directores de explotaciones mineras",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1315",
+      "cno_2d": "13",
+      "label": "Directores de empresas de abastecimiento, transporte, distribución y afines",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 6
+      },
+      "published": 7,
+      "median": 6,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1316",
+      "cno_2d": "13",
+      "label": "Directores de empresas de construcción",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1321",
+      "cno_2d": "13",
+      "label": "Directores de servicios de tecnologías de la información y las comunicaciones (tic)",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 8,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1322",
+      "cno_2d": "13",
+      "label": "Directores de servicios sociales para niños",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 4,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1323",
+      "cno_2d": "13",
+      "label": "Directores-gerentes de centros sanitarios",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 6
+      },
+      "published": 5,
+      "median": 6,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1324",
+      "cno_2d": "13",
+      "label": "Directores de servicios sociales para personas mayores",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 4,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1325",
+      "cno_2d": "13",
+      "label": "Directores de otros servicios sociales",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 6
+      },
+      "published": 5,
+      "median": 6,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1326",
+      "cno_2d": "13",
+      "label": "Directores de servicios de educación",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1327",
+      "cno_2d": "13",
+      "label": "Directores de sucursales de bancos, de servicios financieros y de seguros",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1329",
+      "cno_2d": "13",
+      "label": "Directores de otras empresas de servicios profesionales no clasificados bajo otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 6
+      },
+      "published": 5,
+      "median": 6,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1411",
+      "cno_2d": "14",
+      "label": "Directores y gerentes de hoteles",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 4,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1419",
+      "cno_2d": "14",
+      "label": "Directores y gerentes de otras empresas de servicios de alojamiento",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 4,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1421",
+      "cno_2d": "14",
+      "label": "Directores y gerentes de restaurantes",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 4
+      },
+      "published": 4,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1422",
+      "cno_2d": "14",
+      "label": "Directores y gerentes de bares, cafeterías y similares",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 4
+      },
+      "published": 3,
+      "median": 4,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1429",
+      "cno_2d": "14",
+      "label": "Directores y gerentes de empresas de catering y otras empresas de restauración",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 4,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1431",
+      "cno_2d": "14",
+      "label": "Directores y gerentes de empresas de comercio al por mayor",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 6
+      },
+      "published": 6,
+      "median": 6,
+      "spread": 2,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1432",
+      "cno_2d": "14",
+      "label": "Directores y gerentes de empresas de comercio al por menor",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1501",
+      "cno_2d": "15",
+      "label": "Directores y gerentes de empresas de actividades recreativas, culturales y deportivas",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 4,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1509",
+      "cno_2d": "15",
+      "label": "Directores y gerentes de empresas de gestión de residuos y de otras empresas de servicios no clasificados bajo otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 6
+      },
+      "published": 6,
+      "median": 6,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2111",
+      "cno_2d": "21",
+      "label": "Médicos de familia",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 5
+      },
+      "published": 4,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2112",
+      "cno_2d": "21",
+      "label": "Otros médicos especialistas",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2121",
+      "cno_2d": "21",
+      "label": "Enfermeros no especializados",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2122",
+      "cno_2d": "21",
+      "label": "Enfermeros especializados (excepto matronos)",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 4
+      },
+      "published": 2,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2123",
+      "cno_2d": "21",
+      "label": "Matronos",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2130",
+      "cno_2d": "21",
+      "label": "Veterinarios",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 4
+      },
+      "published": 3,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2140",
+      "cno_2d": "21",
+      "label": "Farmacéuticos",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 6
+      },
+      "published": 5,
+      "median": 6,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2151",
+      "cno_2d": "21",
+      "label": "Odontólogos y estomatólogos",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 3
+      },
+      "published": 3,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2152",
+      "cno_2d": "21",
+      "label": "Fisioterapeutas",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2153",
+      "cno_2d": "21",
+      "label": "Dietistas y nutricionistas",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 6
+      },
+      "published": 6,
+      "median": 6,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2154",
+      "cno_2d": "21",
+      "label": "Logopedas",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 4
+      },
+      "published": 3,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2155",
+      "cno_2d": "21",
+      "label": "Ópticos-optometristas",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 4
+      },
+      "published": 4,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2156",
+      "cno_2d": "21",
+      "label": "Terapeutas ocupacionales",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2157",
+      "cno_2d": "21",
+      "label": "Podólogos",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 1,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2158",
+      "cno_2d": "21",
+      "label": "Profesionales de la salud y la higiene laboral y ambiental",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 6
+      },
+      "published": 5,
+      "median": 6,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2159",
+      "cno_2d": "21",
+      "label": "Profesionales de la salud no clasificados bajo otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 3,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2210",
+      "cno_2d": "22",
+      "label": "Profesores de universidades y otra enseñanza superior (excepto formación profesional)",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 6,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2220",
+      "cno_2d": "22",
+      "label": "Profesores de formación profesional (materias específicas)",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2230",
+      "cno_2d": "22",
+      "label": "Profesores de enseñanza secundaria (excepto materias específicas de formación profesional)",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2240",
+      "cno_2d": "22",
+      "label": "Profesores de enseñanza primaria",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 4
+      },
+      "published": 3,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2251",
+      "cno_2d": "22",
+      "label": "Maestros de educación infantil",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2252",
+      "cno_2d": "22",
+      "label": "Técnicos en educación infantil",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2311",
+      "cno_2d": "23",
+      "label": "Profesores de educación especial",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 4
+      },
+      "published": 3,
+      "median": 4,
+      "spread": 2,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2312",
+      "cno_2d": "23",
+      "label": "Técnicos educadores de educación especial",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 3
+      },
+      "published": 3,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2321",
+      "cno_2d": "23",
+      "label": "Especialistas en métodos didácticos y pedagógicos",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2322",
+      "cno_2d": "23",
+      "label": "Profesores de enseñanza no reglada de idiomas",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2323",
+      "cno_2d": "23",
+      "label": "Profesores de enseñanza no reglada de música y danza",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 3
+      },
+      "published": 3,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2324",
+      "cno_2d": "23",
+      "label": "Profesores de enseñanza no reglada de artes",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 3
+      },
+      "published": 3,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2325",
+      "cno_2d": "23",
+      "label": "Instructores en tecnologías de la información en enseñanza no reglada",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2326",
+      "cno_2d": "23",
+      "label": "Profesionales de la educación ambiental",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2329",
+      "cno_2d": "23",
+      "label": "Profesores y profesionales de la enseñanza no clasificados bajo otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 6
+      },
+      "published": 6,
+      "median": 6,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2411",
+      "cno_2d": "24",
+      "label": "Físicos y astrónomos",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2412",
+      "cno_2d": "24",
+      "label": "Meteorólogos",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 8,
+        "gemini-4-neon": 8
+      },
+      "published": 8,
+      "median": 8,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2413",
+      "cno_2d": "24",
+      "label": "Químicos",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 6
+      },
+      "published": 6,
+      "median": 6,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2414",
+      "cno_2d": "24",
+      "label": "Geólogos y geofísicos",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2415",
+      "cno_2d": "24",
+      "label": "Matemáticos y actuarios",
+      "scores": {
+        "claude-opus-5-5": 9,
+        "gpt-6.2-sol": 8,
+        "gemini-4-neon": 8
+      },
+      "published": 9,
+      "median": 8,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2416",
+      "cno_2d": "24",
+      "label": "Estadísticos",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 8
+      },
+      "published": 9,
+      "median": 8,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2421",
+      "cno_2d": "24",
+      "label": "Biólogos, botánicos, zoólogos y afines",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 6
+      },
+      "published": 6,
+      "median": 6,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2422",
+      "cno_2d": "24",
+      "label": "Ingenieros agrónomos",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 6
+      },
+      "published": 6,
+      "median": 6,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2423",
+      "cno_2d": "24",
+      "label": "Ingenieros de montes",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 6
+      },
+      "published": 6,
+      "median": 6,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2424",
+      "cno_2d": "24",
+      "label": "Ingenieros técnicos agrícolas",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2425",
+      "cno_2d": "24",
+      "label": "Ingenieros técnicos forestales y del medio natural",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 6
+      },
+      "published": 6,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2426",
+      "cno_2d": "24",
+      "label": "Profesionales de la protección ambiental",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 6
+      },
+      "published": 6,
+      "median": 6,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2427",
+      "cno_2d": "24",
+      "label": "Enólogos",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 4
+      },
+      "published": 4,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2431",
+      "cno_2d": "24",
+      "label": "Ingenieros industriales y de producción",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2432",
+      "cno_2d": "24",
+      "label": "Ingenieros en construcción y obra civil",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 6
+      },
+      "published": 6,
+      "median": 6,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2433",
+      "cno_2d": "24",
+      "label": "Ingenieros mecánicos",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2434",
+      "cno_2d": "24",
+      "label": "Ingenieros aeronáuticos",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2435",
+      "cno_2d": "24",
+      "label": "Ingenieros químicos",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 6
+      },
+      "published": 7,
+      "median": 6,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2436",
+      "cno_2d": "24",
+      "label": "Ingenieros de minas, metalúrgicos y afines",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 6
+      },
+      "published": 5,
+      "median": 6,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2437",
+      "cno_2d": "24",
+      "label": "Ingenieros ambientales",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 6,
+      "median": 7,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2439",
+      "cno_2d": "24",
+      "label": "Ingenieros no clasificados bajo otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 6,
+      "median": 7,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2441",
+      "cno_2d": "24",
+      "label": "Ingenieros en electricidad",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 6
+      },
+      "published": 7,
+      "median": 6,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2442",
+      "cno_2d": "24",
+      "label": "Ingenieros electrónicos",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2443",
+      "cno_2d": "24",
+      "label": "Ingenieros en telecomunicaciones",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2451",
+      "cno_2d": "24",
+      "label": "Arquitectos (excepto arquitectos paisajistas y urbanistas)",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2452",
+      "cno_2d": "24",
+      "label": "Arquitectos paisajistas",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 6,
+      "median": 7,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2453",
+      "cno_2d": "24",
+      "label": "Urbanistas e ingenieros de tráfico",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2454",
+      "cno_2d": "24",
+      "label": "Ingenieros geógrafos y cartógrafos",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2461",
+      "cno_2d": "24",
+      "label": "Ingenieros técnicos industriales y de producción",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 6
+      },
+      "published": 6,
+      "median": 6,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2462",
+      "cno_2d": "24",
+      "label": "Ingenieros técnicos de obras públicas",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2463",
+      "cno_2d": "24",
+      "label": "Ingenieros técnicos mecánicos",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2464",
+      "cno_2d": "24",
+      "label": "Ingenieros técnicos aeronáuticos",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2465",
+      "cno_2d": "24",
+      "label": "Ingenieros técnicos químicos",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 6
+      },
+      "published": 5,
+      "median": 6,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2466",
+      "cno_2d": "24",
+      "label": "Ingenieros técnicos de minas, metalúrgicos y afines",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2469",
+      "cno_2d": "24",
+      "label": "Ingenieros técnicos no clasificados bajo otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 6
+      },
+      "published": 6,
+      "median": 6,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2471",
+      "cno_2d": "24",
+      "label": "Ingenieros técnicos en electricidad",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2472",
+      "cno_2d": "24",
+      "label": "Ingenieros técnicos en electrónica",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2473",
+      "cno_2d": "24",
+      "label": "Ingenieros técnicos en telecomunicaciones",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 6
+      },
+      "published": 5,
+      "median": 6,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2481",
+      "cno_2d": "24",
+      "label": "Arquitectos técnicos y técnicos urbanistas",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2482",
+      "cno_2d": "24",
+      "label": "Diseñadores de productos y de prendas",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2483",
+      "cno_2d": "24",
+      "label": "Ingenieros técnicos en topografía",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2484",
+      "cno_2d": "24",
+      "label": "Diseñadores gráficos y multimedia",
+      "scores": {
+        "claude-opus-5-5": 9,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 8
+      },
+      "published": 9,
+      "median": 9,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2511",
+      "cno_2d": "25",
+      "label": "Abogados",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 8,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 8,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2512",
+      "cno_2d": "25",
+      "label": "Fiscales",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2513",
+      "cno_2d": "25",
+      "label": "Jueces y magistrados",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 6
+      },
+      "published": 6,
+      "median": 6,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2591",
+      "cno_2d": "25",
+      "label": "Notarios y registradores",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2592",
+      "cno_2d": "25",
+      "label": "Procuradores",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 8,
+        "gemini-4-neon": 8
+      },
+      "published": 8,
+      "median": 8,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2599",
+      "cno_2d": "25",
+      "label": "Profesionales del derecho no clasificados bajo otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 8,
+        "gemini-4-neon": 8
+      },
+      "published": 8,
+      "median": 8,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2611",
+      "cno_2d": "26",
+      "label": "Especialistas en contabilidad",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 8
+      },
+      "published": 8,
+      "median": 8,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2612",
+      "cno_2d": "26",
+      "label": "Asesores financieros y en inversiones",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 8,
+        "gemini-4-neon": 7
+      },
+      "published": 8,
+      "median": 7,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2613",
+      "cno_2d": "26",
+      "label": "Analistas financieros",
+      "scores": {
+        "claude-opus-5-5": 9,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 8
+      },
+      "published": 9,
+      "median": 9,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2621",
+      "cno_2d": "26",
+      "label": "Analistas de gestión y organización",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2622",
+      "cno_2d": "26",
+      "label": "Especialistas en administración de política de empresas",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 8,
+        "gemini-4-neon": 8
+      },
+      "published": 8,
+      "median": 8,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2623",
+      "cno_2d": "26",
+      "label": "Especialistas de la administración pública",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2624",
+      "cno_2d": "26",
+      "label": "Especialistas en políticas y servicios de personal y afines",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2625",
+      "cno_2d": "26",
+      "label": "Especialistas en formación de personal",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2630",
+      "cno_2d": "26",
+      "label": "Técnicos de empresas y actividades turísticas",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2640",
+      "cno_2d": "26",
+      "label": "Profesionales de ventas técnicas y médicas (excepto las tic)",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 6
+      },
+      "published": 6,
+      "median": 6,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2651",
+      "cno_2d": "26",
+      "label": "Profesionales de la publicidad y la comercialización",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 8
+      },
+      "published": 8,
+      "median": 8,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2652",
+      "cno_2d": "26",
+      "label": "Profesionales de relaciones públicas",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2653",
+      "cno_2d": "26",
+      "label": "Profesionales de la venta de tecnologías de la información y las comunicaciones",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2711",
+      "cno_2d": "27",
+      "label": "Analistas de sistemas",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 8
+      },
+      "published": 8,
+      "median": 8,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2712",
+      "cno_2d": "27",
+      "label": "Analistas y diseñadores de software",
+      "scores": {
+        "claude-opus-5-5": 9,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 9
+      },
+      "published": 9,
+      "median": 9,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2713",
+      "cno_2d": "27",
+      "label": "Analistas, programadores y diseñadores web y multimedia",
+      "scores": {
+        "claude-opus-5-5": 9,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 9
+      },
+      "published": 9,
+      "median": 9,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2719",
+      "cno_2d": "27",
+      "label": "Analistas y diseñadores de software y multimedia no clasificados bajo otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 9,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 9
+      },
+      "published": 9,
+      "median": 9,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2721",
+      "cno_2d": "27",
+      "label": "Diseñadores y administradores de bases de datos",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 9
+      },
+      "published": 9,
+      "median": 9,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2722",
+      "cno_2d": "27",
+      "label": "Administradores de sistemas y redes",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 8,
+        "gemini-4-neon": 8
+      },
+      "published": 8,
+      "median": 8,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2723",
+      "cno_2d": "27",
+      "label": "Analistas de redes informáticas",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 8,
+        "gemini-4-neon": 8
+      },
+      "published": 8,
+      "median": 8,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2729",
+      "cno_2d": "27",
+      "label": "Especialistas en bases de datos y en redes informáticas no clasificados bajo otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 8,
+        "gemini-4-neon": 8
+      },
+      "published": 8,
+      "median": 8,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2810",
+      "cno_2d": "28",
+      "label": "Economistas",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 8
+      },
+      "published": 8,
+      "median": 8,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2821",
+      "cno_2d": "28",
+      "label": "Sociólogos, geógrafos, antropólogos, arqueólogos y afines",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 6,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2822",
+      "cno_2d": "28",
+      "label": "Filósofos, historiadores y profesionales en ciencias políticas",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 8,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 8,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2823",
+      "cno_2d": "28",
+      "label": "Psicólogos",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 6
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2824",
+      "cno_2d": "28",
+      "label": "Profesionales del trabajo y la educación social",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 4
+      },
+      "published": 3,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2825",
+      "cno_2d": "28",
+      "label": "Agentes de igualdad de oportunidades entre mujeres y hombres",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 6,
+      "median": 7,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2830",
+      "cno_2d": "28",
+      "label": "Sacerdotes de las distintas religiones",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2911",
+      "cno_2d": "29",
+      "label": "Archivistas y conservadores de museos",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 6
+      },
+      "published": 5,
+      "median": 6,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2912",
+      "cno_2d": "29",
+      "label": "Bibliotecarios, documentalistas y afines",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2921",
+      "cno_2d": "29",
+      "label": "Escritores",
+      "scores": {
+        "claude-opus-5-5": 9,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 8
+      },
+      "published": 9,
+      "median": 9,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2922",
+      "cno_2d": "29",
+      "label": "Periodistas",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 8,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 8,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2923",
+      "cno_2d": "29",
+      "label": "Filólogos, intérpretes y traductores",
+      "scores": {
+        "claude-opus-5-5": 9,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 9
+      },
+      "published": 9,
+      "median": 9,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2931",
+      "cno_2d": "29",
+      "label": "Artistas de artes plásticas y visuales",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 6,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2932",
+      "cno_2d": "29",
+      "label": "Compositores, músicos y cantantes",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2933",
+      "cno_2d": "29",
+      "label": "Coreógrafos y bailarines",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 5,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2934",
+      "cno_2d": "29",
+      "label": "Directores de cine, de teatro y afines",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 6
+      },
+      "published": 5,
+      "median": 6,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2935",
+      "cno_2d": "29",
+      "label": "Actores",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 6,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2936",
+      "cno_2d": "29",
+      "label": "Locutores de radio, televisión y otros presentadores",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 8,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2937",
+      "cno_2d": "29",
+      "label": "Profesionales de espectáculos taurinos",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 1,
+        "gemini-4-neon": 0
+      },
+      "published": 0,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "2939",
+      "cno_2d": "29",
+      "label": "Artistas creativos e interpretativos no clasificados bajo otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3110",
+      "cno_2d": "31",
+      "label": "Delineantes y dibujantes técnicos",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 8,
+        "gemini-4-neon": 8
+      },
+      "published": 8,
+      "median": 8,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3121",
+      "cno_2d": "31",
+      "label": "Técnicos en ciencias físicas y químicas",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 4
+      },
+      "published": 4,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3122",
+      "cno_2d": "31",
+      "label": "Técnicos en construcción",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 4,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3123",
+      "cno_2d": "31",
+      "label": "Técnicos en electricidad",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 4
+      },
+      "published": 5,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3124",
+      "cno_2d": "31",
+      "label": "Técnicos en electrónica (excepto electro medicina)",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 4,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3125",
+      "cno_2d": "31",
+      "label": "Técnicos en electrónica, especialidad en electro medicina",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 4,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3126",
+      "cno_2d": "31",
+      "label": "Técnicos en mecánica",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3127",
+      "cno_2d": "31",
+      "label": "Técnicos y analistas de laboratorio en química industrial",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3128",
+      "cno_2d": "31",
+      "label": "Técnicos en metalurgia y minas",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3129",
+      "cno_2d": "31",
+      "label": "Otros técnicos de las ciencias físicas, químicas, medioambientales y de las ingenierías",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3131",
+      "cno_2d": "31",
+      "label": "Técnicos en instalaciones de producción de energía",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3132",
+      "cno_2d": "31",
+      "label": "Técnicos en instalaciones de tratamiento de residuos, de aguas y otros operadores en plantas similares",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 4
+      },
+      "published": 5,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3133",
+      "cno_2d": "31",
+      "label": "Técnicos en control de instalaciones de procesamiento de productos químicos",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 2,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3134",
+      "cno_2d": "31",
+      "label": "Técnicos de refinerías de petróleo y gas natural",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 4
+      },
+      "published": 4,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3135",
+      "cno_2d": "31",
+      "label": "Técnicos en control de procesos de producción de metales",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 5
+      },
+      "published": 6,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3139",
+      "cno_2d": "31",
+      "label": "Técnicos en control de procesos no clasificados bajo otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3141",
+      "cno_2d": "31",
+      "label": "Técnicos en ciencias biológicas (excepto en áreas sanitarias)",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 4
+      },
+      "published": 4,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3142",
+      "cno_2d": "31",
+      "label": "Técnicos agropecuarios",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 4
+      },
+      "published": 5,
+      "median": 4,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3143",
+      "cno_2d": "31",
+      "label": "Técnicos forestales y del medio natural",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 4
+      },
+      "published": 4,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3151",
+      "cno_2d": "31",
+      "label": "Jefes y oficiales de máquinas",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 3,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3152",
+      "cno_2d": "31",
+      "label": "Capitanes y oficiales de puente",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 4
+      },
+      "published": 4,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3153",
+      "cno_2d": "31",
+      "label": "Pilotos de aviación y profesionales afines",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 3
+      },
+      "published": 5,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3154",
+      "cno_2d": "31",
+      "label": "Controladores de tráfico aéreo",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 6
+      },
+      "published": 7,
+      "median": 6,
+      "spread": 2,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3155",
+      "cno_2d": "31",
+      "label": "Técnicos en seguridad aeronáutica",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3160",
+      "cno_2d": "31",
+      "label": "Técnicos de control de calidad de las ciencias físicas, químicas y de las ingenierías",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 4,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3201",
+      "cno_2d": "32",
+      "label": "Supervisores en ingeniería de minas",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 3
+      },
+      "published": 3,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3202",
+      "cno_2d": "32",
+      "label": "Supervisores de la construcción",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 3
+      },
+      "published": 3,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3203",
+      "cno_2d": "32",
+      "label": "Supervisores de industrias alimenticias y del tabaco",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 4
+      },
+      "published": 4,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3204",
+      "cno_2d": "32",
+      "label": "Supervisores de industrias química y farmacéutica",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 4
+      },
+      "published": 3,
+      "median": 4,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3205",
+      "cno_2d": "32",
+      "label": "Supervisores de industrias de transformación de plásticos, caucho y resinas naturales",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 3
+      },
+      "published": 3,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3206",
+      "cno_2d": "32",
+      "label": "Supervisores de industrias de la madera y pastero papeleras",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 4
+      },
+      "published": 3,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3207",
+      "cno_2d": "32",
+      "label": "Supervisores de la producción en industrias de artes gráficas y en la fabricación de productos de papel",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 3
+      },
+      "published": 3,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3209",
+      "cno_2d": "32",
+      "label": "Supervisores de otras industrias manufactureras",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 4
+      },
+      "published": 4,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3311",
+      "cno_2d": "33",
+      "label": "Técnicos en radioterapia",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 4
+      },
+      "published": 4,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3312",
+      "cno_2d": "33",
+      "label": "Técnicos en imagen para el diagnóstico",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 4
+      },
+      "published": 5,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3313",
+      "cno_2d": "33",
+      "label": "Técnicos en anatomía patológica y citología",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 5
+      },
+      "published": 6,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3314",
+      "cno_2d": "33",
+      "label": "Técnicos en laboratorio de diagnóstico clínico",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 4,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3315",
+      "cno_2d": "33",
+      "label": "Técnicos en ortoprótesis",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 3
+      },
+      "published": 4,
+      "median": 3,
+      "spread": 2,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3316",
+      "cno_2d": "33",
+      "label": "Técnicos en prótesis dentales",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3317",
+      "cno_2d": "33",
+      "label": "Técnicos en audioprótesis",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 4
+      },
+      "published": 3,
+      "median": 4,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3321",
+      "cno_2d": "33",
+      "label": "Técnicos superiores en higiene bucodental",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3322",
+      "cno_2d": "33",
+      "label": "Técnicos superiores en documentación sanitaria",
+      "scores": {
+        "claude-opus-5-5": 9,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 9
+      },
+      "published": 9,
+      "median": 9,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3323",
+      "cno_2d": "33",
+      "label": "Técnicos superiores en dietética",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 7,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3324",
+      "cno_2d": "33",
+      "label": "Técnicos en optometría",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 3
+      },
+      "published": 3,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3325",
+      "cno_2d": "33",
+      "label": "Ayudantes fisioterapeutas",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3326",
+      "cno_2d": "33",
+      "label": "Técnicos en prevención de riesgos laborales y salud ambiental",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 4,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3327",
+      "cno_2d": "33",
+      "label": "Ayudantes de veterinaria",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3329",
+      "cno_2d": "33",
+      "label": "Técnicos de la sanidad no clasificados bajo otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 3,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3331",
+      "cno_2d": "33",
+      "label": "Profesionales de la acupuntura, la naturopatía, la homeopatía, la medicina tradicional china y la ayurveda",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 3
+      },
+      "published": 4,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3339",
+      "cno_2d": "33",
+      "label": "Otros profesionales de las terapias alternativas",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3401",
+      "cno_2d": "34",
+      "label": "Profesionales de apoyo e intermediarios de cambio, bolsa y finanzas",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 8,
+        "gemini-4-neon": 8
+      },
+      "published": 8,
+      "median": 8,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3402",
+      "cno_2d": "34",
+      "label": "Comerciales de préstamos y créditos",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 8,
+        "gemini-4-neon": 8
+      },
+      "published": 8,
+      "median": 8,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3403",
+      "cno_2d": "34",
+      "label": "Tenedores de libros",
+      "scores": {
+        "claude-opus-5-5": 9,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 9
+      },
+      "published": 9,
+      "median": 9,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3404",
+      "cno_2d": "34",
+      "label": "Profesionales de apoyo en servicios estadísticos, matemáticos y afines",
+      "scores": {
+        "claude-opus-5-5": 9,
+        "gpt-6.2-sol": 8,
+        "gemini-4-neon": 8
+      },
+      "published": 9,
+      "median": 8,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3405",
+      "cno_2d": "34",
+      "label": "Tasadores",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 6
+      },
+      "published": 7,
+      "median": 6,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3510",
+      "cno_2d": "35",
+      "label": "Agentes y representantes comerciales",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 6
+      },
+      "published": 6,
+      "median": 6,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3521",
+      "cno_2d": "35",
+      "label": "Mediadores y agentes de seguros",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3522",
+      "cno_2d": "35",
+      "label": "Agentes de compras",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3523",
+      "cno_2d": "35",
+      "label": "Consignatarios",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 8,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3531",
+      "cno_2d": "35",
+      "label": "Representantes de aduanas",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 8
+      },
+      "published": 9,
+      "median": 8,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3532",
+      "cno_2d": "35",
+      "label": "Organizadores de conferencias y eventos",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 6
+      },
+      "published": 5,
+      "median": 6,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3533",
+      "cno_2d": "35",
+      "label": "Agentes o intermediarios en la contratación de la mano de obra (excepto representantes de espectáculos)",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 8,
+        "gemini-4-neon": 7
+      },
+      "published": 8,
+      "median": 7,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3534",
+      "cno_2d": "35",
+      "label": "Agentes y administradores de la propiedad inmobiliaria",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3535",
+      "cno_2d": "35",
+      "label": "Portavoces y agentes de relaciones públicas",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 6
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3539",
+      "cno_2d": "35",
+      "label": "Representantes artísticos y deportivos y otros agentes de servicios comerciales no clasificados bajo otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 6
+      },
+      "published": 6,
+      "median": 6,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3611",
+      "cno_2d": "36",
+      "label": "Supervisores de secretaría",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3612",
+      "cno_2d": "36",
+      "label": "Asistentes jurídico-legales",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 8
+      },
+      "published": 8,
+      "median": 8,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3613",
+      "cno_2d": "36",
+      "label": "Asistentes de dirección y administrativos",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 8,
+        "gemini-4-neon": 8
+      },
+      "published": 8,
+      "median": 8,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3614",
+      "cno_2d": "36",
+      "label": "Secretarios de centros médicos o clínicas",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3621",
+      "cno_2d": "36",
+      "label": "Profesionales de apoyo de la administración pública de tributos",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 8,
+        "gemini-4-neon": 8
+      },
+      "published": 8,
+      "median": 8,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3622",
+      "cno_2d": "36",
+      "label": "Profesionales de apoyo de la administración pública de servicios sociales",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3623",
+      "cno_2d": "36",
+      "label": "Profesionales de apoyo de la administración pública de servicios de expedición de licencias",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 8,
+        "gemini-4-neon": 8
+      },
+      "published": 9,
+      "median": 8,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3629",
+      "cno_2d": "36",
+      "label": "Otros profesionales de apoyo de la administración pública para tareas de inspección y control y tareas similares",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3631",
+      "cno_2d": "36",
+      "label": "Técnicos de la policía nacional, autonómica y local",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 4
+      },
+      "published": 5,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3632",
+      "cno_2d": "36",
+      "label": "Suboficiales de la guardia civil",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 4
+      },
+      "published": 3,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3711",
+      "cno_2d": "37",
+      "label": "Profesionales de apoyo de servicios jurídicos y servicios similares",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3712",
+      "cno_2d": "37",
+      "label": "Detectives privados",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 4,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3713",
+      "cno_2d": "37",
+      "label": "Profesionales de apoyo al trabajo y a la educación social",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 4
+      },
+      "published": 3,
+      "median": 4,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3714",
+      "cno_2d": "37",
+      "label": "Promotores de igualdad de oportunidades entre mujeres y hombres",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 5
+      },
+      "published": 3,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3715",
+      "cno_2d": "37",
+      "label": "Animadores comunitarios",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3716",
+      "cno_2d": "37",
+      "label": "Auxiliares laicos de las religiones",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3721",
+      "cno_2d": "37",
+      "label": "Atletas y deportistas",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3722",
+      "cno_2d": "37",
+      "label": "Entrenadores y árbitros de actividades deportivas",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 3
+      },
+      "published": 3,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3723",
+      "cno_2d": "37",
+      "label": "Instructores de actividades deportivas",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3724",
+      "cno_2d": "37",
+      "label": "Monitores de actividades recreativas y de entretenimiento",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3731",
+      "cno_2d": "37",
+      "label": "Fotógrafos",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 6
+      },
+      "published": 6,
+      "median": 6,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3732",
+      "cno_2d": "37",
+      "label": "Diseñadores y decoradores de interior",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 6
+      },
+      "published": 5,
+      "median": 6,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3733",
+      "cno_2d": "37",
+      "label": "Técnicos en galerías de arte, museos y bibliotecas",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3734",
+      "cno_2d": "37",
+      "label": "Chefs",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3739",
+      "cno_2d": "37",
+      "label": "Otros técnicos y profesionales de apoyo de actividades culturales y artísticas",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 3
+      },
+      "published": 3,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3811",
+      "cno_2d": "38",
+      "label": "Técnicos en operaciones de sistemas informáticos",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 8,
+        "gemini-4-neon": 7
+      },
+      "published": 8,
+      "median": 8,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3812",
+      "cno_2d": "38",
+      "label": "Técnicos en asistencia al usuario de tecnologías de la información",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 8,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 8,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3813",
+      "cno_2d": "38",
+      "label": "Técnicos en redes",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 6
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3814",
+      "cno_2d": "38",
+      "label": "Técnicos de la web",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 8,
+        "gemini-4-neon": 8
+      },
+      "published": 8,
+      "median": 8,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3820",
+      "cno_2d": "38",
+      "label": "Programadores informáticos",
+      "scores": {
+        "claude-opus-5-5": 9,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 9
+      },
+      "published": 9,
+      "median": 9,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3831",
+      "cno_2d": "38",
+      "label": "Técnicos de grabación audiovisual",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 5
+      },
+      "published": 6,
+      "median": 6,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3832",
+      "cno_2d": "38",
+      "label": "Técnicos de radiodifusión",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 6,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "3833",
+      "cno_2d": "38",
+      "label": "Técnicos de ingeniería de las telecomunicaciones",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "4111",
+      "cno_2d": "41",
+      "label": "Empleados de contabilidad",
+      "scores": {
+        "claude-opus-5-5": 9,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 9
+      },
+      "published": 9,
+      "median": 9,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "4112",
+      "cno_2d": "41",
+      "label": "Empleados de control de personal y nóminas",
+      "scores": {
+        "claude-opus-5-5": 9,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 9
+      },
+      "published": 9,
+      "median": 9,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "4113",
+      "cno_2d": "41",
+      "label": "Empleados de oficina de servicios estadísticos, financieros y bancarios",
+      "scores": {
+        "claude-opus-5-5": 9,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 9
+      },
+      "published": 9,
+      "median": 9,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "4121",
+      "cno_2d": "41",
+      "label": "Empleados de control de abastecimientos e inventario",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "4122",
+      "cno_2d": "41",
+      "label": "Empleados de oficina de servicios de apoyo a la producción",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 8,
+        "gemini-4-neon": 8
+      },
+      "published": 9,
+      "median": 8,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "4123",
+      "cno_2d": "41",
+      "label": "Empleados de logística y transporte de pasajeros y mercancías",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "4210",
+      "cno_2d": "42",
+      "label": "Empleados de bibliotecas y archivos",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "4221",
+      "cno_2d": "42",
+      "label": "Empleados de servicios de correos (excepto empleados de mostrador)",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 3,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "4222",
+      "cno_2d": "42",
+      "label": "Codificadores y correctores de imprenta",
+      "scores": {
+        "claude-opus-5-5": 9,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 9
+      },
+      "published": 10,
+      "median": 9,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "4223",
+      "cno_2d": "42",
+      "label": "Empleados de servicio de personal",
+      "scores": {
+        "claude-opus-5-5": 9,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 9
+      },
+      "published": 9,
+      "median": 9,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "4301",
+      "cno_2d": "43",
+      "label": "Grabadores de datos",
+      "scores": {
+        "claude-opus-5-5": 10,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 10
+      },
+      "published": 10,
+      "median": 10,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "4309",
+      "cno_2d": "43",
+      "label": "Empleados administrativos sin tareas de atención al público no clasificados bajo otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 9,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 9
+      },
+      "published": 9,
+      "median": 9,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "4411",
+      "cno_2d": "44",
+      "label": "Empleados de información al usuario",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "4412",
+      "cno_2d": "44",
+      "label": "Recepcionistas (excepto de hoteles)",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 6,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "4421",
+      "cno_2d": "44",
+      "label": "Empleados de agencias de viajes",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 8,
+        "gemini-4-neon": 8
+      },
+      "published": 8,
+      "median": 8,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "4422",
+      "cno_2d": "44",
+      "label": "Recepcionistas de hoteles",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 7,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "4423",
+      "cno_2d": "44",
+      "label": "Telefonistas",
+      "scores": {
+        "claude-opus-5-5": 9,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 9
+      },
+      "published": 9,
+      "median": 9,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "4424",
+      "cno_2d": "44",
+      "label": "Teleoperadores",
+      "scores": {
+        "claude-opus-5-5": 9,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 9
+      },
+      "published": 9,
+      "median": 9,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "4430",
+      "cno_2d": "44",
+      "label": "Agentes de encuestas",
+      "scores": {
+        "claude-opus-5-5": 8,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 9,
+      "median": 7,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "4441",
+      "cno_2d": "44",
+      "label": "Cajeros de bancos y afines",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 7,
+      "median": 5,
+      "spread": 2,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "4442",
+      "cno_2d": "44",
+      "label": "Empleados de venta de apuestas",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 3
+      },
+      "published": 3,
+      "median": 4,
+      "spread": 2,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "4443",
+      "cno_2d": "44",
+      "label": "Empleados de sala de juegos y afines",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 3
+      },
+      "published": 4,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "4444",
+      "cno_2d": "44",
+      "label": "Empleados de casas de empeño y de préstamos",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 4,
+      "median": 5,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "4445",
+      "cno_2d": "44",
+      "label": "Cobradores de facturas, deudas y empleados afines",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 8,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "4446",
+      "cno_2d": "44",
+      "label": "Empleados de mostrador de correos",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 4
+      },
+      "published": 5,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "4500",
+      "cno_2d": "45",
+      "label": "Empleados administrativos con tareas de atención al público no clasificados bajo otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 8,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5000",
+      "cno_2d": "50",
+      "label": "Camareros y cocineros propietarios",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5110",
+      "cno_2d": "51",
+      "label": "Cocineros asalariados",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5120",
+      "cno_2d": "51",
+      "label": "Camareros asalariados",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5210",
+      "cno_2d": "52",
+      "label": "Jefes de sección de tiendas y almacenes",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 4
+      },
+      "published": 4,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5220",
+      "cno_2d": "52",
+      "label": "Vendedores en tiendas y almacenes",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 3,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5300",
+      "cno_2d": "53",
+      "label": "Comerciantes propietarios de tiendas",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 4
+      },
+      "published": 4,
+      "median": 4,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5411",
+      "cno_2d": "54",
+      "label": "Vendedores en quioscos",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5412",
+      "cno_2d": "54",
+      "label": "Vendedores en mercados ocasionales y mercadillos",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5420",
+      "cno_2d": "54",
+      "label": "Operadores de telemarketing",
+      "scores": {
+        "claude-opus-5-5": 9,
+        "gpt-6.2-sol": 9,
+        "gemini-4-neon": 9
+      },
+      "published": 9,
+      "median": 9,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5430",
+      "cno_2d": "54",
+      "label": "Expendedores de gasolineras",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5491",
+      "cno_2d": "54",
+      "label": "Vendedores a domicilio",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5492",
+      "cno_2d": "54",
+      "label": "Promotores de venta",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 1,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5493",
+      "cno_2d": "54",
+      "label": "Modelos de moda, arte y publicidad",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 6
+      },
+      "published": 8,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5499",
+      "cno_2d": "54",
+      "label": "Vendedores no clasificados bajo otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5500",
+      "cno_2d": "55",
+      "label": "Cajeros y taquilleros (excepto bancos)",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 4
+      },
+      "published": 5,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5611",
+      "cno_2d": "56",
+      "label": "Auxiliares de enfermería hospitalaria",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5612",
+      "cno_2d": "56",
+      "label": "Auxiliares de enfermería de atención primaria",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5621",
+      "cno_2d": "56",
+      "label": "Técnicos auxiliares de farmacia",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 4
+      },
+      "published": 4,
+      "median": 4,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5622",
+      "cno_2d": "56",
+      "label": "Técnicos de emergencias sanitarias",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5629",
+      "cno_2d": "56",
+      "label": "Trabajadores de los cuidados a las personas en servicios de salud no clasificados bajo otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5710",
+      "cno_2d": "57",
+      "label": "Trabajadores de los cuidados personales a domicilio",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5721",
+      "cno_2d": "57",
+      "label": "Cuidadores de niños en guarderías y centros educativos",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5722",
+      "cno_2d": "57",
+      "label": "Cuidadores de niños en domicilios",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 0,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5811",
+      "cno_2d": "58",
+      "label": "Peluqueros",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5812",
+      "cno_2d": "58",
+      "label": "Especialistas en tratamientos de estética, bienestar y afines",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5821",
+      "cno_2d": "58",
+      "label": "Auxiliares de vuelo y camareros de avión, barco y tren",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5822",
+      "cno_2d": "58",
+      "label": "Revisores y cobradores de transporte terrestre",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5823",
+      "cno_2d": "58",
+      "label": "Acompañantes turísticos",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5824",
+      "cno_2d": "58",
+      "label": "Azafatos de tierra",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 4
+      },
+      "published": 4,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5825",
+      "cno_2d": "58",
+      "label": "Guías de turismo",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 4
+      },
+      "published": 4,
+      "median": 4,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5831",
+      "cno_2d": "58",
+      "label": "Supervisores de mantenimiento y limpieza en oficinas, hoteles y otros establecimientos",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5832",
+      "cno_2d": "58",
+      "label": "Mayordomos del servicio doméstico",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5833",
+      "cno_2d": "58",
+      "label": "Conserjes de edificios",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5840",
+      "cno_2d": "58",
+      "label": "Trabajadores propietarios de pequeños alojamientos",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 3,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5891",
+      "cno_2d": "58",
+      "label": "Asistentes personales o personas de compañía",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5892",
+      "cno_2d": "58",
+      "label": "Empleados de pompas fúnebres y embalsamadores",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5893",
+      "cno_2d": "58",
+      "label": "Cuidadores de animales y adiestradores",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5894",
+      "cno_2d": "58",
+      "label": "Instructores de autoescuela",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5895",
+      "cno_2d": "58",
+      "label": "Astrólogos, adivinadores y afines",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 6,
+      "median": 7,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5899",
+      "cno_2d": "58",
+      "label": "Trabajadores de servicios personales no clasificados bajo otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5910",
+      "cno_2d": "59",
+      "label": "Guardias civiles",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5921",
+      "cno_2d": "59",
+      "label": "Policías nacionales",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5922",
+      "cno_2d": "59",
+      "label": "Policías autonómicos",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5923",
+      "cno_2d": "59",
+      "label": "Policías locales",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5931",
+      "cno_2d": "59",
+      "label": "Bomberos (excepto forestales)",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5932",
+      "cno_2d": "59",
+      "label": "Bomberos forestales",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5941",
+      "cno_2d": "59",
+      "label": "Vigilantes de seguridad y similares habilitados para ir armados",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5942",
+      "cno_2d": "59",
+      "label": "Auxiliares de vigilante de seguridad y similares no habilitados para ir armados",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 3,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5991",
+      "cno_2d": "59",
+      "label": "Vigilantes de prisiones",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5992",
+      "cno_2d": "59",
+      "label": "Bañistas-socorristas",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5993",
+      "cno_2d": "59",
+      "label": "Agentes forestales y medioambientales",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "5999",
+      "cno_2d": "59",
+      "label": "Trabajadores de los servicios de protección y seguridad no clasificados bajo otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 3,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "6110",
+      "cno_2d": "61",
+      "label": "Trabajadores cualificados en actividades agrícolas (excepto en huertas, invernaderos, viveros y jardines)",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "6120",
+      "cno_2d": "61",
+      "label": "Trabajadores cualificados en huertas, invernaderos, viveros y jardines",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "6201",
+      "cno_2d": "62",
+      "label": "Trabajadores cualificados en actividades ganaderas de vacuno",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "6202",
+      "cno_2d": "62",
+      "label": "Trabajadores cualificados en actividades ganaderas de ovino y caprino",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 2,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "6203",
+      "cno_2d": "62",
+      "label": "Trabajadores cualificados en actividades ganaderas de porcino",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "6204",
+      "cno_2d": "62",
+      "label": "Trabajadores cualificados en apicultura y sericicultura",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "6205",
+      "cno_2d": "62",
+      "label": "Trabajadores cualificados en la avicultura y la cunicultura",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "6209",
+      "cno_2d": "62",
+      "label": "Trabajadores cualificados en actividades ganaderas no clasificados bajo otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "6300",
+      "cno_2d": "63",
+      "label": "Trabajadores cualificados en actividades agropecuarias mixtas",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "6410",
+      "cno_2d": "64",
+      "label": "Trabajadores cualificados en actividades forestales y del medio natural",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 2,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "6421",
+      "cno_2d": "64",
+      "label": "Trabajadores cualificados en la acuicultura",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "6422",
+      "cno_2d": "64",
+      "label": "Pescadores de aguas costeras y aguas dulces",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "6423",
+      "cno_2d": "64",
+      "label": "Pescadores de altura",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "6430",
+      "cno_2d": "64",
+      "label": "Trabajadores cualificados en actividades cinegéticas",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 1,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7111",
+      "cno_2d": "71",
+      "label": "Encofradores y operarios de puesta en obra de hormigón",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7112",
+      "cno_2d": "71",
+      "label": "Montadores de prefabricados estructurales (sólo hormigón)",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7121",
+      "cno_2d": "71",
+      "label": "Albañiles",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7122",
+      "cno_2d": "71",
+      "label": "Canteros, tronzadores, labrantes y grabadores de piedras",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7131",
+      "cno_2d": "71",
+      "label": "Carpinteros (excepto ebanistas)",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7132",
+      "cno_2d": "71",
+      "label": "Instaladores de cerramientos metálicos y carpinteros metálicos (excepto montadores de estructuras metálicas)",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7191",
+      "cno_2d": "71",
+      "label": "Mantenedores de edificios",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7192",
+      "cno_2d": "71",
+      "label": "Instaladores de fachadas técnicas",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7193",
+      "cno_2d": "71",
+      "label": "Instaladores de sistemas de impermeabilización en edificios",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7199",
+      "cno_2d": "71",
+      "label": "Otros trabajadores de las obras estructurales de construcción no clasificados bajo otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7211",
+      "cno_2d": "72",
+      "label": "Escayolistas",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7212",
+      "cno_2d": "72",
+      "label": "Aplicadores de revestimientos de pasta y mortero",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 1,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7221",
+      "cno_2d": "72",
+      "label": "Fontaneros",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7222",
+      "cno_2d": "72",
+      "label": "Montadores-instaladores de gas en edificios",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7223",
+      "cno_2d": "72",
+      "label": "Instaladores de conductos en obra pública",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7231",
+      "cno_2d": "72",
+      "label": "Pintores y empapeladores",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7232",
+      "cno_2d": "72",
+      "label": "Pintores en las industrias manufactureras",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 2,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7240",
+      "cno_2d": "72",
+      "label": "Soladores, colocadores de parquet y afines",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7250",
+      "cno_2d": "72",
+      "label": "Mecánicos-instaladores de refrigeración y climatización",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7291",
+      "cno_2d": "72",
+      "label": "Montadores de cubiertas",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7292",
+      "cno_2d": "72",
+      "label": "Instaladores de material aislante térmico y de insonorización",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7293",
+      "cno_2d": "72",
+      "label": "Cristaleros",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7294",
+      "cno_2d": "72",
+      "label": "Montadores-instaladores de placas de energía solar",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7295",
+      "cno_2d": "72",
+      "label": "Personal de limpieza de fachadas de edificios y chimeneas",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 1,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7311",
+      "cno_2d": "73",
+      "label": "Moldeadores y macheros",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7312",
+      "cno_2d": "73",
+      "label": "Soldadores y oxicortadores",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 2,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7313",
+      "cno_2d": "73",
+      "label": "Chapistas y caldereros",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7314",
+      "cno_2d": "73",
+      "label": "Montadores de estructuras metálicas",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7315",
+      "cno_2d": "73",
+      "label": "Montadores de estructuras cableadas y empalmadores de cables",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7321",
+      "cno_2d": "73",
+      "label": "Herreros y forjadores",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7322",
+      "cno_2d": "73",
+      "label": "Trabajadores de la fabricación de herramientas, mecánico-ajustadores, modelistas, matriceros y afines",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7323",
+      "cno_2d": "73",
+      "label": "Ajustadores y operadores de máquinas-herramienta",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7324",
+      "cno_2d": "73",
+      "label": "Pulidores de metales y afiladores de herramientas",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7401",
+      "cno_2d": "74",
+      "label": "Mecánicos y ajustadores de vehículos de motor",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7402",
+      "cno_2d": "74",
+      "label": "Mecánicos y ajustadores de motores de avión",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7403",
+      "cno_2d": "74",
+      "label": "Mecánicos y ajustadores de maquinaria agrícola e industrial",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7404",
+      "cno_2d": "74",
+      "label": "Mecánicos y ajustadores de maquinaria naval y ferroviaria",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7405",
+      "cno_2d": "74",
+      "label": "Reparadores de bicicletas y afines",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 1,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7510",
+      "cno_2d": "75",
+      "label": "Electricistas de la construcción y afines",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7521",
+      "cno_2d": "75",
+      "label": "Mecánicos y reparadores de equipos eléctricos",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7522",
+      "cno_2d": "75",
+      "label": "Instaladores y reparadores de líneas eléctricas",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7531",
+      "cno_2d": "75",
+      "label": "Mecánicos y reparadores de equipos electrónicos",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7532",
+      "cno_2d": "75",
+      "label": "Instaladores y reparadores en electro medicina",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7533",
+      "cno_2d": "75",
+      "label": "Instaladores y reparadores en tecnologías de la información y las comunicaciones",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7611",
+      "cno_2d": "76",
+      "label": "Relojeros y mecánicos de instrumentos de precisión",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7612",
+      "cno_2d": "76",
+      "label": "Lutieres y similares; afinadores de instrumentos musicales",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7613",
+      "cno_2d": "76",
+      "label": "Joyeros, orfebres y plateros",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7614",
+      "cno_2d": "76",
+      "label": "Trabajadores de la cerámica, alfareros y afines",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7615",
+      "cno_2d": "76",
+      "label": "Sopladores, modeladores, laminadores, cortadores y pulidores de vidrio",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 2,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7616",
+      "cno_2d": "76",
+      "label": "Rotulistas, grabadores de vidrio, pintores decorativos de artículos diversos",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 3
+      },
+      "published": 4,
+      "median": 4,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7617",
+      "cno_2d": "76",
+      "label": "Artesanos en madera y materiales similares",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7618",
+      "cno_2d": "76",
+      "label": "Artesanos en tejidos, cueros y materiales similares, preparadores de fibra y tejedores con telares artesanos o de tejidos de punto y afines",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 1,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7619",
+      "cno_2d": "76",
+      "label": "Artesanos no clasificados bajo otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7621",
+      "cno_2d": "76",
+      "label": "Trabajadores de procesos de preimpresión",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 5,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7622",
+      "cno_2d": "76",
+      "label": "Trabajadores de procesos de impresión",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7623",
+      "cno_2d": "76",
+      "label": "Trabajadores de procesos de encuadernación",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 2,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7701",
+      "cno_2d": "77",
+      "label": "Matarifes y trabajadores de las industrias cárnicas",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7702",
+      "cno_2d": "77",
+      "label": "Trabajadores de las industrias del pescado",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7703",
+      "cno_2d": "77",
+      "label": "Panaderos, pasteleros y confiteros",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7704",
+      "cno_2d": "77",
+      "label": "Trabajadores del tratamiento de la leche y elaboración de productos lácteos (incluidos helados)",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 2,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7705",
+      "cno_2d": "77",
+      "label": "Trabajadores conserveros de frutas y hortalizas y trabajadores de la elaboración de bebidas no alcohólicas",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7706",
+      "cno_2d": "77",
+      "label": "Trabajadores de la elaboración de bebidas alcohólicas distintas del vino",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7707",
+      "cno_2d": "77",
+      "label": "Trabajadores de la elaboración del vino",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7708",
+      "cno_2d": "77",
+      "label": "Preparadores y elaboradores del tabaco y sus productos",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 2,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7709",
+      "cno_2d": "77",
+      "label": "Catadores y clasificadores de alimentos y bebidas",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7811",
+      "cno_2d": "78",
+      "label": "Trabajadores del tratamiento de la madera",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7812",
+      "cno_2d": "78",
+      "label": "Ajustadores y operadores de máquinas para trabajar la madera",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7820",
+      "cno_2d": "78",
+      "label": "Ebanistas y trabajadores afines",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7831",
+      "cno_2d": "78",
+      "label": "Sastres, modistos, peleteros y sombrereros",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7832",
+      "cno_2d": "78",
+      "label": "Patronistas para productos en textil y piel",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 6
+      },
+      "published": 8,
+      "median": 6,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7833",
+      "cno_2d": "78",
+      "label": "Cortadores de tejidos, cuero, piel y otros materiales",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7834",
+      "cno_2d": "78",
+      "label": "Costureros a mano, bordadores y afines",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 1,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7835",
+      "cno_2d": "78",
+      "label": "Tapiceros, colchoneros y afines",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7836",
+      "cno_2d": "78",
+      "label": "Curtidores y preparadores de pieles",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7837",
+      "cno_2d": "78",
+      "label": "Zapateros y afines",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7891",
+      "cno_2d": "78",
+      "label": "Buceadores",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 2,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7892",
+      "cno_2d": "78",
+      "label": "Pegadores",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7893",
+      "cno_2d": "78",
+      "label": "Clasificadores y probadores de productos (excepto alimentos, bebidas y tabaco)",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 4
+      },
+      "published": 4,
+      "median": 4,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7894",
+      "cno_2d": "78",
+      "label": "Fumigadores y otros controladores de plagas y malas hierbas",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "7899",
+      "cno_2d": "78",
+      "label": "Oficiales, operarios y artesanos de otros oficios no clasificados bajo otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8111",
+      "cno_2d": "81",
+      "label": "Mineros y otros operadores en instalaciones mineras",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 2,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8112",
+      "cno_2d": "81",
+      "label": "Operadores en instalaciones para la preparación de minerales y rocas",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8113",
+      "cno_2d": "81",
+      "label": "Sondistas y trabajadores afines",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8114",
+      "cno_2d": "81",
+      "label": "Operadores de maquinaria para fabricar productos derivados de minerales no metálicos",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8121",
+      "cno_2d": "81",
+      "label": "Operadores en instalaciones para la obtención y transformación de metales",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 2,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8122",
+      "cno_2d": "81",
+      "label": "Operadores de máquinas pulidoras, galvanizadoras y recubridoras de metales",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8131",
+      "cno_2d": "81",
+      "label": "Operadores en plantas industriales químicas",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 3
+      },
+      "published": 3,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8132",
+      "cno_2d": "81",
+      "label": "Operadores de máquinas para fabricar productos farmacéuticos, cosméticos y afines",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8133",
+      "cno_2d": "81",
+      "label": "Operadores de laboratorios fotográficos y afines",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 3,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8141",
+      "cno_2d": "81",
+      "label": "Operadores de máquinas para fabricar productos de caucho y derivados de resinas naturales",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8142",
+      "cno_2d": "81",
+      "label": "Operadores de máquinas para fabricar productos de material plástico",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8143",
+      "cno_2d": "81",
+      "label": "Operadores de máquinas para fabricar productos de papel y cartón",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8144",
+      "cno_2d": "81",
+      "label": "Operadores de serrerías, de máquinas de fabricación de tableros y de instalaciones afines para el tratamiento de la madera y el corcho",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 2,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8145",
+      "cno_2d": "81",
+      "label": "Operadores en instalaciones para la preparación de pasta de papel y fabricación de papel",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 4,
+        "gemini-4-neon": 3
+      },
+      "published": 4,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8151",
+      "cno_2d": "81",
+      "label": "Operadores de máquinas para preparar fibras, hilar y devanar",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8152",
+      "cno_2d": "81",
+      "label": "Operadores de telares y otras máquinas tejedoras",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8153",
+      "cno_2d": "81",
+      "label": "Operadores de máquinas de coser y bordar",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 2,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8154",
+      "cno_2d": "81",
+      "label": "Operadores de máquinas de blanquear, teñir, estampar y acabar textiles",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 3,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8155",
+      "cno_2d": "81",
+      "label": "Operadores de máquinas para tratar pieles y cuero",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 2,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8156",
+      "cno_2d": "81",
+      "label": "Operadores de máquinas para la fabricación del calzado, marroquinería y guantería de piel",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 2,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8159",
+      "cno_2d": "81",
+      "label": "Operadores de máquinas para fabricar productos textiles no clasificados bajo otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8160",
+      "cno_2d": "81",
+      "label": "Operadores de máquinas para elaborar productos alimenticios, bebidas y tabaco",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8170",
+      "cno_2d": "81",
+      "label": "Operadores de máquinas de lavandería y tintorería",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8191",
+      "cno_2d": "81",
+      "label": "Operadores de hornos e instalaciones de vidriería y cerámica",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8192",
+      "cno_2d": "81",
+      "label": "Operadores de calderas y máquinas de vapor",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8193",
+      "cno_2d": "81",
+      "label": "Operadores de máquinas de embalaje, embotellamiento y etiquetado",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8199",
+      "cno_2d": "81",
+      "label": "Operadores de instalaciones y maquinaria fijas no clasificados bajo otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8201",
+      "cno_2d": "82",
+      "label": "Ensambladores de maquinaria mecánica",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8202",
+      "cno_2d": "82",
+      "label": "Ensambladores de equipos eléctricos y electrónicos",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8209",
+      "cno_2d": "82",
+      "label": "Montadores y ensambladores no clasificados en otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8311",
+      "cno_2d": "83",
+      "label": "Maquinistas de locomotoras",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 4,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8312",
+      "cno_2d": "83",
+      "label": "Agentes de maniobras ferroviarias",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8321",
+      "cno_2d": "83",
+      "label": "Operadores de maquinaria agrícola móvil",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8322",
+      "cno_2d": "83",
+      "label": "Operadores de maquinaria forestal móvil",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8331",
+      "cno_2d": "83",
+      "label": "Operadores de maquinaria de movimientos de tierras y equipos similares",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8332",
+      "cno_2d": "83",
+      "label": "Operadores de grúas, montacargas y de maquinaria similar de movimiento de materiales",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8333",
+      "cno_2d": "83",
+      "label": "Operadores de carretillas elevadoras",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8340",
+      "cno_2d": "83",
+      "label": "Marineros de puente, marineros de máquinas y afines",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8411",
+      "cno_2d": "84",
+      "label": "Conductores propietarios de automóviles, taxis y furgonetas",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8412",
+      "cno_2d": "84",
+      "label": "Conductores asalariados de automóviles, taxis y furgonetas",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8420",
+      "cno_2d": "84",
+      "label": "Conductores de autobuses y tranvías",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 3,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8431",
+      "cno_2d": "84",
+      "label": "Conductores propietarios de camiones",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8432",
+      "cno_2d": "84",
+      "label": "Conductores asalariados de camiones",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "8440",
+      "cno_2d": "84",
+      "label": "Conductores de motocicletas y ciclomotores",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9100",
+      "cno_2d": "91",
+      "label": "Empleados domésticos",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 1,
+        "gemini-4-neon": 1
+      },
+      "published": 0,
+      "median": 1,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9210",
+      "cno_2d": "92",
+      "label": "Personal de limpieza de oficinas, hoteles y otros establecimientos similares",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 1,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9221",
+      "cno_2d": "92",
+      "label": "Limpiadores en seco a mano y afines",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 1,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9222",
+      "cno_2d": "92",
+      "label": "Limpiadores de vehículos",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 1,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9223",
+      "cno_2d": "92",
+      "label": "Limpiadores de ventanas",
+      "scores": {
+        "claude-opus-5-5": 0,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 0,
+      "median": 1,
+      "spread": 2,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9229",
+      "cno_2d": "92",
+      "label": "Otro personal de limpieza",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9310",
+      "cno_2d": "93",
+      "label": "Ayudantes de cocina",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 1,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9320",
+      "cno_2d": "93",
+      "label": "Preparadores de comidas rápidas",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 2,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9410",
+      "cno_2d": "94",
+      "label": "Vendedores callejeros",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 0,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9420",
+      "cno_2d": "94",
+      "label": "Repartidores de publicidad, limpiabotas y otros trabajadores de oficios callejeros",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 1,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9431",
+      "cno_2d": "94",
+      "label": "Ordenanzas",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9432",
+      "cno_2d": "94",
+      "label": "Mozos de equipaje y afines",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9433",
+      "cno_2d": "94",
+      "label": "Repartidores, recadistas y mensajeros a pie",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9434",
+      "cno_2d": "94",
+      "label": "Lectores de contadores y recaudadores de máquinas recreativas y expendedoras",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9441",
+      "cno_2d": "94",
+      "label": "Recogedores de residuos",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9442",
+      "cno_2d": "94",
+      "label": "Clasificadores de desechos, operarios de punto limpio y recogedores de chatarra",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 2,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9443",
+      "cno_2d": "94",
+      "label": "Barrenderos y afines",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 1,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9490",
+      "cno_2d": "94",
+      "label": "Otras ocupaciones elementales",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9511",
+      "cno_2d": "95",
+      "label": "Peones agrícolas (excepto en huertas, invernaderos, viveros y jardines)",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 1,
+        "gemini-4-neon": 1
+      },
+      "published": 0,
+      "median": 1,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9512",
+      "cno_2d": "95",
+      "label": "Peones agrícolas en huertas, invernaderos, viveros y jardines",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9520",
+      "cno_2d": "95",
+      "label": "Peones ganaderos",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9530",
+      "cno_2d": "95",
+      "label": "Peones agropecuarios",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 1,
+        "gemini-4-neon": 1
+      },
+      "published": 0,
+      "median": 1,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9541",
+      "cno_2d": "95",
+      "label": "Peones de la pesca",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 1,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9542",
+      "cno_2d": "95",
+      "label": "Peones de la acuicultura",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9543",
+      "cno_2d": "95",
+      "label": "Peones forestales y de la caza",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9601",
+      "cno_2d": "96",
+      "label": "Peones de obras públicas",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 1,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9602",
+      "cno_2d": "96",
+      "label": "Peones de la construcción de edificios",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 1,
+        "gemini-4-neon": 1
+      },
+      "published": 0,
+      "median": 1,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9603",
+      "cno_2d": "96",
+      "label": "Peones de la minería, canteras y otras industrias extractivas",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 1,
+        "gemini-4-neon": 1
+      },
+      "published": 0,
+      "median": 1,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9700",
+      "cno_2d": "97",
+      "label": "Peones de las industrias manufactureras",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9811",
+      "cno_2d": "98",
+      "label": "Peones del transporte de mercancías y descargadores",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 1
+      },
+      "published": 1,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9812",
+      "cno_2d": "98",
+      "label": "Conductores de vehículos de tracción animal para el transporte de personas y similares",
+      "scores": {
+        "claude-opus-5-5": 0,
+        "gpt-6.2-sol": 1,
+        "gemini-4-neon": 1
+      },
+      "published": 0,
+      "median": 1,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "9820",
+      "cno_2d": "98",
+      "label": "Reponedores",
+      "scores": {
+        "claude-opus-5-5": 1,
+        "gpt-6.2-sol": 2,
+        "gemini-4-neon": 2
+      },
+      "published": 1,
+      "median": 2,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    }
+  ]
+}

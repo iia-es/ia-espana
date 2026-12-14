@@ -1,12 +1,18 @@
 from __future__ import annotations
 
+import csv
+import io
 import json
 import re
+import shutil
+import ssl
+import subprocess
 import unicodedata
 from html import unescape
 from pathlib import Path
 from typing import Any
-from urllib.parse import urlencode
+from urllib.error import URLError
+from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, urlopen
 
 
@@ -30,10 +36,10 @@ SEPE_RESULTS_URL = (
 
 INE_TABLE_69953_HTML = "https://www.ine.es/jaxiT3/Tabla.htm?t=69953"
 INE_TABLE_69953_API = "https://servicios.ine.es/wstempus/js/es/DATOS_TABLA/69953?tip=AM"
-INE_TABLE_66244_HTML = "https://www.ine.es/jaxiT3/Tabla.htm?t=66244"
-INE_TABLE_66244_API = "https://servicios.ine.es/wstempus/js/es/DATOS_TABLA/66244?tip=AM"
-INE_TABLE_70672_HTML = "https://www.ine.es/jaxiT3/Tabla.htm?t=70672"
-INE_TABLE_70672_API = "https://servicios.ine.es/wstempus/js/es/DATOS_TABLA/70672?tip=AM"
+INE_TABLE_82372_HTML = "https://www.ine.es/jaxiT3/Tabla.htm?t=82372"
+INE_TABLE_82372_API = "https://servicios.ine.es/wstempus/js/es/DATOS_TABLA/82372?tip=AM"
+INE_TABLE_36830_HTML = "https://www.ine.es/jaxiT3/Tabla.htm?t=36830"
+INE_TABLE_36830_API = "https://servicios.ine.es/wstempus/js/es/DATOS_TABLA/36830?tip=AM"
 INE_TABLE_8757_HTML = "https://www.ine.es/jaxi/Tabla.htm?tpx=8757"
 
 
@@ -44,10 +50,46 @@ def build_request(url: str, data: bytes | None = None) -> Request:
     return request
 
 
+# www.ine.es serves an incomplete certificate chain. Python cannot verify it, while the
+# system curl can because it completes the chain itself. Certificate verification stays
+# on either way; the fallback covers that one host and plain downloads only.
+CURL_FALLBACK_HOSTS = {"www.ine.es"}
+
+
+def fetch_with_curl(url: str) -> bytes:
+    result = subprocess.run(
+        [
+            "curl",
+            "--fail",
+            "--silent",
+            "--show-error",
+            "--location",
+            "--max-time",
+            "120",
+            "--user-agent",
+            USER_AGENT,
+            url,
+        ],
+        capture_output=True,
+        check=False,
+    )
+    if result.returncode != 0:
+        message = result.stderr.decode("utf-8", errors="replace").strip()
+        raise RuntimeError(f"curl could not download {url}: {message}")
+    return result.stdout
+
+
 def fetch_response(url: str, data: bytes | None = None) -> tuple[bytes, dict[str, str]]:
-    with urlopen(build_request(url, data=data), timeout=60) as response:
-        raw = response.read()
-        headers = {key: value for key, value in response.headers.items()}
+    try:
+        with urlopen(build_request(url, data=data), timeout=60) as response:
+            raw = response.read()
+            headers = {key: value for key, value in response.headers.items()}
+    except URLError as error:
+        certificate_problem = isinstance(error.reason, ssl.SSLCertVerificationError)
+        known_host = urlsplit(url).hostname in CURL_FALLBACK_HOSTS
+        if data is None and certificate_problem and known_host and shutil.which("curl"):
+            return fetch_with_curl(url), {}
+        raise
     return raw, headers
 
 
@@ -166,6 +208,13 @@ def ine_export_url(
     base = "https://www.ine.es/jaxi/files" if is_px else "https://www.ine.es/jaxiT3/files"
     table_segment = "tpx" if is_px else "t"
     return f"{base}/{table_segment}/es/{export_key}/{table_id}.{extension}"
+
+
+def fetch_ine_export_years(table_id: int) -> list[int]:
+    """Years in a table's live CSV export. For tables whose page has no period selector."""
+    text = fetch_text(ine_export_url(table_id, "csv_bd", "csv"))
+    rows = csv.DictReader(io.StringIO(text.lstrip("\ufeff")), delimiter="\t")
+    return sorted({int(row["Periodo"]) for row in rows if (row.get("Periodo") or "").isdigit()})
 
 
 def extract_sepe_catalog() -> dict[str, Any]:

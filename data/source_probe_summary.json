@@ -44,7 +44,8 @@
     "available_years_in_html": [
       2021,
       2022,
-      2023
+      2023,
+      2024
     ],
     "occupation_option_count": 63,
     "occupation_option_sample": [
@@ -60,8 +61,13 @@
       "24 Profesionales de la ciencias f\u00edsicas, qu\u00edmicas, matem\u00e1ticas y de las ingenier\u00edas"
     ]
   },
-  "ine_salary_66244": {
+  "ine_salary_82372": {
     "available_years_in_html": [
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
       2011,
       2012,
       2013,
@@ -75,7 +81,8 @@
       2021,
       2022,
       2023,
-      2024
+      2024,
+      2025
     ],
     "occupation_option_count": 11,
     "occupation_option_sample": [
@@ -92,9 +99,9 @@
       "0 Ocupaciones militares"
     ]
   },
-  "ine_salary_70672": {
-    "available_years_in_html": [
-      2018
+  "ine_salary_36830": {
+    "available_years_in_export": [
+      2022
     ],
     "occupation_option_count": 80,
     "occupation_option_sample": [

@@ -1,0 +1,232 @@
+{
+  "generated": "2026-12-13",
+  "models": [
+    "claude-opus-5-5",
+    "gpt-6.2-sol",
+    "gemini-4-neon"
+  ],
+  "published_model": [
+    "google/gemini-3.1-pro-preview"
+  ],
+  "review_spread": 3,
+  "summary": {
+    "per_model": {
+      "claude-opus-5-5": {
+        "scored": 10,
+        "mean_exposure": 4.9
+      },
+      "gpt-6.2-sol": {
+        "scored": 10,
+        "mean_exposure": 5.7
+      },
+      "gemini-4-neon": {
+        "scored": 10,
+        "mean_exposure": 5.4
+      }
+    },
+    "between_models": {
+      "claude-opus-5-5 vs gpt-6.2-sol": {
+        "n": 10,
+        "mean_abs_diff": 0.8,
+        "same_score_share": 0.2,
+        "within_one_point_share": 1.0,
+        "pearson": 0.966
+      },
+      "claude-opus-5-5 vs gemini-4-neon": {
+        "n": 10,
+        "mean_abs_diff": 0.5,
+        "same_score_share": 0.5,
+        "within_one_point_share": 1.0,
+        "pearson": 0.944
+      },
+      "gpt-6.2-sol vs gemini-4-neon": {
+        "n": 10,
+        "mean_abs_diff": 0.3,
+        "same_score_share": 0.7,
+        "within_one_point_share": 1.0,
+        "pearson": 0.956
+      }
+    },
+    "against_published": {
+      "claude-opus-5-5": {
+        "n": 10,
+        "mean_abs_diff": 0.7,
+        "same_score_share": 0.5,
+        "within_one_point_share": 0.8,
+        "pearson": 0.936
+      },
+      "gpt-6.2-sol": {
+        "n": 10,
+        "mean_abs_diff": 1.5,
+        "same_score_share": 0.1,
+        "within_one_point_share": 0.6,
+        "pearson": 0.893
+      },
+      "gemini-4-neon": {
+        "n": 10,
+        "mean_abs_diff": 1.2,
+        "same_score_share": 0.2,
+        "within_one_point_share": 0.7,
+        "pearson": 0.922
+      }
+    },
+    "scored_by_every_model": 10,
+    "spread_counts": {
+      "0": 2,
+      "1": 8
+    },
+    "needs_review": 0
+  },
+  "occupations": [
+    {
+      "cno_4d": "0011",
+      "cno_2d": "00",
+      "label": "Oficiales de las fuerzas armadas",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 4,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "0012",
+      "cno_2d": "00",
+      "label": "Suboficiales de las fuerzas armadas",
+      "scores": {
+        "claude-opus-5-5": 3,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 2,
+      "median": 3,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "0020",
+      "cno_2d": "00",
+      "label": "Tropa y marinería de las fuerzas armadas",
+      "scores": {
+        "claude-opus-5-5": 2,
+        "gpt-6.2-sol": 3,
+        "gemini-4-neon": 3
+      },
+      "published": 1,
+      "median": 3,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1111",
+      "cno_2d": "11",
+      "label": "Miembros del poder ejecutivo (nacional, autonómico y local) y del poder legislativo",
+      "scores": {
+        "claude-opus-5-5": 4,
+        "gpt-6.2-sol": 5,
+        "gemini-4-neon": 5
+      },
+      "published": 2,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1112",
+      "cno_2d": "11",
+      "label": "Personal directivo de la administración pública",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 6
+      },
+      "published": 6,
+      "median": 6,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1113",
+      "cno_2d": "11",
+      "label": "Directores de organizaciones de interés social",
+      "scores": {
+        "claude-opus-5-5": 5,
+        "gpt-6.2-sol": 6,
+        "gemini-4-neon": 5
+      },
+      "published": 3,
+      "median": 5,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1120",
+      "cno_2d": "11",
+      "label": "Directores generales y presidentes ejecutivos",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 6
+      },
+      "published": 5,
+      "median": 6,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1211",
+      "cno_2d": "12",
+      "label": "Directores financieros",
+      "scores": {
+        "claude-opus-5-5": 7,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 7,
+      "median": 7,
+      "spread": 0,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1212",
+      "cno_2d": "12",
+      "label": "Directores de recursos humanos",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 6,
+      "median": 7,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    },
+    {
+      "cno_4d": "1219",
+      "cno_2d": "12",
+      "label": "Directores de políticas y planificación y de otros departamentos administrativos no clasificados bajo otros epígrafes",
+      "scores": {
+        "claude-opus-5-5": 6,
+        "gpt-6.2-sol": 7,
+        "gemini-4-neon": 7
+      },
+      "published": 6,
+      "median": 7,
+      "spread": 1,
+      "complete": true,
+      "needs_review": false
+    }
+  ]
+}

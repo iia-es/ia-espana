@@ -1,0 +1,192 @@
+[
+  {
+    "cno_4d": "0011",
+    "cno_2d": "00",
+    "label": "Oficiales de las fuerzas armadas",
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "source_id": "openai_api",
+    "quality": "llm",
+    "effort": "high",
+    "prompt_variant": "official_description_with_sepe_figures",
+    "exposure": 5,
+    "confidence": 6,
+    "rationale": "La IA puede agilizar la elaboraci\u00f3n de informes, el an\u00e1lisis de informaci\u00f3n y la coordinaci\u00f3n administrativa. El liderazgo de personal, la supervisi\u00f3n sobre el terreno y las decisiones bajo responsabilidad de mando limitan la automatizaci\u00f3n del n\u00facleo del puesto. La exposici\u00f3n var\u00eda seg\u00fan el destino y la especialidad, y la ficha no detalla el reparto de tareas.",
+    "usage": {
+      "input_tokens": 824,
+      "output_tokens": 151,
+      "thinking_tokens": 46
+    }
+  },
+  {
+    "cno_4d": "0012",
+    "cno_2d": "00",
+    "label": "Suboficiales de las fuerzas armadas",
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "source_id": "openai_api",
+    "quality": "llm",
+    "effort": "high",
+    "prompt_variant": "official_description_with_sepe_figures",
+    "exposure": 3,
+    "confidence": 7,
+    "rationale": "El n\u00facleo de la ocupaci\u00f3n es mantener la disciplina y supervisar al personal, funciones que dependen del mando humano y a menudo requieren presencia f\u00edsica. La IA puede agilizar la elaboraci\u00f3n de informes y la coordinaci\u00f3n administrativa, pero su impacto en las funciones centrales es limitado. La exposici\u00f3n var\u00eda seg\u00fan el destino, especialmente entre puestos administrativos y de supervisi\u00f3n presencial.",
+    "usage": {
+      "input_tokens": 761,
+      "output_tokens": 139,
+      "thinking_tokens": 32
+    }
+  },
+  {
+    "cno_4d": "0020",
+    "cno_2d": "00",
+    "label": "Tropa y mariner\u00eda de las fuerzas armadas",
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "source_id": "openai_api",
+    "quality": "llm",
+    "effort": "high",
+    "prompt_variant": "official_description_with_sepe_figures",
+    "exposure": 3,
+    "confidence": 7,
+    "rationale": "Buena parte del trabajo de tropa y mariner\u00eda requiere presencia f\u00edsica, manejo de equipos y coordinaci\u00f3n presencial. La IA puede agilizar la elaboraci\u00f3n de informes, la gesti\u00f3n de inventarios y la planificaci\u00f3n log\u00edstica, pero su impacto en las tareas presenciales es menor. La exposici\u00f3n var\u00eda seg\u00fan el destino y la ficha no desglosa las tareas por especialidad.",
+    "usage": {
+      "input_tokens": 769,
+      "output_tokens": 153,
+      "thinking_tokens": 44
+    }
+  },
+  {
+    "cno_4d": "1111",
+    "cno_2d": "11",
+    "label": "Miembros del poder ejecutivo (nacional, auton\u00f3mico y local) y del poder legislativo",
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "source_id": "openai_api",
+    "quality": "llm",
+    "effort": "high",
+    "prompt_variant": "official_description_with_sepe_figures",
+    "exposure": 5,
+    "confidence": 8,
+    "rationale": "La IA puede reducir el tiempo dedicado a analizar propuestas, comparar normas y preparar borradores legislativos e informes. Sin embargo, la negociaci\u00f3n de acuerdos, la representaci\u00f3n del electorado y la toma de decisiones siguen dependiendo de la confianza, la legitimidad y la responsabilidad de quienes ejercen el cargo.",
+    "usage": {
+      "input_tokens": 1098,
+      "output_tokens": 161,
+      "thinking_tokens": 67
+    }
+  },
+  {
+    "cno_4d": "1112",
+    "cno_2d": "11",
+    "label": "Personal directivo de la administraci\u00f3n p\u00fablica",
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "source_id": "openai_api",
+    "quality": "llm",
+    "effort": "high",
+    "prompt_variant": "official_description_with_sepe_figures",
+    "exposure": 7,
+    "confidence": 9,
+    "rationale": "Gran parte del trabajo es informacional: la IA puede acelerar la revisi\u00f3n de normativa e informes, el an\u00e1lisis presupuestario y la preparaci\u00f3n de propuestas de pol\u00edtica p\u00fablica. Esto permite evaluar m\u00e1s documentaci\u00f3n y alternativas con el mismo equipo. Sin embargo, la aprobaci\u00f3n de decisiones, la negociaci\u00f3n entre organismos y la representaci\u00f3n institucional siguen dependiendo del juicio y la responsabilidad de los directivos.",
+    "usage": {
+      "input_tokens": 1006,
+      "output_tokens": 106,
+      "thinking_tokens": 0
+    }
+  },
+  {
+    "cno_4d": "1113",
+    "cno_2d": "11",
+    "label": "Directores de organizaciones de inter\u00e9s social",
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "source_id": "openai_api",
+    "quality": "llm",
+    "effort": "high",
+    "prompt_variant": "official_description_with_sepe_figures",
+    "exposure": 6,
+    "confidence": 9,
+    "rationale": "La IA puede reducir el tiempo dedicado a redactar pol\u00edticas e informes, analizar resultados y presupuestos y preparar reuniones y negociaciones. Sin embargo, fijar prioridades, alcanzar acuerdos y representar a la organizaci\u00f3n exige criterio, legitimidad y relaciones de confianza, por lo que el impacto ser\u00e1 mayor en la preparaci\u00f3n y el seguimiento que en la toma de decisiones.",
+    "usage": {
+      "input_tokens": 973,
+      "output_tokens": 103,
+      "thinking_tokens": 0
+    }
+  },
+  {
+    "cno_4d": "1120",
+    "cno_2d": "11",
+    "label": "Directores generales y presidentes ejecutivos",
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "source_id": "openai_api",
+    "quality": "llm",
+    "effort": "high",
+    "prompt_variant": "official_description_with_sepe_figures",
+    "exposure": 7,
+    "confidence": 9,
+    "rationale": "La IA puede acelerar el an\u00e1lisis de resultados, la elaboraci\u00f3n de presupuestos, la comparaci\u00f3n de escenarios estrat\u00e9gicos y la preparaci\u00f3n de informes para el consejo. Esto reduce el tiempo dedicado a preparar decisiones y permite supervisar m\u00e1s actividad con el mismo esfuerzo. Sin embargo, fijar prioridades, liderar equipos, negociar y responder por las decisiones ante el consejo siguen requiriendo criterio, confianza y responsabilidad personal.",
+    "usage": {
+      "input_tokens": 991,
+      "output_tokens": 113,
+      "thinking_tokens": 0
+    }
+  },
+  {
+    "cno_4d": "1211",
+    "cno_2d": "12",
+    "label": "Directores financieros",
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "source_id": "openai_api",
+    "quality": "llm",
+    "effort": "high",
+    "prompt_variant": "official_description_with_sepe_figures",
+    "exposure": 7,
+    "confidence": 9,
+    "rationale": "La IA puede automatizar parte del an\u00e1lisis financiero, la preparaci\u00f3n de presupuestos y el seguimiento de gastos, adem\u00e1s de acelerar la elaboraci\u00f3n de informes y la simulaci\u00f3n de escenarios. Esto reduce el tiempo necesario para preparar y revisar la informaci\u00f3n en la que se basan las decisiones. La responsabilidad sobre esas decisiones, la negociaci\u00f3n con otras \u00e1reas y entidades externas y la direcci\u00f3n de equipos siguen requiriendo criterio humano.",
+    "usage": {
+      "input_tokens": 869,
+      "output_tokens": 144,
+      "thinking_tokens": 28
+    }
+  },
+  {
+    "cno_4d": "1212",
+    "cno_2d": "12",
+    "label": "Directores de recursos humanos",
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "source_id": "openai_api",
+    "quality": "llm",
+    "effort": "high",
+    "prompt_variant": "official_description_with_sepe_figures",
+    "exposure": 7,
+    "confidence": 9,
+    "rationale": "La IA puede acelerar el an\u00e1lisis de datos de plantilla y salarios, la elaboraci\u00f3n de presupuestos y pol\u00edticas, y la coordinaci\u00f3n de los procesos de selecci\u00f3n y formaci\u00f3n. La negociaci\u00f3n colectiva, la gesti\u00f3n de conflictos y las decisiones sensibles sobre el personal siguen requiriendo criterio, confianza y responsabilidad humanos. Por ello, la IA puede reconfigurar buena parte del trabajo anal\u00edtico y administrativo sin sustituir el n\u00facleo directivo del puesto.",
+    "usage": {
+      "input_tokens": 976,
+      "output_tokens": 109,
+      "thinking_tokens": 0
+    }
+  },
+  {
+    "cno_4d": "1219",
+    "cno_2d": "12",
+    "label": "Directores de pol\u00edticas y planificaci\u00f3n y de otros departamentos administrativos no clasificados bajo otros ep\u00edgrafes",
+    "model": "gpt-6.2-sol",
+    "served_model": "gpt-6.2-sol",
+    "source_id": "openai_api",
+    "quality": "llm",
+    "effort": "high",
+    "prompt_variant": "official_description_with_sepe_figures",
+    "exposure": 7,
+    "confidence": 8,
+    "rationale": "La IA puede acelerar gran parte del trabajo digital de estos directores: analizar pol\u00edticas, comparar escenarios presupuestarios, seguir indicadores y redactar informes y directrices. La negociaci\u00f3n, la direcci\u00f3n de equipos y la responsabilidad por las decisiones siguen requiriendo intervenci\u00f3n humana. La exposici\u00f3n es mayor en planificaci\u00f3n estrat\u00e9gica que en la direcci\u00f3n de instalaciones o servicios de limpieza, donde la supervisi\u00f3n presencial tiene m\u00e1s peso.",
+    "usage": {
+      "input_tokens": 1240,
+      "output_tokens": 113,
+      "thinking_tokens": 0
+    }
+  }
+]
