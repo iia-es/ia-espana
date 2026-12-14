@@ -4,344 +4,421 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>El futuro del trabajo y la IA en España · IIA</title>
-<meta name="description" content="Cómo la inteligencia artificial transforma el trabajo en España. Datos oficiales del INE y SEPE, profesión a profesión.">
+<meta name="description" content="Cuánto puede cambiar la inteligencia artificial cada profesión en España: una estimación para 502 ocupaciones, junto a los datos oficiales de empleo, salario y contratación del INE y del SEPE.">
+<link rel="canonical" href="https://iia-es.github.io/ia-espana/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Instituto de Inteligencia Artificial">
+<meta property="og:title" content="El futuro del trabajo y la IA en España">
+<meta property="og:description" content="Busca tu profesión y mira cuánto pueden cambiar sus tareas con la IA. Estimación propia y datos oficiales del INE y del SEPE.">
+<meta property="og:url" content="https://iia-es.github.io/ia-espana/">
+<meta property="og:image" content="https://iia-es.github.io/ia-espana/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="El futuro del trabajo y la IA en España, un análisis del Instituto de Inteligencia Artificial">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="El futuro del trabajo y la IA en España">
+<meta name="twitter:description" content="Busca tu profesión y mira cuánto pueden cambiar sus tareas con la IA. Estimación propia y datos oficiales del INE y del SEPE.">
+<meta name="twitter:image" content="https://iia-es.github.io/ia-espana/og-cover.png">
+<meta name="theme-color" content="#faf9f5">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>document.documentElement.classList.add('js');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
 <link rel="stylesheet" href="app.css">
 </head>
 <body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
 <div class="app">
 
   <!-- ============== MASTHEAD ============== -->
   <header class="masthead">
     <a href="https://iia.es" target="_blank" rel="noopener" class="masthead-brand">
-      <img src="logo_iia_text_black.png?v=5" alt="Instituto de Inteligencia Artificial" class="masthead-logo">
+      <img src="logo_iia_text_black.svg" alt="Instituto de Inteligencia Artificial (se abre en otra pestaña)" class="masthead-logo" width="745" height="122">
     </a>
-    <nav class="masthead-nav" aria-label="Capítulos">
-      <a href="#chapter-3" data-chapter="3">Tu profesión</a>
-      <a href="#chapter-4" data-chapter="4">Hallazgos</a>
+    <nav class="masthead-nav" aria-label="Secciones">
+      <a href="#buscar" data-chapter="1" data-focus-search>Tu profesión</a>
+      <a href="#chapter-4" data-chapter="4">Cinco datos</a>
       <a href="#chapter-5" data-chapter="5">Rankings</a>
-      <a href="#chapter-7" data-chapter="7">El cuadrante</a>
+      <a href="#chapter-7" data-chapter="7">Salario</a>
       <a href="#chapter-8" data-chapter="8">Newsletter</a>
-      <a href="#chapter-9" data-chapter="9">Prensa</a>
+      <a href="#chapter-9" data-chapter="9">Método y prensa</a>
     </nav>
-    <div class="masthead-meta">21 abril 2026</div>
+    <time class="masthead-meta" datetime="2026-12-13">13 diciembre 2026</time>
+    <details class="masthead-menu">
+      <summary>Índice</summary>
+      <nav aria-label="Índice">
+        <a href="#buscar" data-focus-search>Busca tu profesión</a>
+        <a href="#chapter-4">Cinco datos</a>
+        <a href="#chapter-5">Las más expuestas</a>
+        <a href="#chapter-6">Las menos expuestas</a>
+        <a href="#chapter-7">Salario y exposición</a>
+        <a href="#chapter-8">Newsletter</a>
+        <a href="#metodologia">Metodología</a>
+        <a href="#prensa">Para periodistas</a>
+      </nav>
+    </details>
   </header>
 
   <!-- ============== SIDE RAIL ============== -->
   <nav class="rail" aria-label="Capítulos">
-    <a href="#chapter-1" class="rail-dot" data-chapter="1"><span class="label">Apertura</span><span class="dot"></span></a>
+    <a href="#chapter-1" class="rail-dot" data-chapter="1"><span class="label">El dato y tu profesión</span><span class="dot"></span></a>
     <a href="#chapter-2" class="rail-dot" data-chapter="2"><span class="label">La escala</span><span class="dot"></span></a>
-    <a href="#chapter-3" class="rail-dot" data-chapter="3"><span class="label">Tu profesión</span><span class="dot"></span></a>
-    <a href="#chapter-4" class="rail-dot" data-chapter="4"><span class="label">Hallazgos</span><span class="dot"></span></a>
-    <a href="#chapter-5" class="rail-dot" data-chapter="5"><span class="label">Más expuestos</span><span class="dot"></span></a>
-    <a href="#chapter-6" class="rail-dot" data-chapter="6"><span class="label">Más protegidos</span><span class="dot"></span></a>
-    <a href="#chapter-7" class="rail-dot" data-chapter="7"><span class="label">El cuadrante</span><span class="dot"></span></a>
+    <a href="#chapter-4" class="rail-dot" data-chapter="4"><span class="label">Cinco datos</span><span class="dot"></span></a>
+    <a href="#chapter-5" class="rail-dot" data-chapter="5"><span class="label">Más expuestas</span><span class="dot"></span></a>
+    <a href="#chapter-6" class="rail-dot" data-chapter="6"><span class="label">Menos expuestas</span><span class="dot"></span></a>
+    <a href="#chapter-7" class="rail-dot" data-chapter="7"><span class="label">Salario</span><span class="dot"></span></a>
     <a href="#chapter-8" class="rail-dot" data-chapter="8"><span class="label">Newsletter</span><span class="dot"></span></a>
-    <a href="#chapter-9" class="rail-dot" data-chapter="9"><span class="label">Fuentes</span><span class="dot"></span></a>
+    <a href="#chapter-9" class="rail-dot" data-chapter="9"><span class="label">Método y prensa</span><span class="dot"></span></a>
   </nav>
 
-  <div class="rail-bottom" id="rail-bottom"></div>
-
-  <!-- ============== PROFESSION OVERLAY ============== -->
-  <div class="profession-overlay" id="profession-overlay" aria-hidden="true">
-    <div class="profession-overlay-inner" id="profession-overlay-inner">
-      <!-- rendered by JS -->
-    </div>
-  </div>
-
   <!-- ============== CHAPTERS ============== -->
-  <main class="chapters">
+  <main class="chapters" id="contenido">
 
-    <!-- ===== CHAPTER 1 · HERO ===== -->
-    <section class="chapter" id="chapter-1" data-chapter="1">
+    <!-- ===== CHAPTER 1 · NAME, FINDING AND SEARCH =====
+         Written by hand: the fraction in the finding and in the citation below it, and the date (twice here, once in the masthead).
+         Check them after a data rebuild. The two figures in the source line are filled from the data. -->
+    <section class="chapter" id="chapter-1" data-chapter="1" aria-labelledby="hero-title">
       <div class="chapter-inner">
         <div class="hero-grid">
-          <div class="reveal" style="--reveal-delay:0ms">
-            <div class="eyebrow">Un análisis del Instituto de Inteligencia Artificial</div>
-          </div>
-          <h1 class="display hero-title reveal" style="--reveal-delay:120ms">
-            El futuro del trabajo<br>
-            y la IA <span class="accent">en España</span>
-          </h1>
-          <p class="lede reveal" style="--reveal-delay:240ms">
-            La inteligencia artificial no afecta igual a un abogado, a una enfermera o a un electricista.
-            <strong>Busca tu profesión y descubre qué tareas pueden cambiar</strong>, con datos oficiales del INE y del SEPE.
+          <h1 class="display hero-title reveal" id="hero-title">El futuro del trabajo y la IA en España</h1>
+          <p class="hero-finding reveal delay-1">
+            <span class="accent">Cerca de uno de cada cuatro</span> trabajadores en España ocupa un puesto en el que la IA puede cambiar muchas de sus tareas.
           </p>
-          <div class="hero-meta reveal" style="--reveal-delay:360ms">
-            <div class="hero-meta-item"><strong>62</strong>grupos ocupacionales</div>
-            <div class="hero-meta-item"><strong>19M</strong>trabajadores cubiertos</div>
-            <div class="hero-meta-item"><strong>INE · SEPE</strong>fuentes oficiales</div>
+          <div class="hero-byline reveal delay-2">
+            <p class="hero-credit"><span class="hero-credit-part">Instituto de Inteligencia Artificial</span> <span class="hero-credit-sep" aria-hidden="true">·</span> <span class="hero-credit-part">Actualizado el <time datetime="2026-12-13">13 de diciembre de 2026</time></span></p>
+            <p class="hero-source"><span data-total="highExposureJobs">4,9&nbsp;M</span> de <span data-total="totalJobs">19,3&nbsp;M</span> trabajadores, en grupos con exposición estimada de 6 o más sobre 10. Estimación con modelos de IA; empleo: INE, Censo de Población 2024.</p>
+          </div>
+          <div class="hero-actions reveal delay-2">
+            <button type="button" class="btn ghost" data-copy-target="lead-cite" data-copy-status="lead-copy-status">Copiar el dato</button>
+            <a class="hero-link" href="#metodologia">Cómo se calcula</a>
+          </div>
+          <p class="copy-status hero-copy-status reveal delay-2" id="lead-copy-status" role="status"></p>
+          <p id="lead-cite" hidden>Según «El futuro del trabajo y la IA en España», del Instituto de Inteligencia Artificial, cerca de uno de cada cuatro trabajadores en España (<span data-total-words="highExposureJobs">4,9 millones</span>) ocupa un puesto en el que la IA puede cambiar muchas de sus tareas. Datos actualizados el 13 de diciembre de 2026. https://iia-es.github.io/ia-espana/</p>
+
+          <!-- The id stays on a box that does not move: links to #buscar would land 20 px off if it slid in. -->
+          <div class="search-block" id="buscar">
+            <div class="reveal delay-3">
+              <form class="search-form" id="search-form" role="search">
+                <label class="search-label" for="search-input">Busca tu profesión</label>
+                <div class="search-field">
+                  <input type="text" id="search-input" name="q" placeholder="Por ejemplo: enfermera" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search" role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list" aria-describedby="search-hint">
+                  <button type="submit" aria-label="Buscar">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+                  </button>
+                </div>
+              </form>
+
+              <p class="search-hint" id="search-hint">Verás su exposición estimada a la IA, el empleo de su grupo, el salario medio y la contratación.</p>
+              <p class="search-status" id="search-status" role="status"></p>
+              <ul class="search-results" id="search-results" role="listbox" aria-label="Ocupaciones encontradas" hidden></ul>
+              <div class="search-empty" id="search-empty" hidden></div>
+
+              <div class="search-suggest">
+                <span class="label">Prueba con:</span>
+                <button type="button" class="search-chip" data-suggest="programador">Programador</button>
+                <button type="button" class="search-chip" data-suggest="abogado">Abogado</button>
+                <button type="button" class="search-chip" data-suggest="periodista">Periodista</button>
+                <button type="button" class="search-chip" data-suggest="enfermera">Enfermera</button>
+                <button type="button" class="search-chip" data-suggest="profesor">Profesor</button>
+                <button type="button" class="search-chip" data-suggest="administrativo">Administrativo</button>
+              </div>
+
+              <details class="browse" id="browse">
+                <summary>Ver los 62 grupos de ocupaciones</summary>
+                <div class="browse-list" id="browse-list"></div>
+              </details>
+
+              <noscript>
+                <p class="noscript-note">El buscador y los gráficos necesitan JavaScript. Sin él puedes descargar los datos en CSV (<a href="ocupaciones.csv" download>los 62 grupos</a> o <a href="ocupaciones-detalle.csv" download>las 502 ocupaciones</a>) o leer las fichas de <a href="abogado/">abogado</a>, <a href="administrativo/">administrativo</a>, <a href="medico/">médico</a>, <a href="periodista/">periodista</a>, <a href="profesor/">profesor</a> y <a href="programador/">programador</a>.</p>
+              </noscript>
+            </div>
           </div>
         </div>
       </div>
-      <div class="scroll-cue reveal" style="--reveal-delay:600ms">Desliza para leer</div>
     </section>
 
     <!-- ===== CHAPTER 2 · BIG NUMBERS ===== -->
-    <section class="chapter" id="chapter-2" data-chapter="2">
+    <section class="chapter" id="chapter-2" data-chapter="2" aria-labelledby="escala-title">
       <div class="chapter-inner">
-        <div class="reveal"><div class="eyebrow">La escala del cambio</div></div>
-        <h2 class="display reveal" style="--reveal-delay:80ms; max-width: none;">
-          <span aria-hidden="true" style="font-style: italic; color: var(--color-muted); margin-right: 0.05em;">“</span>Casi <span class="italic-serif text-coral">uno de cada cinco</span> trabajadores en España ocupa hoy un puesto con tareas altamente reconfigurables por IA.<span aria-hidden="true" style="font-style: italic; color: var(--color-muted); margin-left: 0.05em;">”</span>
+        <h2 class="display display-wide reveal" id="escala-title">
+          Exposición a la IA <span class="accent">no&nbsp;significa</span> sustitución.
         </h2>
-
-        <div class="big-stats" style="margin-top: 64px;">
-          <div class="big-stat reveal" style="--reveal-delay:200ms">
-            <span class="stat-label">Catálogo cubierto</span>
-            <span class="stat-value" data-count="19" data-suffix="M">0M</span>
-            <p class="stat-caption">Trabajadores agrupados en 62 ocupaciones según la clasificación oficial del INE.</p>
-          </div>
-          <div class="big-stat exposed reveal" style="--reveal-delay:340ms">
-            <span class="stat-label">Exposición alta a IA · ≥6/10</span>
-            <span class="stat-value" data-count="4.05" data-suffix="M" data-decimals="1">0M</span>
-            <p class="stat-caption">Trabajos donde muchas tareas pueden ser reconfiguradas o automatizadas por herramientas generativas.</p>
-          </div>
-          <div class="big-stat protected reveal" style="--reveal-delay:480ms">
-            <span class="stat-label">Exposición baja a IA · ≤2/10</span>
-            <span class="stat-value" data-count="7.69" data-suffix="M" data-decimals="1">0M</span>
-            <p class="stat-caption">Profesiones con fuerte presencia física, trato humano o intervención manual. Más resistentes a corto plazo.</p>
-          </div>
-        </div>
-
-        <p class="lede reveal" style="--reveal-delay:660ms; margin-top: 56px; font-style: italic; font-family: var(--font-serif); font-size: 18px; max-width: 60ch;">
-          Exposición a la IA no significa sustitución. Significa que muchas de las tareas que componen ese oficio podrían cambiar.
+        <p class="lede reveal delay-1">
+          Significa que muchas de las tareas de un oficio podrían hacerse de otra manera. La puntuación es una estimación hecha con modelos de IA, no una estadística oficial.
         </p>
-      </div>
-    </section>
 
-    <!-- ===== CHAPTER 3 · SEARCH ===== -->
-    <section class="chapter search-chapter" id="chapter-3" data-chapter="3">
-      <div class="chapter-inner">
-        <div class="search-block">
-          <div class="reveal"><div class="eyebrow no-rule" style="justify-content: center;">Lo personal primero</div></div>
-          <h2 class="display reveal" style="--reveal-delay:100ms; margin: 8px auto 16px;">¿Y <span class="italic-serif text-coral">tu trabajo</span>?</h2>
-          <p class="lede reveal" style="--reveal-delay:200ms; margin: 0 auto 0; text-align: center;">
-            Escribe tu profesión y consulta su exposición a la IA, salario medio y demanda laboral.
-          </p>
-
-          <form class="search-form reveal" style="--reveal-delay:300ms" id="search-form" onsubmit="return false;">
-            <input type="text" id="search-input" placeholder="Programador, abogado, periodista, enfermera…" autocomplete="off">
-            <button type="submit" aria-label="Buscar">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
-            </button>
-          </form>
-
-          <div class="search-suggest reveal" style="--reveal-delay:400ms">
-            <span class="label">Más buscadas:</span>
-            <button class="search-chip" data-suggest="programador">Programador</button>
-            <button class="search-chip" data-suggest="abogado">Abogado</button>
-            <button class="search-chip" data-suggest="periodista">Periodista</button>
-            <button class="search-chip" data-suggest="enfermera">Enfermera</button>
-            <button class="search-chip" data-suggest="profesor">Profesor</button>
-            <button class="search-chip" data-suggest="administrativo">Administrativo</button>
+        <dl class="big-stats">
+          <div class="big-stat reveal delay-1">
+            <dt class="stat-label">Trabajadores analizados</dt>
+            <dd class="stat-value num" data-total="totalJobs">19,3&nbsp;M</dd>
+            <dd class="stat-caption">Personas ocupadas en los 62 grupos de la clasificación oficial de ocupaciones. Fuente: INE, Censo de Población 2024.</dd>
           </div>
-
-          <div class="search-results" id="search-results" role="listbox"></div>
-          <div id="profession-detail-mount"></div>
-        </div>
+          <div class="big-stat reveal delay-2">
+            <dt class="stat-label">Exposición alta · 6 o más sobre 10</dt>
+            <dd class="stat-value num" data-total="highExposureJobs">4,9&nbsp;M</dd>
+            <dd class="stat-caption"><strong data-share="highExposureJobs">El 25&nbsp;%</strong> del total. Trabajos en los que muchas tareas se hacen con texto, datos o programas y pueden cambiar con la IA generativa.</dd>
+          </div>
+          <div class="big-stat reveal delay-3">
+            <dt class="stat-label">Exposición baja · 2 o menos sobre 10</dt>
+            <dd class="stat-value num" data-total="lowExposureJobs">6,1&nbsp;M</dd>
+            <dd class="stat-caption"><strong data-share="lowExposureJobs">El 31&nbsp;%</strong> del total. Trabajos de presencia física, trato directo o labor manual, donde la IA generativa hoy aporta poco.</dd>
+          </div>
+        </dl>
       </div>
     </section>
 
     <!-- ===== CHAPTER 4 · FINDINGS ===== -->
-    <section class="chapter" id="chapter-4" data-chapter="4">
+    <section class="chapter" id="chapter-4" data-chapter="4" aria-labelledby="datos-title">
       <div class="chapter-inner">
         <div class="findings-grid">
           <div class="findings-left">
-            <div class="reveal"><div class="eyebrow">La noticia en cinco datos</div></div>
-            <h2 class="display reveal" style="--reveal-delay:100ms">
-              La IA <span class="italic-serif">golpea primero</span> a los trabajos de oficina —pero no siempre a los peor pagados.
+            <h2 class="display reveal" id="datos-title">
+              La IA llega <span class="accent">antes</span> a los trabajos de oficina, y no solo a los peor pagados.
             </h2>
-            <p class="lede reveal" style="--reveal-delay:220ms">
-              Cinco observaciones, una por una, antes de mirar los rankings.
+            <p class="lede reveal delay-1">
+              La noticia en cinco datos, cada uno con su fuente.
             </p>
           </div>
-          <div class="findings-list">
-            <div class="finding-item reveal" style="--reveal-delay:200ms">
-              <span class="finding-num">01</span>
-              <p class="finding-body">Los puestos administrativos sin atención al público encabezan la lista: <strong>9,1 / 10</strong> en exposición a IA, y casi <strong>613.000 trabajadores</strong> en España.</p>
-            </div>
-            <div class="finding-item reveal" style="--reveal-delay:280ms">
-              <span class="finding-num">02</span>
-              <p class="finding-body">Las profesiones <strong>mejor pagadas no son inmunes</strong>: finanzas, derecho y TI combinan salarios sobre la media con exposición superior a 7.</p>
-            </div>
-            <div class="finding-item reveal" style="--reveal-delay:360ms">
-              <span class="finding-num">03</span>
-              <p class="finding-body">Las profesiones <strong>más protegidas</strong> combinan presencia física, trato humano o responsabilidad manual: cuidados, restauración, construcción.</p>
-            </div>
-            <div class="finding-item reveal" style="--reveal-delay:440ms">
-              <span class="finding-num">04</span>
-              <p class="finding-body">La <strong>demanda laboral</strong> crece con más fuerza en sanidad y operación industrial — territorios poco expuestos a la IA generativa.</p>
-            </div>
-            <div class="finding-item reveal" style="--reveal-delay:520ms">
-              <span class="finding-num">05</span>
-              <p class="finding-body">Programadores, periodistas y abogados <strong>no están condenados</strong>: están obligados a cambiar de tareas. Lo que se mide aquí es el cuánto.</p>
-            </div>
-          </div>
+          <ol class="findings-list">
+            <li class="finding-item reveal delay-1">
+              <p class="finding-body">Los empleados administrativos que no atienden al público encabezan la lista: <strong>9,1 sobre 10</strong> de exposición estimada y casi <strong>600.000 trabajadores</strong>.</p>
+              <p class="finding-source">Exposición: estimación IIA con modelos de IA. Empleo: INE, Censo de Población 2024.</p>
+            </li>
+            <li class="finding-item reveal delay-2">
+              <p class="finding-body"><strong>Un salario alto no significa menos exposición.</strong> Finanzas, derecho y tecnologías de la información superan los 44.000&nbsp;€ brutos al año y los 7 puntos sobre 10.</p>
+              <p class="finding-source">Salario: INE, Encuesta de Estructura Salarial 2022. Exposición: estimación IIA.</p>
+            </li>
+            <li class="finding-item reveal delay-3">
+              <p class="finding-body">Las ocupaciones <strong>menos expuestas</strong> son de presencia física y trabajo manual: limpieza, construcción, empleo doméstico y peones del campo y de la industria.</p>
+              <p class="finding-source">Exposición: estimación IIA con modelos de IA.</p>
+            </li>
+            <li class="finding-item reveal delay-4">
+              <p class="finding-body">Donde <strong>más crecieron los contratos</strong> en 2025 fue en empleo doméstico (+25&nbsp;%), peones del transporte y reponedores (+10&nbsp;%) y recogida de residuos y venta callejera (+9&nbsp;%): grupos con exposición baja.</p>
+              <p class="finding-source">Contratos: SEPE, 2025 frente a 2024 (indicador aproximado).</p>
+            </li>
+            <li class="finding-item reveal delay-5">
+              <p class="finding-body"><strong>Una exposición alta no anuncia el final de un oficio.</strong> Programadores, periodistas y abogados puntúan alto porque muchas de sus tareas pueden hacerse de otra forma. Esta web estima cuánto, no qué pasará con el empleo.</p>
+              <p class="finding-source">El detalle está en las fichas de <a href="programador/">programador</a>, <a href="periodista/">periodista</a> y <a href="abogado/">abogado</a>.</p>
+            </li>
+          </ol>
         </div>
       </div>
     </section>
 
     <!-- ===== CHAPTER 5 · MOST EXPOSED ===== -->
-    <section class="chapter ranking-chapter strong" id="chapter-5" data-chapter="5">
+    <section class="chapter ranking-chapter strong" id="chapter-5" data-chapter="5" aria-labelledby="expuestas-title">
       <div class="chapter-inner">
         <div class="ranking-grid">
           <div class="ranking-head">
-            <div class="reveal"><div class="eyebrow">Capítulo cinco</div></div>
-            <h2 class="display reveal" style="--reveal-delay:100ms">Los oficios más <span class="italic-serif text-coral">expuestos</span> a la IA</h2>
-            <p class="lede reveal" style="--reveal-delay:220ms">
-              Diez profesiones donde la herramienta generativa puede reescribir buena parte del trabajo diario.
-              La barra mide <strong>exposición sobre 10</strong>, según una evaluación tarea por tarea.
+            <h2 class="display reveal" id="expuestas-title">Las ocupaciones más <span class="accent">expuestas</span> a la IA</h2>
+            <p class="lede reveal delay-1">
+              Los diez grupos con mayor exposición estimada. La barra muestra la puntuación <strong>sobre 10</strong>: la media de las ocupaciones de cada grupo, estimadas una a una con tres modelos de IA a partir de su descripción oficial.
             </p>
-            <p class="ranking-cta reveal" style="--reveal-delay:340ms">Pulsa cualquier oficio para ver la ficha completa.</p>
+            <p class="ranking-cta reveal delay-2">Pulsa un grupo para ver sus datos y las ocupaciones que incluye.</p>
           </div>
-          <div class="ranking-list reveal" style="--reveal-delay:200ms" id="ranking-exposed"></div>
+          <div class="reveal delay-2">
+            <ol class="ranking-list" id="ranking-exposed"></ol>
+            <noscript><p class="noscript-note">Esta parte se genera con JavaScript. Los mismos datos están en el <a href="ocupaciones.csv" download>archivo CSV</a>.</p></noscript>
+            <p class="ranking-note" id="ranking-exposed-note"></p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ===== CHAPTER 6 · MOST PROTECTED ===== -->
-    <section class="chapter ranking-chapter protected" id="chapter-6" data-chapter="6">
+    <!-- ===== CHAPTER 6 · LEAST EXPOSED ===== -->
+    <section class="chapter ranking-chapter" id="chapter-6" data-chapter="6" aria-labelledby="menos-title">
       <div class="chapter-inner">
         <div class="ranking-grid">
           <div class="ranking-head">
-            <div class="reveal"><div class="eyebrow">Capítulo seis</div></div>
-            <h2 class="display reveal" style="--reveal-delay:100ms">Los oficios más <span class="italic-serif text-teal">protegidos</span></h2>
-            <p class="lede reveal" style="--reveal-delay:220ms">
-              Oficios con baja exposición a IA: presencia física, manualidad, cuidado humano. La aguja no se mueve porque las herramientas generativas no llegan a estas tareas — todavía.
+            <h2 class="display reveal" id="menos-title">Las ocupaciones <span class="accent">menos</span> expuestas</h2>
+            <p class="lede reveal delay-1">
+              Trabajos de presencia física y labor manual: limpieza, construcción y peones. La puntuación es baja porque la IA generativa aporta poco, hoy, a estas tareas.
             </p>
           </div>
-          <div class="ranking-list reveal" style="--reveal-delay:200ms" id="ranking-protected"></div>
+          <div class="reveal delay-2">
+            <ol class="ranking-list" id="ranking-least"></ol>
+            <noscript><p class="noscript-note">Esta parte se genera con JavaScript. Los mismos datos están en el <a href="ocupaciones.csv" download>archivo CSV</a>.</p></noscript>
+            <p class="ranking-note" id="ranking-least-note"></p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ===== CHAPTER 7 · QUADRANT ===== -->
-    <section class="chapter scatter-chapter" id="chapter-7" data-chapter="7">
+    <!-- ===== CHAPTER 7 · PAY AND EXPOSURE ===== -->
+    <section class="chapter scatter-chapter" id="chapter-7" data-chapter="7" aria-labelledby="salario-title">
       <div class="chapter-inner">
         <div class="scatter-wrap">
           <div class="scatter-head">
-            <div class="reveal"><div class="eyebrow no-rule" style="justify-content: center;">El cuadrante incómodo</div></div>
-            <h2 class="display reveal" style="--reveal-delay:100ms">Pagado y <span class="italic-serif text-coral">expuesto</span></h2>
-            <p class="lede reveal" style="--reveal-delay:220ms">
-              Cada punto es un grupo ocupacional. El eje vertical es el <strong>salario medio</strong>; el horizontal, la <strong>exposición a la IA</strong>. La <span class="text-coral">esquina superior derecha</span> contiene las profesiones bien pagadas con muchas tareas reconfigurables.
+            <h2 class="display reveal" id="salario-title">Salario alto, <span class="accent">exposición alta</span></h2>
+            <p class="lede reveal delay-1">
+              Cada punto es un grupo de ocupaciones. Cuanto más a la derecha, más <strong>exposición estimada a la IA</strong>; cuanto más arriba, más <strong>salario medio</strong>. El tamaño indica cuánta gente trabaja en él. Arriba a la derecha quedan los grupos bien pagados con muchas tareas que pueden cambiar.
             </p>
           </div>
-          <div class="scatter-canvas reveal" style="--reveal-delay: 200ms; border-width: 1px; border-color: rgb(232, 217, 188)" id="scatter">
-            <div class="scatter-axis-y"></div>
-            <div class="scatter-axis-x"></div>
-            <div class="scatter-label x-low">Exposición baja</div>
-            <div class="scatter-label x-high">Exposición alta →</div>
-            <div class="scatter-label y-high">Salario alto ↑</div>
-            <div class="scatter-label y-low">Salario bajo</div>
-            <div class="scatter-quad-label tl" style="font-weight: 600">
-              <strong>Cuadrante incómodo</strong>
-              bien pagados<br>y muy expuestos
-            </div>
-            <div class="scatter-tooltip" id="scatter-tooltip"></div>
-          </div>
+          <figure class="scatter-figure reveal delay-2">
+            <div class="scatter-canvas" id="scatter"></div>
+            <noscript><p class="noscript-note">Esta parte se genera con JavaScript. Los mismos datos están en el <a href="ocupaciones.csv" download>archivo CSV</a>.</p></noscript>
+            <p class="scatter-readout" id="scatter-readout" role="status">Pasa el cursor por un punto, o tócalo, para ver de qué grupo se trata.</p>
+            <figcaption class="scatter-caption">
+              Aparecen <span data-scatter-count>56</span> de los 62 grupos: el INE no publica salario medio para el resto. Salario bruto anual medio: INE, Encuesta de Estructura Salarial 2022 (dato oficial, antiguo). Exposición: estimación IIA con modelos de IA. Empleo: INE, Censo de Población 2024.
+            </figcaption>
+            <details class="data-table">
+              <summary>Ver estos datos en una tabla</summary>
+              <div class="table-scroll" id="scatter-table" tabindex="0" role="region" aria-label="Tabla de salario y exposición por grupo"></div>
+            </details>
+          </figure>
         </div>
       </div>
     </section>
 
     <!-- ===== CHAPTER 8 · NEWSLETTER ===== -->
-    <section class="chapter newsletter-chapter" id="chapter-8" data-chapter="8">
+    <section class="chapter newsletter-chapter" id="chapter-8" data-chapter="8" aria-labelledby="newsletter-title">
       <div class="chapter-inner">
         <div class="newsletter-card reveal">
-          <div class="eyebrow no-rule" style="justify-content: center; margin-bottom: 14px;">1 Minuto de IA · Newsletter del IIA</div>
-          <h2 class="display">Cada mañana, lo que la IA cambia en tu trabajo.</h2>
+          <h2 class="display" id="newsletter-title">1 Minuto de IA: cada mañana, lo que la IA cambia en tu trabajo.</h2>
           <p class="lede">
-            Una noticia al día, explicada sin humo, desde el ángulo del empleo, la productividad y el sector en España.
+            La newsletter del IIA. Una noticia al día, explicada sin humo, desde el ángulo del empleo, la productividad y la empresa en España.
           </p>
-          <form class="newsletter-form" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Gracias ✓';">
-            <input type="email" placeholder="tu@email.es" aria-label="Correo electrónico" required>
-            <button type="submit">Suscribirme</button>
+          <form class="newsletter-form" action="https://1minuto.iia.es/api/v1/free?nojs=true" method="post">
+            <input type="hidden" name="source" value="subscribe_page">
+            <label class="newsletter-label" for="newsletter-email">Tu correo electrónico</label>
+            <div class="newsletter-row">
+              <input type="email" id="newsletter-email" name="email" placeholder="nombre@ejemplo.es" autocomplete="email" required>
+              <button type="submit">Suscribirme</button>
+            </div>
           </form>
-          <p class="newsletter-fine">Publicada por el Instituto de Inteligencia Artificial. Cancela cuando quieras.</p>
+          <p class="newsletter-fine">Al enviar se abre la página de 1 Minuto de IA, en Substack, para confirmar el alta. Puedes darte de baja cuando quieras.</p>
         </div>
       </div>
     </section>
 
-    <!-- ===== CHAPTER 9 · CLOSING — METHODOLOGY + PRESS ===== -->
-    <section class="chapter closing-chapter" id="chapter-9" data-chapter="9" style="background-color: rgb(245, 241, 232)">
+    <!-- ===== CHAPTER 9 · METHODOLOGY + PRESS ===== -->
+    <section class="chapter closing-chapter" id="chapter-9" data-chapter="9" aria-labelledby="cierre-title">
       <div class="chapter-inner">
-        <div class="reveal"><div class="eyebrow">Fuentes y prensa</div></div>
-        <h2 class="display reveal" style="--reveal-delay:100ms; max-width: 18ch;">Datos oficiales. Metodología abierta.</h2>
+        <h2 class="display display-narrow reveal" id="cierre-title">Datos oficiales. Metodología abierta.</h2>
 
-        <div class="closing-grid" style="margin-top: 56px;">
-          <div class="closing-col reveal" style="--reveal-delay:200ms">
+        <div class="closing-grid">
+          <div class="closing-col reveal delay-1" id="metodologia">
             <h3 class="title">Metodología</h3>
-            <p class="lede" style="font-size: 15px;">
-              Cruzamos tres fuentes oficiales con una evaluación tarea por tarea de la exposición a IA generativa, hecha por modelo y revisada por equipo.
+            <p class="closing-text">
+              Cruzamos datos oficiales del INE y del SEPE con una estimación propia de la exposición de cada ocupación a la IA generativa. Esa estimación la hacen tres modelos de IA: no es una estadística oficial ni una predicción de empleo.
             </p>
-            <div class="source-list">
+            <dl class="source-list">
               <div class="source-item">
-                <div class="source-tag">INE</div>
-                <div class="source-body"><strong>Encuesta de estructura salarial.</strong> Salarios medios por grupo ocupacional.<br><em style="color: var(--color-muted-soft);">2018 — última edición pública con desagregación por CNO.</em></div>
+                <dt class="source-tag">INE · Empleo</dt>
+                <dd class="source-body"><strong>Censo de Población.</strong> Personas ocupadas en cada uno de los 62 grupos de ocupación. <span class="source-year">Año 2024 · dato oficial. No es la EPA, que da totales más altos.</span></dd>
               </div>
               <div class="source-item">
-                <div class="source-tag">SEPE</div>
-                <div class="source-body"><strong>Información del mercado de trabajo.</strong> Demanda laboral y tendencia por ocupación.<br><em style="color: var(--color-muted-soft);">Año móvil 2024–2025.</em></div>
+                <dt class="source-tag">INE · Salario</dt>
+                <dd class="source-body"><strong>Encuesta de Estructura Salarial.</strong> Salario bruto anual medio por grupo de ocupación. <span class="source-year">Año 2022 · dato oficial, antiguo. Es la última edición publicada: la encuesta se hace cada cuatro años.</span></dd>
               </div>
               <div class="source-item">
-                <div class="source-tag">IIA</div>
-                <div class="source-body"><strong>Evaluación de exposición a IA.</strong> Puntuación 0–10 derivada por modelo (Gemini 3.1 Pro), revisada y agregada al nivel de grupo ocupacional. Confianza media: 8,6 / 10.</div>
+                <dt class="source-tag">SEPE · Contratos</dt>
+                <dd class="source-body"><strong>Información del mercado de trabajo por ocupación.</strong> Contratos, demandantes de empleo y tareas oficiales de 502 ocupaciones. <span class="source-year">Año 2025 · lo usamos como indicador aproximado de la demanda.</span></dd>
               </div>
-            </div>
-          </div>
-
-          <div class="closing-col reveal" style="--reveal-delay:340ms">
-            <h3 class="title">Para periodistas</h3>
-            <p class="lede" style="font-size: 15px;">
-              Material de prensa, gráficos descargables y portavoces disponibles para entrevistas — radio, televisión y medios escritos.
+              <div class="source-item">
+                <dt class="source-tag">IIA · Exposición</dt>
+                <dd class="source-body"><strong>Puntuación de 0 a 10, hecha con tres modelos de IA.</strong> Tres modelos de lenguaje (Claude Opus 5.5, de Anthropic; GPT-6.2 Sol, de OpenAI; y Gemini 4 Neon, de Google) leen por separado la ficha oficial de cada ocupación, con su descripción y sus tareas, y cada uno devuelve una puntuación y una explicación breve. Publicamos la mediana de las tres puntuaciones y la explicación de uno de los modelos, indicando cuál. En el <span data-meta="modelsWithinOnePointPct">95</span>&nbsp;% de las ocupaciones los tres coinciden o se separan un punto como mucho; la mayor diferencia entre ellos es de <span data-meta="maxModelSpread">2</span> puntos. Es una sola consulta por ocupación a cada modelo, hecha en diciembre de 2026, y no ha pasado una revisión humana caso por caso. <span class="source-year">La puntuación de cada grupo es la media de sus ocupaciones, ponderada por los contratos de 2025 (cálculo propio).</span></dd>
+              </div>
+            </dl>
+            <p class="closing-text closing-text-small">
+              Llamamos exposición <strong>alta</strong> a 6 o más y <strong>baja</strong> a 2 o menos. La puntuación no dice cuántos empleos se perderán ni cuándo: mide qué parte del trabajo se hace con información digital, que es donde la IA generativa puede intervenir.
             </p>
             <div class="press-actions">
-              <a href="#" class="btn primary">Descargar nota de prensa</a>
-              <a href="#" class="btn ghost">Gráficos en PNG/SVG</a>
-              <a href="/cdn-cgi/l/email-protection#017173646f7260416868602f6472" class="btn ghost">Contactar prensa</a>
+              <a href="https://github.com/iia-es/ia-espana/blob/main/docs/ai_exposure_prompt_4d.md" target="_blank" rel="noopener" class="btn ghost">Leer las instrucciones dadas a los modelos<span class="visually-hidden"> (GitHub, se abre en otra pestaña)</span></a>
+              <a href="https://github.com/iia-es/ia-espana" target="_blank" rel="noopener" class="btn ghost">Código y datos en GitHub<span class="visually-hidden"> (se abre en otra pestaña)</span></a>
+            </div>
+          </div>
+
+          <div class="closing-col reveal delay-2" id="prensa">
+            <h3 class="title">Para periodistas</h3>
+            <p class="closing-text">
+              Puedes citar y reproducir estas cifras atribuyéndolas al Instituto de Inteligencia Artificial. Hay portavoces disponibles para entrevistas en radio, televisión y medios escritos.
+            </p>
+            <div class="press-actions">
+              <a href="mailto:prensa@iia.es" class="btn primary">Escribir a prensa@iia.es</a>
             </div>
 
-            <h3 class="title" style="margin-top: 40px;">Cita sugerida</h3>
-            <p class="lede" style="font-size: 14px; font-style: italic;">
-              "Según <em>El futuro del trabajo y la IA en España</em>, del Instituto de Inteligencia Artificial, los oficios administrativos concentran la mayor exposición a IA en España: el grupo 'otros empleados administrativos' alcanza 9,1 sobre 10."
-            </p>
-          </div>
-        </div>
+            <h3 class="title title-spaced">Cita sugerida</h3>
+            <blockquote class="cite-block" id="cite-text">Según «El futuro del trabajo y la IA en España», del Instituto de Inteligencia Artificial, los empleos administrativos concentran la mayor exposición estimada a la IA en España: el grupo «Otros empleados administrativos sin tareas de atención al público» alcanza 9,1 sobre 10.</blockquote>
+            <div class="press-actions">
+              <button type="button" class="btn ghost" data-copy-target="cite-text">Copiar la cita</button>
+              <span class="copy-status" role="status"></span>
+            </div>
 
-        <div class="footer-fine">
-          <div>
-            © 2026 Instituto de Inteligencia Artificial · Datos publicados bajo licencia abierta · <a href="#" style="text-decoration: underline;">Descargar dataset CSV</a>
+            <h3 class="title title-spaced" id="datos">Datos para descargar</h3>
+            <p class="closing-text">
+              Dos archivos CSV: uno con los 62 grupos de ocupaciones (empleo, salario, estudios y exposición) y otro con las 502 ocupaciones que los forman (exposición, con la puntuación de cada modelo, y cifras del SEPE).
+            </p>
+            <div class="press-actions">
+              <a href="ocupaciones.csv" download class="btn ghost">Datos de los 62 grupos (CSV)</a>
+              <a href="ocupaciones-detalle.csv" download class="btn ghost">Datos de las 502 ocupaciones (CSV)</a>
+            </div>
+            <!-- Written by hand. Keep it in step with the column lists in scripts/build_spain_v1_dataset.py. -->
+            <details class="data-guide">
+              <summary>Qué contiene cada archivo</summary>
+              <div class="data-guide-body">
+                <p>Los dos archivos usan la coma como separador, el punto como signo decimal y la codificación UTF&#8209;8. Si tu hoja de cálculo lo muestra todo en una sola columna o cambia las tildes, impórtalo desde el menú Datos, con la opción de texto o CSV, e indica esos ajustes. Importa los códigos como texto para que no pierdan el cero inicial («0011»).</p>
+
+                <h4>Los 62 grupos: <code>ocupaciones.csv</code></h4>
+                <p>Una fila por cada grupo de dos dígitos de la Clasificación Nacional de Ocupaciones (CNO-11). Los nombres de las columnas están en inglés. Una celda vacía significa que no hay dato para ese grupo.</p>
+                <dl class="data-guide-list">
+                  <div><dt>code, title</dt><dd>Código de dos dígitos en la CNO-11 y nombre del grupo.</dd></div>
+                  <div><dt>slug, category</dt><dd>Identificador de texto del grupo y gran grupo de la CNO-11 al que pertenece.</dd></div>
+                  <div><dt>jobs, jobs_year</dt><dd>Personas ocupadas y año del dato. INE, Censo de Población (dato oficial).</dd></div>
+                  <div><dt>pay, pay_year</dt><dd>Salario medio bruto anual, en euros, y año del dato. INE, Encuesta de Estructura Salarial (dato oficial, antiguo). El INE lo publica para 56 de los 62 grupos.</dd></div>
+                  <div><dt>outlook, outlook_desc</dt><dd>Variación de los contratos del grupo respecto al año anterior, en porcentaje, y la misma variación en palabras («Cae con fuerza», «Cae», «Estable», «Sube» o «Sube con fuerza»). SEPE, 2025 (indicador oficial aproximado).</dd></div>
+                  <div><dt>education, education_year</dt><dd>Nivel de estudios más frecuente entre las personas ocupadas del grupo y año del dato. INE, Censo de Población (dato oficial).</dd></div>
+                  <div><dt>exposure</dt><dd>Exposición estimada a la IA, de 0 a 10: la media de las ocupaciones del grupo, ponderada por sus contratos (cálculo propio a partir de estimaciones con modelos de IA).</dd></div>
+                  <div><dt>exposure_confidence</dt><dd>Confianza, de 0 a 10, que los modelos declaran sobre sus propias puntuaciones: la media del grupo, ponderada del mismo modo.</dd></div>
+                  <div><dt>url</dt><dd>Columna vacía, sin uso.</dd></div>
+                </dl>
+
+                <h4>Las 502 ocupaciones: <code>ocupaciones-detalle.csv</code></h4>
+                <p>Una fila por cada ocupación de cuatro dígitos de la CNO-11.</p>
+                <dl class="data-guide-list">
+                  <div><dt>codigo, ocupacion</dt><dd>Código de cuatro dígitos en la CNO-11 y nombre de la ocupación.</dd></div>
+                  <div><dt>codigo_grupo, grupo</dt><dd>Grupo al que pertenece la ocupación. El código coincide con la columna «code» del archivo de grupos.</dd></div>
+                  <div><dt>exposicion</dt><dd>Exposición estimada a la IA, de 0 a 10: la mediana de las puntuaciones de los tres modelos. Es la cifra que publica esta página.</dd></div>
+                  <div><dt>exposicion_claude_opus_5_5, exposicion_gpt_6_2_sol, exposicion_gemini_4_neon</dt><dd>La puntuación de cada modelo por separado: Claude Opus 5.5, GPT-6.2 Sol y Gemini 4 Neon.</dd></div>
+                  <div><dt>confianza</dt><dd>Confianza, de 0 a 10, que los modelos declaran sobre su propia puntuación: la mediana de los tres.</dd></div>
+                  <div><dt>exposicion_calidad</dt><dd>Tipo de dato de las columnas anteriores: «llm», estimación con modelos de IA.</dd></div>
+                  <div><dt>contratos, contratos_variacion_pct</dt><dd>Contratos del año y variación respecto al año anterior, en porcentaje.</dd></div>
+                  <div><dt>demandantes, demandantes_variacion_pct</dt><dd>Demandantes de empleo y variación respecto al año anterior, en porcentaje.</dd></div>
+                  <div><dt>parados</dt><dd>Personas inscritas como paradas.</dd></div>
+                  <div><dt>sepe_anio, sepe_calidad, sepe_url</dt><dd>Año de las cifras del SEPE, tipo de dato («official_proxy», indicador oficial aproximado) y página del SEPE de la que proceden.</dd></div>
+                </dl>
+              </div>
+            </details>
           </div>
-          <div>trabajo.iia.es</div>
         </div>
       </div>
     </section>
 
   </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <p>© 2026 Instituto de Inteligencia Artificial</p>
+      <ul class="site-footer-links">
+        <li><a href="#datos">Datos para descargar (CSV)</a></li>
+        <li><a href="https://github.com/iia-es/ia-espana" target="_blank" rel="noopener">Código en GitHub</a></li>
+        <li><a href="mailto:prensa@iia.es">prensa@iia.es</a></li>
+        <li><a href="https://iia.es" target="_blank" rel="noopener">iia.es</a></li>
+      </ul>
+    </div>
+  </footer>
 </div>
 
-<!-- Tweakable defaults -->
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
-window.TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
-  "accent": "#cc785c",
-  "scrollStyle": "fade-slide",
-  "showRail": true
-}/*EDITMODE-END*/;
-</script>
+<!-- ============== PROFESSION DETAIL (modal dialog) ============== -->
+<dialog class="profession-overlay" id="profession-overlay" aria-labelledby="po-title">
+  <div class="profession-overlay-inner" id="profession-overlay-inner"></div>
+</dialog>
 
-<!-- Data -->
-<script src="occupations.js"></script>
-
-<!-- React + Babel for tweaks panel -->
-<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
-<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
-<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
-
-<!-- App + tweaks panel -->
-<script src="scroll-app.js"></script>
-<script type="text/babel" src="tweaks-panel.jsx"></script>
-<script type="text/babel" src="tweaks-app.jsx"></script>
-
+<script src="occupations.js" defer></script>
+<script src="scroll-app.js" defer></script>
 </body>
 </html>
